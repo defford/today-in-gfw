@@ -8,6 +8,8 @@ const links = [
   { href: "/issues", label: "Civic tracker" },
   { href: "/#events", label: "What's on" },
   { href: "/bigger-picture", label: "The bigger picture" },
+  { href: "/our-future", label: "Our first initiative" },
+  { href: "/charter", label: "Founding charter" },
   { href: "/#about", label: "About" },
 ];
 

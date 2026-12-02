@@ -227,3 +227,37 @@
   .header .mobile-menu,.journal-nav .mobile-menu{display:block}
   .journal-nav-inside{justify-content:space-between}
 }
+
+/* Founding movement: reuse the existing editorial palette and type system. */
+.movement-kicker{font-size:11px;font-weight:700;letter-spacing:.12em;color:#9a634a;margin:0 0 18px}
+.movement-home{background:var(--paper);padding:56px 0;border-bottom:1px solid var(--line)}
+.movement-home-intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:start}
+.movement-home-intro h2,.movement-content h2{font:500 clamp(35px,4.5vw,57px)/1.08 var(--serif);letter-spacing:-.03em;color:var(--green);margin:0 0 18px}
+.movement-home-intro h2 em{font-weight:400;color:#a56248}
+.movement-home-intro p{font-size:16px;color:#52655a;max-width:650px}
+.movement-home-intro .movement-question{font:500 27px/1.15 var(--serif);color:var(--green);margin:0 0 12px}
+.movement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.movement-home-links{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:35px}
+.movement-grid article{background:#f3f5ef;border:1px solid var(--line);padding:24px;min-width:0}
+.movement-grid h3,.movement-phases h3{font:500 27px/1.1 var(--serif);color:var(--green);margin:0 0 12px}
+.movement-grid p,.movement-phases p{font-size:14px;color:#52655a;margin:0 0 12px}
+.movement-grid a,.movement-content a:not(.btn),.movement-inline-link{font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#235845}
+.movement-nav{display:flex;gap:24px;justify-content:space-between;padding:22px 0;font-weight:700;color:var(--green)}
+.movement-banner{background:var(--green);color:var(--cream);padding:64px 0}
+.movement-banner .movement-kicker{color:#f2c68d}
+.movement-banner h1{font:500 clamp(48px,7vw,90px)/1.02 var(--serif);letter-spacing:-.04em;margin:0 0 24px}
+.movement-banner h1 em{color:#d2d7b5;font-weight:400}
+.movement-banner p:not(.movement-kicker){max-width:750px;font-size:18px;line-height:1.6}
+.movement-banner .movement-status{font-size:14px!important;border-left:2px solid #debb89;padding-left:15px;margin-top:25px}
+.movement-content{max-width:1050px;padding-top:52px;padding-bottom:65px}
+.movement-content section+section{margin-top:45px;padding-top:42px;border-top:1px solid var(--line)}
+.movement-content section>p{font-size:16px;line-height:1.7;color:#52655a;max-width:800px}
+.movement-phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;list-style:none;gap:16px}
+.movement-phases li{border-top:4px solid #89ac9b;background:#f3f5ef;padding:23px}
+.movement-phases small{display:block;color:#865b45;font-weight:700;margin-bottom:12px}
+.hero-main h1{font-size:clamp(56px,6.5vw,92px)}
+.hero-actions{flex-wrap:wrap;gap:18px}
+.movement-page a:focus-visible,.movement-home a:focus-visible{outline:3px solid #b86d4c;outline-offset:4px}
+@media(max-width:980px){.movement-home-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.movement-home-intro,.movement-grid,.movement-phases{grid-template-columns:1fr}.movement-home{padding:38px 0}.movement-banner{padding:42px 0}.movement-grid article,.movement-phases li{padding:20px}.movement-content{padding-top:35px;padding-bottom:45px}.hero-main h1{font-size:clamp(44px,11vw,68px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.context-card{transition:none}}

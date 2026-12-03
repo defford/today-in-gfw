@@ -22,14 +22,14 @@ Use the table editor to inspect only the data necessary for review. Never export
 Publish reviewed non-identifying findings at /our-future/findings using versioned editorial updates. Include publication date, source context, response count where disclosure is safe, selection bias, disagreements, evidence gaps, corrections and next steps. Do not represent voluntary contributions as town-wide consensus or publish identifiable quotes. For a contribution marked included, feedback should explain the relevant published theme and where to find the update. No synthetic counts or public raw responses.
 
 ## Retention
-The proposed retention period is 180 days for original responses and seven days for rate counters. The authenticated /api/community-retention route and Vercel Cron configuration (daily 03:00 UTC) are committed. Vercel Cron wakes the Neon compute; database-local pg_cron is not relied upon. Verify actual production job execution, failure monitoring and backup/log policy. Do not open participation until the policy, privacy contact, reviewer responsibilities, youth participation safeguards and US hosting disclosure are approved. No live contribution collection is authorized yet.
+The approved interim retention period (December 3, 2026) is 180 days for original responses and seven days for rate counters. The initial pilot is restricted to 19+ via explicit age self-attestation (no DOB or ID collected). The authenticated /api/community-retention route and Vercel Cron configuration (daily 03:00 UTC) are committed. Vercel Cron wakes the Neon compute; database-local pg_cron is not relied upon. Verify actual production job execution, failure monitoring and backup/log policy. Do not open participation until the policy, privacy contact, reviewer responsibilities, youth participation safeguards and US hosting disclosure are approved. No live contribution collection is authorized yet.
 
 ## Acceptance test (preview only)
 
 On an empty isolated test database, run `database/community-acceptance-test.sql` for transactional permission, RLS, submission, review, withdrawal, throttle and retention checks. It rolls back synthetic rows. For HTTP checks, use `GFW_TEST_BASE_URL=<isolated-preview-url> GFW_TEST_MODE=closed node scripts/test-community-api.mjs`; for open-mode synthetic tests additionally set `GFW_TEST_MODE=open GFW_SYNTHETIC_TEST_CONFIRMED=yes`. Use authenticated preview access where required. No resident data should be used.
 1. With missing configuration or participation closed, submissions are unavailable and POST submit returns 503.
 2. With dedicated test database and flag true, submit a synthetic response; confirm receipt and exactly one database row. No raw receipt is stored.
-3. Verify invalid prompt, absent consent, honeypot, short/oversized responses and malformed/oversized requests are rejected.
+3. Verify invalid prompt, absent consent, missing or false adult confirmation, honeypot, short/oversized responses and malformed/oversized requests are rejected.
 4. Confirm wrong receipt returns 404; valid receipt only exposes status, feedback and updated time, never original response. Confirm raw tables and RPC are inaccessible with non-owner database roles.
 5. Modify test row status and feedback; verify the resident sees the update.
 6. Withdraw via receipt; confirm row removal and subsequent lookup returns 404.

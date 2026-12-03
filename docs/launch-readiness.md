@@ -40,3 +40,6 @@ Housing and highway source reviews are not fully resolved; no new approval/award
 - Neon project setting history_retention_seconds=21600 (six hours), verified directly. Do not create copies of real contributions in test branches, exports, email or logs. Restore procedures must reapply expired-record cleanup and reconcile withdrawals before reopening; provider-level backup/log handling remains subject to review.
 - Added durable, aggregate-only retention success record; scheduled success remains unverified until actual cron execution. No raw response logging.
 - Moderator workspace is disabled unless a strong owner-configured server-only credential exists in production. The current design serves one authorized operator, not a multi-user governance system. See docs/moderator-operations.md. Never share the credential or expose it in chat, client code, logs or GitHub.
+
+## Moderator authentication change
+- Operator requested Google sign-in rather than a memorized password. The replacement uses OAuth authorization code + PKCE, state and nonce checks, signed Google ID token verification, exact verified-email allowlist, one-hour secure session, and no password fallback. Google client configuration and actual owner sign-in are still required. Do not open contributions.

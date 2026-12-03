@@ -26,6 +26,16 @@ try {
   await page.getByRole("link",{name:/Find things to do/}).waitFor();
   await page.getByRole("link",{name:/Catch up on local news/}).waitFor();
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"Homepage overflows");
+  const hero=page.getByTestId("resident-hero");
+  assert.ok(await hero.evaluate(el=>{const r=el.getBoundingClientRect();return r.height<720&&r.left>=0&&r.right<=innerWidth+1;}),"Hero is too tall or clipped");
+  const heroImage=hero.getByRole("img");
+  if(await heroImage.isVisible())assert.ok(await heroImage.evaluate(el=>{const r=el.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&r.width<=600&&r.height<=420;}),"Hero image exceeds its intended frame");
+  const day=page.locator(".calendar-day-toggle").first();
+  if(await day.count()){
+    assert.equal(await day.getAttribute("aria-expanded"),"false");
+    await day.click();assert.equal(await day.getAttribute("aria-expanded"),"true");
+    await day.click();assert.equal(await day.getAttribute("aria-expanded"),"false");
+  }
   if(viewport.width<761){
    await page.getByRole("button",{name:"Open navigation menu"}).click();
    await page.getByRole("navigation",{name:"Mobile navigation"}).getByRole("link",{name:/^FAQ/}).click();

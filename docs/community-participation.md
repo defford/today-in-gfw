@@ -1,6 +1,6 @@
 # P1 — Community participation: deployment and review
 
-This is a staged implementation, not an open initiative. Do not enable submissions until all launch gates below pass. P0 PR #29 must be merged before this stacked PR is merged.
+This is a staged implementation, not an open initiative. Do not enable submissions until all launch gates below pass. P0 PR #29 and P1 PR #30 were merged; PR #31 integrates the P1 branch into main.
 
 ## Dedicated storage
 Use a dedicated Today in GFW Supabase project (not another community organization's database). Apply database/community-participation.sql through the SQL editor to a new project. The public and authenticated roles have no table access or function execution; only the server-side service role can access records. Verify grants and RLS with test requests before deployment. No new paid resource has been provisioned.
@@ -31,9 +31,11 @@ Before opening, appoint a privacy contact and publish the contact and approved r
 delete from public.community_contributions where created_at < now() - interval '180 days';
 delete from public.community_rate_limits where window_start < now() - interval '7 days';
 ```
-Review the actual hosting/data residency, provider processing, youth participation, access and incident procedures before public collection. No retention automation has been installed.
+Review the actual hosting/data residency, provider processing, youth participation, access and incident procedures before public collection. Executable scheduling SQL is available in `database/community-retention.sql`; apply only after the retention policy is approved, and verify the scheduled job and its run history. No retention automation has been installed in a hosted database yet.
 
 ## Acceptance test (preview only)
+
+On an empty isolated test database, run `database/community-acceptance-test.sql` for transactional permission, RLS, submission, review, withdrawal, throttle and retention checks. It rolls back synthetic rows. For HTTP checks, use `GFW_TEST_BASE_URL=<isolated-preview-url> GFW_TEST_MODE=closed node scripts/test-community-api.mjs`; for open-mode synthetic tests additionally set `GFW_TEST_MODE=open GFW_SYNTHETIC_TEST_CONFIRMED=yes`. Use authenticated preview access where required. No resident data should be used.
 1. With missing configuration or participation closed, submissions are unavailable and POST submit returns 503.
 2. With dedicated test database and flag true, submit a synthetic response; confirm receipt and exactly one database row. No raw receipt is stored.
 3. Verify invalid prompt, absent consent, honeypot, short/oversized responses and malformed/oversized requests are rejected.

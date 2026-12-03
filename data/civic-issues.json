@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-11-18",
+  "edition": "2026-12-03",
   "editorialNote": "Cases reflect documented public information, not assurances of approval or completion. A date marked 'scheduled' is not evidence an event happened. We update records when new evidence is verified.",
   "issues": [
     {
@@ -143,9 +143,9 @@
       "title": "2026 municipal by-election",
       "theme": "Local democracy",
       "location": "Town-wide",
-      "status": "Four candidates confirmed; December 1 polling locations published",
-      "summary": "The Town lists four candidates for the December 1 council by-election and now links to a 2026 polling-stations document. Advance voting was scheduled November 21; turnout has not been independently confirmed.",
-      "whyItMatters": "Residents will select a Council representative. The tracker will follow nominations, polling information, the declared result and the transition to a seated councillor.",
+      "status": "Official result declared; swearing-in scheduled",
+      "summary": "The Town's December 1 release confirms Wayde Thompson won the municipal by-election with 815 votes. The incoming councillor is scheduled to be sworn in December 15.",
+      "whyItMatters": "The election result is now known. The remaining transition is the incoming councillor taking office; follow the official record rather than assume that step has already occurred.",
       "stages": [
         "By-election called",
         "Nominations",
@@ -153,17 +153,19 @@
         "Election day",
         "Official result"
       ],
-      "currentStage": 2,
-      "lastChecked": "2026-11-23",
-      "nextCheck": "2026-12-01",
-      "nextToWatch": "Verify official election-day polling arrangements and then the declared result; do not infer turnout or outcome.",
+      "currentStage": 4,
+      "lastChecked": "2026-12-03",
+      "nextCheck": "2026-12-16",
+      "nextToWatch": "Check the official record for the scheduled December 15 swearing-in and any subsequent council changes.",
       "known": [
         "The Town has published four official nominees: David (Pot) Canning, Andrew Little, Jamie Marshall and Wayde Thompson. Nominations closed after November 9.",
         "The advance poll is scheduled for November 21, 8 a.m.–8 p.m., at 97 King Street (see the Town's election page for the venue name). The Town also describes voter and proxy rules on its official election page.",
-        "The Town's official election page now links to a 2026 Polling Stations document for December 1 voting."
+        "The Town's official election page now links to a 2026 Polling Stations document for December 1 voting.",
+        "The December 1 official result lists Wayde Thompson with 815 votes, David (Pot) Canning with 582, Andrew Little with 552 and Jamie Marshall with 75.",
+        "The Town announced a December 15 swearing-in at 6:30 p.m. in the council chambers."
       ],
       "openQuestions": [
-        "What official result will be declared after the vote?"
+        "Has the scheduled December 15 swearing-in taken place?"
       ],
       "milestones": [
         {
@@ -190,22 +192,35 @@
         {
           "date": "2026-12-01",
           "label": "Election day",
-          "detail": "8 a.m.–8 p.m.; regular polling locations are subject to the Town's published updates.",
+          "detail": "Voting took place December 1; the Town released its official result.",
+          "state": "occurred",
+          "sourceUrl": "https://grandfallswindsor.com/town-of-grand-falls-windsor-releases-result-of-2026-municipal-by-election/"
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Official result",
+          "detail": "Wayde Thompson elected with 815 votes.",
+          "state": "occurred",
+          "sourceUrl": "https://grandfallswindsor.com/town-of-grand-falls-windsor-releases-result-of-2026-municipal-by-election/"
+        },
+        {
+          "date": "2026-12-15",
+          "label": "Swearing-in scheduled",
+          "detail": "Scheduled for 6:30 p.m. in the council chambers; completion not yet verified.",
           "state": "scheduled",
-          "sourceUrl": "https://grandfallswindsor.com/municipal-by-election-2026/"
+          "sourceUrl": "https://grandfallswindsor.com/town-of-grand-falls-windsor-releases-result-of-2026-municipal-by-election/"
         }
       ],
-      "action": {
-        "title": "Election day December 1",
-        "details": "Eligible residents can vote December 1, 8 a.m.–8 p.m. Check the official Town polling-stations document and voter/proxy instructions.",
-        "until": "2026-12-01",
-        "url": "https://grandfallswindsor.com/municipal-by-election-2026/"
-      },
       "sources": [
         {
           "label": "Town of Grand Falls-Windsor — Municipal By-Election 2026",
           "url": "https://grandfallswindsor.com/municipal-by-election-2026/",
           "checked": "2026-11-23"
+        },
+        {
+          "label": "Town of Grand Falls-Windsor — December 1 official by-election result",
+          "url": "https://grandfallswindsor.com/town-of-grand-falls-windsor-releases-result-of-2026-municipal-by-election/",
+          "checked": "2026-12-03"
         }
       ],
       "revisions": [
@@ -228,6 +243,11 @@
           "date": "2026-11-23",
           "kind": "update",
           "note": "Town election page now links to polling-stations document; replaced expired advance-vote action with December 1 voting information. No turnout or result inferred."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "update",
+          "note": "Verified official December 1 election result and scheduled December 15 swearing-in. Removed expired voting action."
         }
       ]
     },
@@ -294,6 +314,71 @@
           "note": "Initial public tracker record assembled from the cited primary notices. Later steps and outcomes remain unconfirmed until independently verified."
         }
       ]
+    },
+    {
+      "slug": "grand-falls-house-tourism-zoning",
+      "title": "Grand Falls House area: proposed tourism-commercial zoning",
+      "theme": "Heritage & public space",
+      "location": "Lincoln Road",
+      "status": "Public consultation open",
+      "summary": "The November 25 notice proposes plan amendment 22, 2025 and regulations amendment 29, 2025 for tourism-commercial use near Grand Falls House.",
+      "whyItMatters": "Potential heritage amenities and commercial opportunities need to be considered alongside public access, recreation space and neighbourhood impacts.",
+      "stages": [
+        "Proposal",
+        "Public input",
+        "Decision",
+        "Registration and implementation"
+      ],
+      "currentStage": 1,
+      "lastChecked": "2026-12-03",
+      "nextCheck": "2026-12-05",
+      "nextToWatch": "Check the next published council record and any later hearing, adoption or registration notice.",
+      "known": [
+        "The Town published the proposed amendments on November 25.",
+        "The proposed changes include a tourism-commercial zone and redesignation of land currently designated for residential and open-space uses.",
+        "Signed written comments are invited through December 4."
+      ],
+      "openQuestions": [
+        "What site and access arrangements would ultimately be approved?",
+        "How will the proposal balance heritage preservation, recreation access and commercial use?",
+        "What decision or registration will follow the consultation?"
+      ],
+      "milestones": [
+        {
+          "date": "2026-11-25",
+          "label": "Proposal published",
+          "detail": "Town notice describes proposed tourism-commercial changes.",
+          "state": "occurred",
+          "sourceUrl": "https://grandfallswindsor.com/notice-of-proposed-change-17/"
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Comment deadline",
+          "detail": "Signed written representations are invited by this date.",
+          "state": "scheduled",
+          "sourceUrl": "https://grandfallswindsor.com/notice-of-proposed-change-17/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Town of Grand Falls-Windsor — November 25 Notice of Proposed Change",
+          "url": "https://grandfallswindsor.com/notice-of-proposed-change-17/",
+          "checked": "2026-12-03"
+        }
+      ],
+      "revisions": [
+        {
+          "date": "2026-12-03",
+          "kind": "initial",
+          "note": "Created separate case from the November 25 notice; not the residential amendment 25, 2025."
+        }
+      ],
+      "action": {
+        "title": "Comment on proposed tourism-commercial zoning",
+        "details": "Submit a signed statement to the Development Department or email planning@townofgfw.com by December 4. See official notice.",
+        "until": "2026-12-04",
+        "url": "https://grandfallswindsor.com/notice-of-proposed-change-17/"
+      }
     }
   ]
 }

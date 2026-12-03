@@ -1,5 +1,5 @@
 import EventCalendar from "@/components/EventCalendar";
-import MobileMenu from "@/components/MobileMenu";
+import JournalNav from "@/components/JournalNav";
 import Stories from "@/components/Stories";
 import CivicActions from "@/components/CivicActions";
 import { submissionsOpen } from "@/lib/community-server";
@@ -19,11 +19,7 @@ export default function Page() {
   const fullToday = new Intl.DateTimeFormat("en-CA", {timeZone: "UTC", weekday: "long", month: "long", day: "numeric", year: "numeric"}).format(new Date(`${today}T12:00:00Z`));
   return <>
 
-  <header className="header"><div className="wrap nav">
-    <a className="brand" href="/" aria-label="Today in GFW home"><img className="brand-emblem" src="/assets/river-mark.svg" alt="" width="42" height="42"/><span className="brand-lockup"><span className="brand-word">TODAY <em>IN</em> GFW<span className="brand-period">.</span></span><span className="brand-subline">OUR TOWN · OUR FUTURE</span></span></a>
-    <nav className="nav-links" aria-label="Main navigation"><a href="#events">What's on</a><a href="#stories">Local news</a><a href="/issues">Local decisions</a><a href="/our-future">Get involved</a><a href="/faq">FAQ</a></nav>
-    <MobileMenu />
-  </div></header>
+  <JournalNav/>
   <main id="home">
     <section className="hero resident-hero"><div className="wrap hero-layout">
       <div className="hero-main">

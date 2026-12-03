@@ -18,16 +18,16 @@ Phase C: once technical, privacy and human coverage gates pass, consider an invi
 6. On mobile and keyboard, navigate and complete the task without blocking errors. Target: zero critical accessibility or privacy defects.
 7. Ask: What would make you come back? What would make you distrust it? What is unclear? What would you want to contribute? Record only de-identified themes, not identifiable transcripts.
 
-## Human operations — must be confirmed
-- Interim responsible operator: proposed site owner, subject to explicit acceptance. A second authorized reviewer is preferred for absence coverage and sensitive cases. Neither is assigned by this document.
-- Privacy contact: a functioning dedicated role inbox or other verified contact, explicitly approved and tested. Never publish a personal address without approval. Public notice must state the contact and US hosting.
+## Human operations — partially confirmed
+- Interim responsible operator and initial moderator: site owner, explicitly accepted on December 3, 2026. A second authorized reviewer is preferred for absence coverage and sensitive cases; none assigned yet.
+- Privacy and community contact: hello@todayingfw.ca, dedicated role mailbox; owner confirmed successful incoming and outgoing email tests on December 3, 2026. Public notice identifies the role contact and US hosting. Never publish a personal address without approval.
 - Daily review during pilot; proposed initial acknowledgement target 2 business days, substantive status update within 7 days where feasible. Do not promise these publicly until capacity is accepted.
 - Review for personal identifiers, allegations, threats, emergencies, sensitive details, abuse and relevance. Do not publish or send raw submissions to AI. Escalate privacy/security incidents to the responsible operator; disable collection when containment requires it. Provide neutral private feedback and retain only what is necessary.
 - Youth: adult-only pilot proposed; age self-attestation rather than DOB or identification documents. Revisit age-appropriate participation before admitting minors.
 - Retention proposal: raw contributions 180 days, pseudonymous counters seven days, daily scheduled cleanup; assess backup expiry, hosting logs, incident process and deletion limitations. Verify authenticated cleanup and first scheduled execution. Do not claim an approved policy before acceptance.
 - Abuse: keep database throttles, origin checks and private receipts; verify platform-level protections and monitor failed requests. On abuse, close collection and investigate rather than removing safeguards.
 - Weekly public synthesis only after human review; no raw quotes, small identifiable groups, fabricated consensus, or personal detail. Separate evidence, lived experience, disagreement, uncertainty and next steps. Update receipts without revealing others' information.
-- The privacy contact, reviewer assignments, youth/retention approval and capacity must be confirmed before collection. Keep GFW_PARTICIPATION_OPEN=false in production.
+- The primary reviewer and contact are confirmed; backup coverage, youth/retention approval and capacity still require confirmation before collection. Keep GFW_PARTICIPATION_OPEN=false in production.
 
 ## Pilot invitation draft — do not send yet
 We're preparing Today in GFW, an independent community initiative to help Grand Falls-Windsor better understand itself and work toward a more prosperous future. Before inviting the town to participate, we'd like a small group of residents to try the website and tell us what is useful, unclear or missing. This is a short usability test, not a public consultation or a request for personal information. We'd especially value honest criticism. Participation is voluntary.

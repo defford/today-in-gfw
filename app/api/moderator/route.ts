@@ -1,15 +1,15 @@
 import { NextRequest,NextResponse } from "next/server";
 import { communitySql,readBody } from "@/lib/community-server";
-import { cookieName,moderatorConfigured,passwordMatches,issueSession,validSession,permitLogin } from "@/lib/moderator-server";
+import { cookieName,moderatorConfigured,canonicalRequest,validSession,sessionCookieOptions } from "@/lib/moderator-server";
 export const runtime="nodejs";
 export const dynamic="force-dynamic";
 const headers={"Cache-Control":"private, no-store","X-Robots-Tag":"noindex, nofollow","Referrer-Policy":"no-referrer"};
 const reply=(body:object,status=200)=>NextResponse.json(body,{status,headers});
 const allowed=new Set(["received","reviewed","included","not_included"]);
 const authorized=(r:NextRequest)=>validSession(r.cookies.get(cookieName)?.value);
-const cookieOptions={httpOnly:true,secure:true,sameSite:"strict" as const,path:"/"};
+const cookieOptions=sessionCookieOptions;
 export async function GET(req:NextRequest){
- if(!moderatorConfigured())return reply({error:"Moderator access has not been configured."},503);
+ if(!canonicalRequest(req)||!moderatorConfigured())return reply({error:"Moderator access has not been configured."},503);
  if(!authorized(req))return reply({error:"Sign in required."},401);
  try{
   const sql=communitySql();
@@ -26,15 +26,10 @@ export async function GET(req:NextRequest){
  }catch{return reply({error:"Moderator data unavailable."},503);}
 }
 export async function POST(req:NextRequest){
- if(!moderatorConfigured())return reply({error:"Moderator access has not been configured."},503);
- if(req.headers.get("origin")!==new URL(req.url).origin)return reply({error:"Invalid origin."},403);
+ if(!canonicalRequest(req)||!moderatorConfigured())return reply({error:"Moderator access has not been configured."},503);
+ if(req.headers.get("origin")!=="https://todayingfw.ca")return reply({error:"Invalid origin."},403);
  let body:Record<string,unknown>;try{body=await readBody(req);}catch{return reply({error:"Invalid request."},400);}
  try{
-  if(body.action==="login"){
-   if(!await permitLogin(req))return reply({error:"Too many attempts. Try again after the hour changes."},429);
-   if(!passwordMatches(body.password))return reply({error:"Sign-in failed."},401);
-   const res=reply({ok:true});res.cookies.set(cookieName,issueSession(),{...cookieOptions,maxAge:3600});return res;
-  }
   if(body.action==="logout"){const res=reply({ok:true});res.cookies.set(cookieName,"",{...cookieOptions,maxAge:0});return res;}
   if(!authorized(req))return reply({error:"Sign in required."},401);
   if(body.action!=="review"||typeof body.id!=="string"||! /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i.test(body.id)||typeof body.status!=="string"||!allowed.has(body.status)||typeof body.feedback!=="string"||body.feedback.length>500||typeof body.updated_at!=="string"||!Number.isFinite(Date.parse(body.updated_at)))return reply({error:"Invalid review."},400);

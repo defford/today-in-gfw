@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JournalNav from "@/components/JournalNav";
 import { notFound } from "next/navigation";
 import { topics, topicBySlug, topicEvidence, topicDate } from "@/lib/knowledge";
 import { gfwLocalDate } from "@/lib/civic-issues";
@@ -16,8 +17,8 @@ export default async function TopicPage({params}:Props){
  const t=topicBySlug((await params).slug);if(!t)notFound();
  const {essays,issues,findings}=topicEvidence(t);
  const today=gfwLocalDate();
- return <main className="movement-page">
-  <div className="wrap movement-nav"><Link href="/knowledge">← Understand our town</Link><Link href="/faq">FAQ</Link></div>
+ return <><JournalNav/><main className="movement-page">
+  <div className="wrap movement-nav"><Link href="/knowledge">← Understand our town</Link></div>
   <section className="movement-banner"><div className="wrap"><p className="movement-kicker">{t.title}</p><h1>{t.question}</h1><p>{t.intro}</p></div></section>
   <div className="wrap movement-content knowledge-content resident-content">
     <section><h2>Why it matters to you</h2><p>{t.household}</p></section>
@@ -27,5 +28,5 @@ export default async function TopicPage({params}:Props){
     {findings.length>0&&<section><h2>What residents are telling us</h2>{findings.map(f=><article className="knowledge-record" key={f.id}><h3>{f.title}</h3><p>{f.summary}</p><Link href={`/our-future/findings#${f.id}`}>Read the findings ↗</Link></article>)}</section>}
     <section><h2>Other topics</h2><div className="knowledge-related">{topics.filter(x=>x.slug!==t.slug).map(x=><Link key={x.slug} href={`/knowledge/${x.slug}`}>{x.title} ↗</Link>)}</div></section>
   </div>
- </main>;
+ </main></>;
 }

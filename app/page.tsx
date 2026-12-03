@@ -1,3 +1,4 @@
+import heroStyles from "./resident-hero.module.css";
 import EventCalendar from "@/components/EventCalendar";
 import JournalNav from "@/components/JournalNav";
 import Stories from "@/components/Stories";
@@ -21,19 +22,19 @@ export default function Page() {
 
   <JournalNav/>
   <main id="home">
-    <section className="hero resident-hero"><div className="wrap hero-layout">
-      <div className="hero-main">
-        <p className="hero-label">{fullToday} · GRAND FALLS-WINDSOR</p>
-        <h1>Our town.<br/><i>Our future.</i></h1>
-        <p className="hero-deck">Find things to do, keep up with local decisions and help shape a more prosperous Grand Falls-Windsor.</p>
-        <div className="resident-quicklinks" aria-label="What would you like to do?">
-          <a className="btn btn-cream" href="#events">Find things to do <span aria-hidden="true">↓</span></a>
-          <a className="hero-text-link" href="#stories">Catch up on local news <span aria-hidden="true">↓</span></a>
-          <a className="hero-text-link" href="/issues">See decisions affecting us <span aria-hidden="true">↗</span></a>
-          <a className="hero-text-link" href="/our-future">Get involved <span aria-hidden="true">↗</span></a>
+    <section className={heroStyles.hero} data-testid="resident-hero"><div className={heroStyles.layout}>
+      <div className={heroStyles.copy}>
+        <p className={heroStyles.date}>{fullToday} · Grand Falls-Windsor</p>
+        <h1 className={heroStyles.title}>Our town.<br/><i>Our future.</i></h1>
+        <p className={heroStyles.deck}>Find things to do, keep up with local decisions and help shape a more prosperous Grand Falls-Windsor.</p>
+        <div className={heroStyles.actions} aria-label="What would you like to do?">
+          <a className={`${heroStyles.action} ${heroStyles.primary}`} href="#events">Find things to do <span className={heroStyles.arrow} aria-hidden="true">↓</span></a>
+          <a className={heroStyles.action} href="#stories">Catch up on local news <span className={heroStyles.arrow} aria-hidden="true">↓</span></a>
+          <a className={heroStyles.action} href="/issues">See decisions affecting us <span className={heroStyles.arrow} aria-hidden="true">↗</span></a>
+          <a className={heroStyles.action} href="/our-future">Get involved <span className={heroStyles.arrow} aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <figure className="resident-landmark"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Harmsworth_Hall_2.jpg/1280px-Harmsworth_Hall_2.jpg" alt="Harmsworth Hall, the brick town hall on High Street in Grand Falls-Windsor" width="1280" height="683" loading="eager"/><figcaption>Harmsworth Hall · <a href="/credits">Photo credit</a></figcaption></figure>
+      <figure className={heroStyles.figure}><img className={heroStyles.photo} src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Harmsworth_Hall_2.jpg/1280px-Harmsworth_Hall_2.jpg" alt="Harmsworth Hall, the brick town hall on High Street in Grand Falls-Windsor" width="1280" height="683" loading="eager"/><figcaption className={heroStyles.caption}>Harmsworth Hall · <a href="/credits">Photo credit</a></figcaption></figure>
     </div></section>
     <CivicActions stories={storiesData.stories} today={today} />
     <section id="events" className="section events-section resident-section"><div className="wrap">

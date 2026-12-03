@@ -14,6 +14,7 @@ export default function CommunityParticipation({open,configured}:{open:boolean;c
   const [prompt,setPrompt] = useState<string>("pride");
   const [response,setResponse] = useState("");
   const [consent,setConsent] = useState(false);
+  const [adultConfirmed,setAdultConfirmed] = useState(false);
   const [website,setWebsite] = useState("");
   const [receipt,setReceipt] = useState("");
   const [lookup,setLookup] = useState("");
@@ -26,9 +27,9 @@ export default function CommunityParticipation({open,configured}:{open:boolean;c
     if (busy) return;
     setBusy(true);setError("");
     try {
-      const data=await request({action:"submit",prompt,response,consent,website});
+      const data=await request({action:"submit",prompt,response,consent,adultConfirmed,website});
       if (!data.receipt) throw new Error("A receipt could not be confirmed.");
-      setReceipt(data.receipt);setLookup(data.receipt);setResponse("");setConsent(false);setStatus(null);
+      setReceipt(data.receipt);setLookup(data.receipt);setResponse("");setConsent(false);setAdultConfirmed(false);setStatus(null);
     } catch(e) {setError(e instanceof Error?e.message:"Please try again.");}
     finally {setBusy(false);}
   }
@@ -49,10 +50,11 @@ export default function CommunityParticipation({open,configured}:{open:boolean;c
       <textarea id="community-response" value={response} onChange={e=>setResponse(e.target.value)} minLength={10} maxLength={1500} required rows={5} aria-describedby="community-length"/>
       <small id="community-length">{response.length}/1500 characters</small>
       <div hidden aria-hidden="true"><label htmlFor="community-website">Website</label><input id="community-website" value={website} onChange={e=>setWebsite(e.target.value)} tabIndex={-1} autoComplete="off"/></div>
+      <label className="participation-consent"><input type="checkbox" checked={adultConfirmed} onChange={e=>setAdultConfirmed(e.target.checked)} required/><span>I confirm that I am 19 years of age or older.</span></label>
       <label className="participation-consent"><input type="checkbox" checked={consent} onChange={e=>setConsent(e.target.checked)} required/><span>I understand the <a href="/participation-privacy" target="_blank" rel="noreferrer">participation privacy notice</a> and agree that my response may inform non-identifying community findings. I have not included private information about myself or others.</span></label>
-      <button className="btn btn-outline" type="submit" disabled={busy||!consent||response.trim().length<10||Boolean(receipt)}>{busy?"Working…":"Submit privately"}</button>
+      <button className="btn btn-outline" type="submit" disabled={busy||!consent||!adultConfirmed||response.trim().length<10||Boolean(receipt)}>{busy?"Working…":"Submit privately"}</button>
       {receipt && <div className="participation-receipt" role="status"><strong>Thank you. Your contribution was received.</strong><p>Save this private code now. You can check your contribution or withdraw it using this code. It cannot be recovered if lost. Do not share it publicly.</p><label htmlFor="new-receipt">Your private receipt</label><input id="new-receipt" readOnly value={receipt} onFocus={e=>e.target.select()}/><button type="button" className="btn btn-outline" onClick={()=>setReceipt("")}>I have saved my code</button></div>}
-    </form>:<div><h3>Contributions are not open yet</h3><p>We are preparing a safe, private way for residents to take part. The first question and initiative plan are available now.</p></div>}
+    </form>:<div><h3>Contributions are not open yet</h3><p>We are preparing a safe, private way for residents to take part. The initial pilot will be limited to residents aged 19 and older. The first question and initiative plan are available now.</p></div>}
     {configured && <form className="participation-form participation-tracker" onSubmit={e=>{e.preventDefault();void track("status");}}>
       <h3>Follow your contribution</h3>
       <p>Use your receipt to check whether your response has been considered, or to withdraw it. No account is needed.</p>

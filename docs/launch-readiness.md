@@ -10,6 +10,8 @@ Public contributions remain closed. This is a launch audit, not launch authoriza
 - Both scheduled engines updated with P2 handoff protocol, existing schedules and publication boundaries preserved. Confirm their first subsequent run follows the protocol.
 - Official December 1 election result verified and correction prepared; November 25 tourism-commercial proposal has a December 4 comment deadline and is separate from the residential amendment. These editorial updates require successful CI, preview and production verification.
 
+- Interim policies approved by the responsible operator on December 3, 2026: 19+ initial pilot (self-attestation; no DOB or identification collection), 180-day original contribution retention and seven-day rate-limit record retention. Implementation and testing do not authorize opening collection.
+
 ## Launch acceptance gates
 | Gate | Status / required action |
 |---|---|
@@ -18,13 +20,13 @@ Public contributions remain closed. This is a launch audit, not launch authoriza
 | Under-one-minute contribution | Form implemented, closed; conduct real timed tests with synthetic data in isolated preview. |
 | Feedback loop | Isolated HTTP receipt/review/withdraw lifecycle passed; verify human reviewer workflow in pilot. |
 | Initiative | 90-day plan exists; choose launch date only after other gates pass. |
-| Accountability/privacy | Primary human reviewer and public role mailbox confirmed; approve retention, backup/log policy, youth safeguards and escalation procedures. Verify abuse limits. |
+| Accountability/privacy | Primary human reviewer and public role mailbox confirmed; interim 19+ and retention policies approved; verify enforcement, backup/log policy, escalation procedures and abuse limits. |
 | Small resident pilot | Outstanding; invite a small diverse group once test environment and safeguards are approved. |
 | Operational capacity | Primary moderator assigned; confirm response expectations, weekly public synthesis and backup coverage. |
 | Retention | Verify first authorized scheduled cleanup and monitoring; no real data should be collected before approval. |
 
 ## Proposed initial operating approach
-- A small, invitation-only adult pilot first; do not treat children as eligible without an agreed age-appropriate process.
+- A small, invitation-only pilot for residents 19+; approved interim policy. Do not admit minors without a separately agreed age-appropriate process.
 - Interim operator/moderator confirmed; hello@todayingfw.ca is the designated role mailbox, with two-way email tested by the owner. Do not publish a personal address.
 - Review contributions for relevance, safety and identifiers; keep raw data private, publish only reviewed non-identifying findings. Provide receipt feedback without other residents' details.
 - Propose weekly progress summaries and report uncertainties, selection bias and corrections; do not promise response times until staffing is confirmed.

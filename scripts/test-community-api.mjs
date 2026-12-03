@@ -11,12 +11,15 @@ async function call(body,expected) {
   assert.match(r.headers.get("cache-control")||"",/no-store/);
   return r.json();
 }
-const valid={action:"submit",prompt:"pride",response:"Synthetic acceptance test; not a resident contribution.",consent:true};
+const valid={action:"submit",prompt:"pride",response:"Synthetic acceptance test; not a resident contribution.",consent:true,adultConfirmed:true};
 if(mode==="closed"){
   await call(valid,503);
   console.log("Closed submission gate passed");
 }else{
   await call({...valid,consent:false},400);
+  await call({...valid,adultConfirmed:false},400);
+  const {adultConfirmed: _ignored,...noAgeConfirmation}=valid;
+  await call(noAgeConfirmation,400);
   await call({...valid,prompt:"invalid"},400);
   await call({...valid,response:"short"},400);
   await call({...valid,website:"bot"},400);

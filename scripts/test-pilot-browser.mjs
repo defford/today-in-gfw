@@ -22,6 +22,21 @@ try {
    else {json={status:reviewed?"reviewed":"received",feedback:reviewed?"Synthetic moderator feedback.":null,updated_at:"2026-12-03T12:00:00Z"};}
    await route.fulfill({status,json});
   });
+  await page.goto(origin+"/");
+  await page.getByRole("link",{name:/Find things to do/}).waitFor();
+  await page.getByRole("link",{name:/Catch up on local news/}).waitFor();
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"Homepage overflows");
+  if(viewport.width<761){
+   await page.getByRole("button",{name:"Open navigation menu"}).click();
+   await page.getByRole("navigation",{name:"Mobile navigation"}).getByRole("link",{name:/^FAQ/}).click();
+  }else{
+   await page.getByRole("navigation",{name:"Main navigation"}).getByRole("link",{name:"FAQ",exact:true}).click();
+  }
+  await page.waitForURL("**/faq");
+  await page.getByText("What is Today in GFW?",{exact:true}).waitFor();
+  await page.getByText("What can I do here?",{exact:true}).click();
+  await page.getByRole("link",{name:"Find local events and activities."}).waitFor();
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"FAQ overflows");
   await page.goto(origin+"/our-future");
   const submit=page.getByRole("button",{name:"Submit privately"});
   assert.ok(await submit.isDisabled());

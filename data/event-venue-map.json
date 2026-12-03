@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "reviewed": "2026-12-03",
+  "sourceRegistry": "https://docs.google.com/spreadsheets/d/1mMjJ-nRP0fJ6arDWCaxv-Z6Brgtq1-_ToisKdEdVZgM/edit",
+  "rules": "Only exact venue matches with documented basis; venue mapping does not independently verify event date/time. If venue changes or inferred by organizer name only, hold for verification. Do not assume municipality for unknown venues. Preserve exact town field.",
+  "venues": {
+    "Corduroy Brook Nature Centre & Trail": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://www.corduroybrook.org/nature-centre-2-2/"
+    },
+    "Lionel Kelland Hospice, Solas Room 2F": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "The Terrace": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Waynes World": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Lionel Kelland Hospice, Solas Room 2nd floor": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Legion (GFW)": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Grand Rodeo Lounge & Cafe": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Legion GFW": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Chappy's": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Sprucewood Academy": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Gordon Pinsent Centre for the Arts": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Queen Street Dinner Theatre": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://www.queenstreetdinnertheatre.com/contact-us/"
+    },
+    "Kelly's Pub": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Legion Branch 012, GFW": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Beaumont Hamel Armoury, Memorial Avenue (parade to Cenotaph)": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Jim's Groceteria (front room)": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "CHEV 94.5 FM (Valley Radio)": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Corduroy Brook Nature Centre, 2 Conservation Place": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://www.corduroybrook.org/nature-centre-2-2/"
+    },
+    "The Cathedral of the Immaculate Conception (Father Joseph Uy)": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "The Art Emporium, 136 Main St, GFW": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Gordon Pinsent Centre": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "First Step Home, 83 King Street, Grand Falls-Windsor": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "GFW Community Kitchen, St. Alban's Anglican Church, 13 Masters Avenue, Grand Falls-Windsor": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Explicit municipality in registry venue",
+      "source": null
+    },
+    "The Terrace Pub & Patio": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Mt. Peyton": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Forest Park Primary": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Holy Trinity Anglican Church parish hall": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://onthegonl.ca/index.php/places/holy-trinity-grand-falls"
+    },
+    "Exploits Regional Curling Club, 49 Lincoln Road, Grand Falls-Windsor": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Church Road Park": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://grandfallswindsor.com/christmas-park-lighting-countdown-crew-recruitment/"
+    },
+    "Grand Falls-Windsor (route not announced)": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Legion Branch 012, Grand Falls-Windsor": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Memorial United Church": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Previously published venue classification; verify changes before reuse",
+      "source": "https://github.com/defford/today-in-gfw/blob/main/data/events.json"
+    },
+    "Corduroy Brook Nature Centre & Trail, 2 Conservation Place": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://www.corduroybrook.org/nature-centre-2-2/"
+    },
+    "Exploits Valley 50+ Club, 25 Edwards Place": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://grandfallswindsor.com/red-maple-festival-2026/"
+    },
+    "The Art Emporium, 136 Main St": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://www.morganartacademy.com/art-emporium"
+    },
+    "Salvation Army Grand Falls Citadel": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://find-open.ca/grand-falls-windsor/salvation-army-grand-falls-citadel-1874542"
+    },
+    "St. Alban's Hall": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://findachurch.ca/church/st-alban-grand-fallswindsor/"
+    },
+    "Grand Falls-Windsor (route not stated)": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Venue location confirmed from cited source; event details from registry",
+      "source": "https://grandfallswindsor.com/showme-events/santa-claus-parade-2026"
+    },
+    "Memorial United Church, Grand Falls-Windsor": {
+      "town": "Grand Falls-Windsor",
+      "basis": "Explicit municipality in registry venue",
+      "source": null
+    }
+  },
+  "withheld": [
+    [
+      "EVT-045",
+      "No schedule stated"
+    ],
+    [
+      "EVT-122",
+      "Botwood"
+    ],
+    [
+      "EVT-140",
+      "School named as presenter; venue inferred, not confirmed on flyer"
+    ],
+    [
+      "EVT-142",
+      "Norris Arm"
+    ],
+    [
+      "EVT-148",
+      "Norris Arm"
+    ],
+    [
+      "EVT-149",
+      "Venue unknown"
+    ],
+    [
+      "EVT-153",
+      "Bishop's Falls"
+    ]
+  ]
+}

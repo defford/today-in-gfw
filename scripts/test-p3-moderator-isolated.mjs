@@ -1,0 +1,50 @@
+import assert from "node:assert/strict";
+import { randomBytes,createHash } from "node:crypto";
+import { spawn } from "node:child_process";
+import { neon } from "@neondatabase/serverless";
+const db=process.env.GFW_TEST_DATABASE_URL;
+assert.ok(db&&process.env.VERCEL_ENV==="preview","Dedicated preview build only");
+assert.notEqual(new URL(db).hostname,new URL(process.env.DATABASE_URL).hostname,"Test DB must be isolated");
+const sql=neon(db);const [before]=await sql`select count(*)::int as n from public.community_contributions`;assert.equal(before.n,0,"Synthetic DB must have no responses");
+const secret=randomBytes(32).toString("hex"),cron=randomBytes(32).toString("hex");
+const base="http://127.0.0.1:3100",origin="http://localhost:3100";
+const child=spawn(process.execPath,["node_modules/next/dist/bin/next","start","-H","127.0.0.1","-p","3100"],{env:{...process.env,VERCEL_ENV:"production",VERCEL:"0",DATABASE_URL:db,GFW_PARTICIPATION_OPEN:"true",GFW_RATE_SECRET:randomBytes(32).toString("hex"),GFW_MODERATOR_SECRET:secret,CRON_SECRET:cron},stdio:"ignore"});
+let receipt,cookie;
+async function call(path,status,{body,headers={}}={}){
+ const r=await fetch(base+path,{method:body?"POST":"GET",headers:{...(body?{"content-type":"application/json",origin}:{}),...headers},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(15000)});
+ assert.equal(r.status,status,path+" unexpected status");assert.match(r.headers.get("cache-control")||"",/no-store/);
+ return {body:await r.json(),headers:r.headers};
+}
+try{
+ let ready=false;for(let i=0;i<30;i++){try{if((await fetch(base+"/our-future",{signal:AbortSignal.timeout(2000)})).ok){ready=true;break;}}catch{}await new Promise(r=>setTimeout(r,1000));}assert.ok(ready);
+ const page=await fetch(base+"/our-future");assert.match(await page.text(),/19 years of age or older/);
+ await call("/api/moderator",401);
+ await call("/api/moderator",403,{body:{action:"login",password:secret},headers:{origin:"https://example.invalid"}});
+ await call("/api/moderator",401,{body:{action:"login",password:"incorrect-test-secret"}});
+ const login=await call("/api/moderator",200,{body:{action:"login",password:secret}});
+ const setCookie=login.headers.get("set-cookie")||"";assert.match(setCookie,/HttpOnly/i);assert.match(setCookie,/Secure/i);assert.match(setCookie,/SameSite=strict/i);assert.match(setCookie,/Max-Age=3600/i);cookie=setCookie.split(";")[0];
+ const auth={cookie};await call("/api/moderator",401,{headers:{cookie:cookie.slice(0,-1)+(cookie.endsWith("a")?"b":"a")}});
+ const valid={action:"submit",prompt:"pride",response:"Synthetic moderator lifecycle test; not a resident response.",consent:true};
+ await call("/api/community",400,{body:valid});await call("/api/community",400,{body:{...valid,adultConfirmed:false}});await call("/api/community",400,{body:{...valid,adultConfirmed:true,consent:false}});
+ receipt=(await call("/api/community",201,{body:{...valid,adultConfirmed:true}})).body.receipt;
+ assert.match(receipt,/^[a-f0-9]{64}$/);
+ const listing=(await call("/api/moderator?status=received",200,{headers:auth})).body;
+ assert.equal(listing.rows.length,1);const row=listing.rows[0];assert.ok(!("receipt_hash" in row));assert.equal(row.response,valid.response);assert.equal(listing.counts[0].count,1);
+ const review={action:"review",id:row.id,status:"reviewed",feedback:"Synthetic review only",updated_at:row.updated_at};
+ await call("/api/moderator",401,{body:review});
+ await call("/api/moderator",403,{body:review,headers:{...auth,origin:"https://example.invalid"}});
+ await call("/api/moderator",200,{body:review,headers:auth});
+ await call("/api/moderator",409,{body:review,headers:auth});
+ const state=(await call("/api/community",200,{body:{action:"status",receipt}})).body;assert.equal(state.status,"reviewed");assert.equal(state.feedback,"Synthetic review only");
+ await call("/api/community",200,{body:{action:"withdraw",receipt}});receipt=undefined;
+ assert.equal((await call("/api/moderator?status=all",200,{headers:auth})).body.rows.length,0);
+ const hash=createHash("sha256").update(randomBytes(32)).digest("hex");
+ await sql`insert into public.community_contributions(receipt_hash,prompt_id,response,created_at) values (${hash},'pride','Synthetic expired response',now()-interval '181 days')`;
+ await sql`insert into public.community_rate_limits(bucket,window_start,attempts) values (${"synthetic-expired-"+randomBytes(8).toString("hex")},now()-interval '8 days',1)`;
+ await call("/api/community-retention",401);
+ const result=(await call("/api/community-retention",200,{headers:{authorization:"Bearer "+cron}})).body;assert.equal(result.contributionsRemoved,1);assert.ok(result.rateRecordsRemoved>=1);
+ const health=(await call("/api/moderator",200,{headers:auth})).body.retention;assert.equal(health.contributions_removed,1);assert.ok(Date.parse(health.last_success_at)>Date.now()-60000);
+ const logout=await call("/api/moderator",200,{body:{action:"logout"},headers:auth});assert.match(logout.headers.get("set-cookie")||"",/Max-Age=0/i);await call("/api/moderator",401);
+ const [after]=await sql`select count(*)::int as n from public.community_contributions`;assert.equal(after.n,0);
+ console.log("P3 MODERATOR ISOLATED ACCEPTANCE PASS: authorization, origin, cookie flags, tampered session rejection, age gate, review and stale update, receipt feedback, withdrawal, retention health, logout");
+}finally{if(receipt){try{await call("/api/community",200,{body:{action:"withdraw",receipt}})}catch{}}child.kill("SIGTERM");}

@@ -144,6 +144,46 @@ const calendar = readFileSync(new URL('../components/EventCalendar.tsx', import.
 check(homepage.includes('eventsData.events.filter((event) => event.town === "Grand Falls-Windsor")'), 'Homepage must pass only GFW events to the public calendar');
 check(calendar.includes('events.filter(e => e.town === "Grand Falls-Windsor")'), 'Calendar must not display events outside GFW');
 
+// P2: public knowledge references and reviewed community synthesis.
+const knowledge = load('data/knowledge-topics.json');
+const synthesis = load('data/community-findings.json');
+check(knowledge.schemaVersion === 1 && Array.isArray(knowledge.topics), 'Knowledge: invalid schema');
+check(synthesis.schemaVersion === 1 && Array.isArray(synthesis.findings), 'Community findings: invalid schema');
+const topics = Array.isArray(knowledge.topics) ? knowledge.topics : [];
+const findings = Array.isArray(synthesis.findings) ? synthesis.findings : [];
+const issueSlugs = new Set(cases.map(c => c.slug));
+const topicSlugs = new Set(topics.map(t => t.slug));
+const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const textList = (v) => Array.isArray(v) && v.every(nonempty);
+unique(topics.map(t => t.slug), 'Knowledge topic slugs');
+for (const t of topics) {
+  const id = 'Topic ' + t.slug;
+  check(typeof t.slug === 'string' && slugPattern.test(t.slug), id + ': invalid slug');
+  for (const k of ['title','question','intro','household']) check(nonempty(t[k]), id + ': missing ' + k);
+  check(Array.isArray(t.essays) && t.essays.every(s => slugs.has(s)), id + ': unknown essay');
+  check(Array.isArray(t.issues) && t.issues.every(s => issueSlugs.has(s)), id + ': unknown case');
+  check(textList(t.questions) && t.questions.length > 0, id + ': requires open questions');
+  unique(t.essays ?? [], id + ' essay links');
+  unique(t.issues ?? [], id + ' case links');
+  check((t.essays?.length ?? 0) + (t.issues?.length ?? 0) > 0, id + ': needs a source-linked record');
+}
+for (const a of posts) check(topics.some(t => t.essays?.includes(a.slug)), 'Unmapped essay: ' + a.slug);
+for (const i of cases) check(topics.some(t => t.issues?.includes(i.slug)), 'Unmapped civic case: ' + i.slug);
+unique(findings.map(f => f.id), 'Community finding IDs');
+const findingFields = new Set(['id','topic','title','published','updated','summary','methodology','limitations','commonGround','differences','questions','nextSteps','sources','revisions']);
+for (const f of findings) {
+  const id = 'Finding ' + f.id;
+  check(Object.keys(f).every(k => findingFields.has(k)), id + ': unexpected field; raw contribution data is prohibited');
+  check(typeof f.id === 'string' && slugPattern.test(f.id), id + ': invalid ID');
+  check(topicSlugs.has(f.topic), id + ': unknown topic');
+  for (const k of ['title','summary','methodology','limitations']) check(nonempty(f[k]), id + ': missing ' + k);
+  check(isISODate(f.published) && isISODate(f.updated) && f.updated >= f.published, id + ': invalid dates');
+  for (const k of ['commonGround','differences','questions','nextSteps']) check(textList(f[k]), id + ': invalid ' + k);
+  check(Array.isArray(f.sources) && f.sources.every(s => nonempty(s.label) && isSourceURL(s.url)), id + ': invalid sources');
+  check(Array.isArray(f.revisions) && f.revisions.length > 0 && f.revisions.every(r => isISODate(r.date) && r.date >= f.published && r.date <= f.updated && nonempty(r.note)) && f.revisions.some(r => r.date === f.updated), id + ': incomplete revision history');
+}
+console.log('Knowledge structure: ' + topics.length + ' topics, ' + findings.length + ' reviewed community findings (privacy and factual review still required).');
+
 if (errors.length) {
   console.error(`Editorial content validation failed (${errors.length}):\n` + errors.map(e => ` - ${e}`).join('\n'));
   process.exit(1);

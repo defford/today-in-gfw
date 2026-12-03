@@ -281,3 +281,19 @@
 .participation-text-button{border:0;background:none;color:#824329;padding:8px 0;text-decoration:underline;text-underline-offset:3px}
 .participation-error{color:#8a2929!important;font-weight:700}
 .participation-form :is(input,select,textarea,button):focus-visible{outline:3px solid #b86d4c;outline-offset:3px}
+
+/* P2: public topic dossiers, linked evidence and transparent review dates. */
+.knowledge-content{max-width:1100px}
+.knowledge-grid article{display:flex;flex-direction:column;gap:8px}
+.knowledge-grid .movement-kicker{font-size:11px;letter-spacing:.08em;font-weight:700;color:#86593f;margin:0}
+.knowledge-grid h3{margin:0;font-size:clamp(25px,3vw,34px)}
+.knowledge-grid h3 a{text-decoration:none}
+.knowledge-grid .knowledge-meta{font-size:12px;color:#64766b;margin-top:auto}
+.knowledge-record{border:1px solid var(--line);background:var(--paper);padding:clamp(18px,3vw,28px);margin:18px 0}
+.knowledge-record h3{font:500 27px/1.2 var(--serif);color:var(--green);margin:0 0 12px}
+.knowledge-record p,.knowledge-content li{font-size:15px;line-height:1.7;color:#52655a}
+.knowledge-content li+li{margin-top:8px}
+.knowledge-record .movement-kicker{font-size:10px;color:#86593f;font-weight:700;margin:0 0 8px}
+.knowledge-record .knowledge-review-note{border-left:3px solid #a56248;padding-left:12px;font-size:13px;font-weight:700;color:#81513b}
+.knowledge-related{display:flex;flex-wrap:wrap;gap:12px 22px}
+.knowledge-content a:focus-visible{outline:3px solid #b86d4c;outline-offset:4px}

@@ -45,7 +45,7 @@ export default function CivicIssuesPage() {
       <h2>What this tracker can—and can't—tell you.</h2>
       <p>We separate documented developments from interpretation and unresolved questions. Dates labelled <strong>scheduled</strong> indicate plans, not proof that an event occurred. Stage labels describe our latest verified understanding, not an official legal determination.</p>
       <p>{civicIssueData.editorialNote} Today in GFW is independently published and is not affiliated with the Town of Grand Falls-Windsor.</p>
-      <Link href="/bigger-picture">Explore longer research essays ↗</Link>
+      <Link href="/knowledge">Explore the living knowledge base ↗</Link>
     </div></section>
   </main></>;
 }

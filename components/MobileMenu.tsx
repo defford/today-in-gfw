@@ -7,6 +7,7 @@ const links = [
   { href: "/#stories", label: "The briefing" },
   { href: "/issues", label: "Civic tracker" },
   { href: "/#events", label: "What's on" },
+  { href: "/knowledge", label: "Understand our town" },
   { href: "/bigger-picture", label: "The bigger picture" },
   { href: "/our-future", label: "Our first initiative" },
   { href: "/charter", label: "Founding charter" },

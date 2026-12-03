@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "topics": [
+    {
+      "slug": "identity",
+      "title": "Identity & heritage",
+      "question": "What makes us one community?",
+      "intro": "Understand the histories, industries and traditions that shape our town, and how they might inform our future.",
+      "household": "Belonging, local pride and continuity between generations.",
+      "essays": [
+        "two-towns-one-future"
+      ],
+      "issues": [],
+      "questions": [
+        "Which aspects of our shared heritage do residents most want to carry forward?",
+        "Where do experiences of belonging differ across generations and neighbourhoods?"
+      ]
+    },
+    {
+      "slug": "housing",
+      "title": "Housing & neighbourhoods",
+      "question": "How can our town grow well?",
+      "intro": "Follow housing proposals, affordability, servicing and the public spaces that connect neighbourhoods.",
+      "household": "Housing availability, household costs, access to services and walkability.",
+      "essays": [
+        "housing-proposals-to-homes"
+      ],
+      "issues": [
+        "lincoln-road-land-use",
+        "scott-avenue-housing"
+      ],
+      "questions": [
+        "Which housing needs are least well served today?",
+        "How can additional housing and accessible public space reinforce one another?"
+      ]
+    },
+    {
+      "slug": "economy",
+      "title": "Economy & opportunity",
+      "question": "How does regional growth benefit local households?",
+      "intro": "Explore employment, skills, local businesses and the ability to retain value from regional investment.",
+      "household": "Income, career opportunities, business growth and long-term economic resilience.",
+      "essays": [
+        "regional-work-local-livelihoods"
+      ],
+      "issues": [
+        "highway-twinning-gfw"
+      ],
+      "questions": [
+        "What skills and suppliers are most needed by regional projects?",
+        "How much regional investment translates into sustained local income?"
+      ]
+    },
+    {
+      "slug": "culture",
+      "title": "Culture & everyday life",
+      "question": "How can everyone find their place?",
+      "intro": "Understand the connections, activities, creative talent and gathering places that enrich everyday life.",
+      "household": "Access to affordable recreation, arts, social connection and activities across ages.",
+      "essays": [
+        "gathering-place"
+      ],
+      "issues": [],
+      "questions": [
+        "Which barriers prevent residents from taking part in local activities?",
+        "Which experiences are missing for particular age groups?"
+      ]
+    },
+    {
+      "slug": "public-realm",
+      "title": "Infrastructure & public spaces",
+      "question": "How can our shared places serve us better?",
+      "intro": "Explore the river, routes, municipal infrastructure and the trade-offs between access, maintenance and cost.",
+      "household": "Safety, accessibility, transportation and dependable municipal services.",
+      "essays": [
+        "river-as-civic-spine"
+      ],
+      "issues": [
+        "highway-twinning-gfw",
+        "lincoln-road-land-use"
+      ],
+      "questions": [
+        "Which walking and recreation connections matter most to residents?",
+        "What maintenance and access improvements offer the greatest everyday benefit?"
+      ]
+    },
+    {
+      "slug": "civic-life",
+      "title": "Civic life & participation",
+      "question": "How do we make decisions together?",
+      "intro": "Follow public decision processes and explore ways to build shared understanding without requiring unanimity.",
+      "household": "Clearer decisions, meaningful opportunities to participate and public accountability.",
+      "essays": [],
+      "issues": [
+        "municipal-by-election-2026"
+      ],
+      "questions": [
+        "How can residents understand what becomes of their input?",
+        "Which participation methods are accessible to people who do not attend public meetings?"
+      ]
+    }
+  ]
+}

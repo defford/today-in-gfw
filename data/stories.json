@@ -4,6 +4,25 @@
   "lastReviewed": "2026-12-03",
   "stories": [
     {
+      "id": "STORY-TOURISM-2026-11-25",
+      "date": "2026-11-25",
+      "updated": "2026-12-03",
+      "topic": "Planning & heritage",
+      "importance": "Public comment deadline December 4",
+      "title": "Grand Falls House area: proposed tourism-commercial zoning",
+      "summary": "A November 25 Town notice proposes tourism-commercial land use and zoning changes on Lincoln Road near Grand Falls House. The proposal aims to support heritage-related tourism and amenities for residents. It is distinct from the earlier residential amendment.",
+      "why": "Residents can examine how the proposal might affect heritage, public access, recreation space and local economic activity. The notice is not proof of final approval.",
+      "source": "Town of Grand Falls-Windsor — November 25 proposed change",
+      "sourceUrl": "https://grandfallswindsor.com/notice-of-proposed-change-17/",
+      "deadline": "December 4",
+      "readTime": "2 min",
+      "action": {
+        "deadlineLabel": "Written comments by December 4",
+        "text": "Submit a signed written statement to the Development Department or email planning@townofgfw.com by December 4. Consult the official notice for amendment details.",
+        "until": "2026-12-04"
+      }
+    },
+    {
       "id": "STORY-06",
       "date": "2026-10-13",
       "updated": "2026-12-03",

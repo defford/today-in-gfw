@@ -14,7 +14,7 @@ const base="http://127.0.0.1:3100";
 const child=spawn(process.execPath,["node_modules/next/dist/bin/next","start","-H","127.0.0.1","-p","3100"],{env:{...process.env,DATABASE_URL:db,GFW_PARTICIPATION_OPEN:"true",GFW_RATE_SECRET:randomBytes(32).toString("hex"),CRON_SECRET:cronSecret,VERCEL:"0"},stdio:"ignore"});
 let receipt;
 async function post(body,status){
- const r=await fetch(base+"/api/community",{method:"POST",headers:{"content-type":"application/json",origin:base},body:JSON.stringify(body),signal:AbortSignal.timeout(15000)});
+ const r=await fetch(base+"/api/community",{method:"POST",headers:{"content-type":"application/json",origin:"http://localhost:3100"},body:JSON.stringify(body),signal:AbortSignal.timeout(15000)});
  assert.equal(r.status,status,"Unexpected API response");
  assert.match(r.headers.get("cache-control")||"",/no-store/);
  return r.json();

@@ -14,11 +14,12 @@ export async function GET(req: Request) {
   }
   try {
     const sql = communitySql();
-    const [[contributions],[limits]] = await sql.transaction([
-      sql`with removed as (delete from public.community_contributions where created_at < now() - interval '180 days' returning id) select count(*)::int as count from removed`,
-      sql`with removed as (delete from public.community_rate_limits where window_start < now() - interval '7 days' returning bucket) select count(*)::int as count from removed`
-    ]);
-    return NextResponse.json({ok:true,contributionsRemoved:contributions.count,rateRecordsRemoved:limits.count},{headers:{"Cache-Control":"no-store"}});
+    const [result] = await sql`with contributions as (delete from public.community_contributions where created_at < now() - interval '180 days' returning id), limits as (delete from public.community_rate_limits where window_start < now() - interval '7 days' returning bucket)
+    insert into public.community_retention_health as h(singleton,last_success_at,contributions_removed,rate_records_removed)
+    values (true,now(),(select count(*)::int from contributions),(select count(*)::int from limits))
+    on conflict(singleton) do update set last_success_at=excluded.last_success_at,contributions_removed=excluded.contributions_removed,rate_records_removed=excluded.rate_records_removed
+    returning contributions_removed,rate_records_removed`;
+    return NextResponse.json({ok:true,contributionsRemoved:result.contributions_removed,rateRecordsRemoved:result.rate_records_removed},{headers:{"Cache-Control":"no-store"}});
   } catch {
     return NextResponse.json({error:"Retention failed"},{status:503,headers:{"Cache-Control":"no-store"}});
   }

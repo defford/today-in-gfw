@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JournalNav from "@/components/JournalNav";
 import { topics } from "@/lib/knowledge";
 
 export const metadata: Metadata = {title:"Understand our town · Today in GFW",description:"A growing, source-linked record of what we know, what we are investigating and what remains unanswered in Grand Falls-Windsor.",alternates:{canonical:"/knowledge"}};
 
 export default function KnowledgePage(){
-  return <main className="movement-page">
-    <div className="wrap movement-nav"><Link href="/">← Today in GFW</Link><Link href="/faq">FAQ</Link></div>
+  return <><JournalNav/><main className="movement-page">
+
     <section className="movement-banner"><div className="wrap">
       
       <h1>Understand <em>our town.</em></h1>
@@ -21,5 +22,5 @@ export default function KnowledgePage(){
       })}</div></section>
       <p><Link href="/bigger-picture">Read local essays ↗</Link> · <Link href="/issues">Follow local decisions ↗</Link></p>
     </div>
-  </main>;
+  </main></>;
 }

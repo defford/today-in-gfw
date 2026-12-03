@@ -314,6 +314,71 @@
           "note": "Initial public tracker record assembled from the cited primary notices. Later steps and outcomes remain unconfirmed until independently verified."
         }
       ]
+    },
+    {
+      "slug": "grand-falls-house-tourism-zoning",
+      "title": "Grand Falls House area: proposed tourism-commercial zoning",
+      "theme": "Heritage & public space",
+      "location": "Lincoln Road",
+      "status": "Public consultation open",
+      "summary": "The November 25 notice proposes plan amendment 22, 2025 and regulations amendment 29, 2025 for tourism-commercial use near Grand Falls House.",
+      "whyItMatters": "Potential heritage amenities and commercial opportunities need to be considered alongside public access, recreation space and neighbourhood impacts.",
+      "stages": [
+        "Proposal",
+        "Public input",
+        "Decision",
+        "Registration and implementation"
+      ],
+      "currentStage": 1,
+      "lastChecked": "2026-12-03",
+      "nextCheck": "2026-12-05",
+      "nextToWatch": "Check the next published council record and any later hearing, adoption or registration notice.",
+      "known": [
+        "The Town published the proposed amendments on November 25.",
+        "The proposed changes include a tourism-commercial zone and redesignation of land currently designated for residential and open-space uses.",
+        "Signed written comments are invited through December 4."
+      ],
+      "openQuestions": [
+        "What site and access arrangements would ultimately be approved?",
+        "How will the proposal balance heritage preservation, recreation access and commercial use?",
+        "What decision or registration will follow the consultation?"
+      ],
+      "milestones": [
+        {
+          "date": "2026-11-25",
+          "label": "Proposal published",
+          "detail": "Town notice describes proposed tourism-commercial changes.",
+          "state": "occurred",
+          "sourceUrl": "https://grandfallswindsor.com/notice-of-proposed-change-17/"
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Comment deadline",
+          "detail": "Signed written representations are invited by this date.",
+          "state": "scheduled",
+          "sourceUrl": "https://grandfallswindsor.com/notice-of-proposed-change-17/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Town of Grand Falls-Windsor — November 25 Notice of Proposed Change",
+          "url": "https://grandfallswindsor.com/notice-of-proposed-change-17/",
+          "checked": "2026-12-03"
+        }
+      ],
+      "revisions": [
+        {
+          "date": "2026-12-03",
+          "kind": "initial",
+          "note": "Created separate case from the November 25 notice; not the residential amendment 25, 2025."
+        }
+      ],
+      "action": {
+        "title": "Comment on proposed tourism-commercial zoning",
+        "details": "Submit a signed statement to the Development Department or email planning@townofgfw.com by December 4. See official notice.",
+        "until": "2026-12-04",
+        "url": "https://grandfallswindsor.com/notice-of-proposed-change-17/"
+      }
     }
   ]
 }

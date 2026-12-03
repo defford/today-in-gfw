@@ -55,15 +55,15 @@ export default function CommunityParticipation({open,configured}:{open:boolean;c
       <button className="btn btn-outline" type="submit" disabled={busy||!consent||!adultConfirmed||response.trim().length<10||Boolean(receipt)}>{busy?"Working…":"Submit privately"}</button>
       {receipt && <div className="participation-receipt" role="status"><strong>Thank you. Your contribution was received.</strong><p>Save this private code now. You can check your contribution or withdraw it using this code. It cannot be recovered if lost. Do not share it publicly.</p><label htmlFor="new-receipt">Your private receipt</label><input id="new-receipt" readOnly value={receipt} onFocus={e=>e.target.select()}/><button type="button" className="btn btn-outline" onClick={()=>setReceipt("")}>I have saved my code</button></div>}
     </form>:<div><h3>Contributions are not open yet</h3><p>The first invitation-only pilot will be for residents aged 19 and older. Check back for updates.</p></div>}
-    {configured && <form className="participation-form participation-tracker" onSubmit={e=>{e.preventDefault();void track("status");}}>
-      <h3>Follow your contribution</h3>
+    {configured && <details className="resident-details participation-tracker" open={open}><summary>Already have a receipt?</summary><form className="participation-form" onSubmit={e=>{e.preventDefault();void track("status");}}>
+      
       <p>Already contributed? Check your status or withdraw your response.</p>
       <label htmlFor="community-receipt">Private receipt code</label><input id="community-receipt" value={lookup} onChange={e=>{setLookup(e.target.value);setStatus(null);setConfirmWithdrawal(false);}} autoComplete="off" spellCheck={false} maxLength={64} required/>
       <button className="btn btn-outline" disabled={busy||lookup.trim().length!==64}>Check status</button>
       {status?.status && <div className="participation-receipt" role="status"><strong>{statusLabels[status.status]??"Status unavailable"}</strong>{status.feedback&&<p>{status.feedback}</p>}{status.updated_at&&<p>Updated {new Date(status.updated_at).toLocaleDateString("en-CA",{timeZone:"America/St_Johns"})}</p>}<button className="participation-text-button" type="button" onClick={()=>setConfirmWithdrawal(true)}>Withdraw my contribution</button></div>}
       {confirmWithdrawal && <div><p>Withdraw your original response? Previously published non-identifying findings cannot necessarily be undone.</p><button type="button" className="btn btn-outline" disabled={busy} onClick={()=>void track("withdraw")}>Confirm withdrawal</button> <button type="button" onClick={()=>setConfirmWithdrawal(false)}>Cancel</button></div>}
       {status?.withdrawn && <p role="status">Your original contribution has been withdrawn.</p>}
-    </form>}
+    </form></details>}
     {error && <p role="alert" className="participation-error">{error}</p>}
   </div>;
 }

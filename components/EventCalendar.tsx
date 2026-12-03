@@ -63,14 +63,14 @@ function EventRow({ event: e }: { event: Occurrence }) {
   return <article className="event-row">
     <div className="event-day"><span>{month(e.date)}</span><strong>{e.date.slice(8)}</strong></div>
     <div className="event-info">
-      <div className="event-meta">{e.recurring ? "WEEKLY" : e.ongoing ? "FESTIVAL" : (e.category || "EVENT").toUpperCase()} <span className="town-mini">· {e.town}</span></div>
+      <div className="event-meta">{e.recurring ? "WEEKLY" : e.ongoing ? "FESTIVAL" : (e.category || "EVENT").toUpperCase()}</div>
       <h3 className="event-title">{e.title}</h3>
-      <p className="event-description">{e.time || "Time to be confirmed"}{e.recurring ? " · Repeats weekly" : ""}{e.ongoing ? " · Festival continues" : ""}</p>
+      <p className="event-description">{e.time || "Time to be confirmed"}{e.recurring ? "" : ""}{e.ongoing ? " · Festival continues" : ""}</p>
     </div>
-    <div className="event-place"><b>{e.venue || "Venue to be confirmed"}</b><span>{e.town}</span></div>
+    <div className="event-place"><b>{e.venue || "Venue to be confirmed"}</b></div>
     <div className="event-side">
       {price && <span className={isFree ? "price-free" : "price-paid"}>{isFree ? "FREE" : price}</span>}
-      {source ? <a className="event-source" href={source} target="_blank" rel="noopener noreferrer" aria-label={`View source post for ${e.title}`}>Source post ↗</a> : <span className="event-source" style={{ textDecoration: "none", color: "#96a19a" }} title="No public link in the supplied registry">Registry entry</span>}
+      {source ? <a className="event-source" href={source} target="_blank" rel="noopener noreferrer" aria-label={`View source post for ${e.title}`}>Source post ↗</a> : <span className="event-source" style={{ textDecoration: "none", color: "#96a19a" }} title="No public event link available">Check with organizer</span>}
     </div>
   </article>;
 }
@@ -93,7 +93,7 @@ export default function EventCalendar({ events, asOf, today }: { events: Registr
     </div><label className="search-box"><span aria-hidden="true">⌕</span><input type="search" aria-label="Search events" placeholder="Search events or places…" value={search} onChange={e => setSearch(e.target.value)} /></label></div>
     <div className="filter-row"><label className="filter-label" htmlFor="category-filter">INTEREST</label><select id="category-filter" value={category} onChange={e => setCategory(e.target.value)}><option value="all">Everything</option><option value="music">Music & nights out</option><option value="family">Family & kids</option><option value="arts">Arts & creativity</option><option value="markets">Markets & fairs</option><option value="community">Community</option></select><span className="event-count" aria-live="polite">{entries.length} {entries.length === 1 ? "listing" : "listings"}</span></div>
     <div className="event-list" id="event-list">
-      {entries.length === 0 && <div className="empty-state"><h3>Nothing listed here just yet.</h3><p>Try a wider date range or another interest. GFW events are added as they are verified.</p><button type="button" onClick={reset}>Reset event filters</button></div>}
+      {entries.length === 0 && <div className="empty-state"><h3>Nothing listed here just yet.</h3><p>Try a wider date range or another interest. </p><button type="button" onClick={reset}>Reset event filters</button></div>}
       {entries.map(e => {
         const isNew = e.date !== prev;
         prev = e.date;
@@ -103,6 +103,6 @@ export default function EventCalendar({ events, asOf, today }: { events: Registr
         </Fragment>;
       })}
     </div>
-    {today > asOf && <p className="freshness">Calendar source last reviewed <strong>{asOf}</strong>. This edition is not updated live; check organizers before attending.</p>}
+    {today > asOf && <p className="freshness">Updated <strong>{asOf}</strong>. Check with organizers before attending.</p>}
   </>;
 }

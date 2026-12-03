@@ -261,3 +261,23 @@
 @media(max-width:980px){.movement-home-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.movement-home-intro,.movement-grid,.movement-phases{grid-template-columns:1fr}.movement-home{padding:38px 0}.movement-banner{padding:42px 0}.movement-grid article,.movement-phases li{padding:20px}.movement-content{padding-top:35px;padding-bottom:45px}.hero-main h1{font-size:clamp(44px,11vw,68px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.context-card{transition:none}}
+
+/* Accessible participation forms. No personal accounts or public raw responses. */
+.participation-panel{border:1px solid var(--line);background:var(--paper);padding:clamp(18px,4vw,34px);max-width:760px}
+.participation-panel h3{font:500 28px/1.15 var(--serif);color:var(--green);margin:0 0 12px}
+.participation-panel p{font-size:15px;color:#52655a;line-height:1.65}
+.participation-form{display:flex;flex-direction:column;gap:12px}
+.participation-form label{font-size:14px;font-weight:700;color:var(--green)}
+.participation-form input:not([type=checkbox]),.participation-form select,.participation-form textarea{font:inherit;color:var(--ink);background:white;border:1px solid #87968b;border-radius:4px;padding:12px;width:100%;min-height:44px}
+.participation-form textarea{resize:vertical}
+.participation-form select{max-width:100%}
+.participation-consent{display:flex;align-items:flex-start;gap:10px;font-weight:400!important;line-height:1.55}
+.participation-consent input{width:20px;height:20px;flex-shrink:0;margin:2px 0}
+.participation-form .btn{align-self:flex-start;white-space:normal;cursor:pointer}
+.participation-form .btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.participation-receipt{padding:18px;background:#edf2ea;border-left:3px solid var(--green);overflow-wrap:anywhere}
+.participation-receipt input{margin:8px 0}
+.participation-tracker{border-top:1px solid var(--line);margin-top:28px;padding-top:28px}
+.participation-text-button{border:0;background:none;color:#824329;padding:8px 0;text-decoration:underline;text-underline-offset:3px}
+.participation-error{color:#8a2929!important;font-weight:700}
+.participation-form :is(input,select,textarea,button):focus-visible{outline:3px solid #b86d4c;outline-offset:3px}

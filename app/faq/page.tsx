@@ -1,8 +1,10 @@
 import type {Metadata} from "next";
 import Link from "next/link";
 import JournalNav from "@/components/JournalNav";
+import {submissionsOpen} from "@/lib/community-server";
+export const dynamic="force-dynamic";
 export const metadata:Metadata={title:"About & FAQ · Today in GFW",description:"What Today in GFW is, what you can do here, and how your participation is handled.",alternates:{canonical:"/faq"}};
-export default function FAQPage(){return <><JournalNav active="none"/><main className="movement-page">
+export default function FAQPage(){const open=submissionsOpen();return <><JournalNav active="none"/><main className="movement-page">
 <section className="movement-banner"><div className="wrap"><h1>About &amp; <em>FAQ.</em></h1><p>A few things to know about Today in GFW.</p></div></section>
 <div className="wrap movement-content resident-content faq-content">
 <section><h2>Getting started</h2>
@@ -16,7 +18,7 @@ export default function FAQPage(){return <><JournalNav active="none"/><main clas
 <details><summary>Where does your news and research come from?</summary><p>We use public notices, official records, local reporting and other public sources. Stories link to their sources. Analysis in <Link href="/bigger-picture">The Bigger Picture</Link> is clearly distinguished from documented facts. AI assists our research and organization, but does not replace human judgment. We welcome corrections and do not claim that our views represent the whole town.</p></details>
 <details><summary>What does a decision's status mean?</summary><p>We track what has actually been documented. A proposed or scheduled decision is not the same as an approved or completed one. Each <Link href="/issues">local decision</Link> has a dated record and original sources.</p></details></section>
 <section id="participation"><h2>Taking part</h2>
-<details><summary>What is Our Town, Our Future?</summary><p>A planned 90-day community conversation about what residents value, what needs improvement and what opportunities we can pursue together. First we listen, then explore ideas and evidence, then share what we learn and possible next steps. Participation has not opened to the public yet.</p><p><Link href="/our-future">Visit the initiative</Link></p></details>
+<details><summary>What is Our Town, Our Future?</summary><p>A planned 90-day community conversation about what residents value, what needs improvement and what opportunities we can pursue together. First we listen, then explore ideas and evidence, then share what we learn and possible next steps. {open?"Participation is open.":"Participation has not opened to the public yet."}</p><p><Link href="/our-future">Visit the initiative</Link></p></details>
 <details><summary>Who can participate, and do I need an account?</summary><p>The initial invitation-only pilot is for residents aged 19 or older. No account, name or email address is required to submit a contribution. The approach to younger residents will be reviewed before expanding participation.</p></details>
 <details><summary>What happens to my response?</summary><p>Authorized human reviewers consider responses. Original submissions are not publicly posted or sent to AI services. We intend to share summaries that do not identify individuals, including disagreements and limitations. Voluntary responses cannot establish what everyone in town believes.</p></details>
 <details><summary>Can I check or withdraw my response?</summary><p>Yes. When you submit, save your private receipt code. Anyone with it can check your status or withdraw your original response; a lost code cannot be recovered. Withdrawal may not reverse already published non-identifying findings or immediately remove backup copies. Read the <Link href="/participation-privacy">participation privacy notice</Link> for full details.</p></details>

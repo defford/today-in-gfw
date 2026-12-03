@@ -20,7 +20,7 @@ export async function database(path: string, method = "GET", data?: unknown) {
   const key = process.env.GFW_SUPABASE_SERVICE_ROLE_KEY!;
   const res = await fetch(new URL("/rest/v1/" + path,url), {
     method, cache: "no-store",
-    headers: { apikey: key, Authorization: "Bearer " + key, "Content-Type": "application/json", Prefer: method === "DELETE" ? "return=representation" : "return=minimal" },
+    headers: { apikey: key, Authorization: "Bearer " + key, "Content-Type": "application/json", Prefer: "return=representation" },
     body: data === undefined ? undefined : JSON.stringify(data),
     signal: AbortSignal.timeout(8000)
   });

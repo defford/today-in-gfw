@@ -1,4 +1,4 @@
--- Apply only to a dedicated Today in GFW Supabase project.
+-- Apply only to a dedicated Today in GFW Neon project.
 begin;
 create table public.community_contributions (
   id uuid primary key default gen_random_uuid(),
@@ -18,8 +18,8 @@ create table public.community_rate_limits (
 );
 alter table public.community_contributions enable row level security;
 alter table public.community_rate_limits enable row level security;
-revoke all on public.community_contributions, public.community_rate_limits from public, anon, authenticated;
-grant select, insert, update, delete on public.community_contributions, public.community_rate_limits to service_role;
+revoke all on public.community_contributions, public.community_rate_limits from public;
+-- No browser-facing database role is granted access.
 
 create function public.community_submit(p_hash text,p_prompt text,p_response text,p_bucket text)
 returns boolean language plpgsql security invoker set search_path = '' as $$
@@ -38,6 +38,7 @@ begin
     values (p_hash,p_prompt,p_response);
   return true;
 end; $$;
-revoke all on function public.community_submit(text,text,text,text) from public, anon, authenticated;
-grant execute on function public.community_submit(text,text,text,text) to service_role;
+revoke all on function public.community_submit(text,text,text,text) from public;
+create index community_contributions_created_idx on public.community_contributions(created_at);
+create index community_rate_limits_window_idx on public.community_rate_limits(window_start);
 commit;

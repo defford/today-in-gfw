@@ -19,6 +19,7 @@ export async function POST(req: Request) {
     const sql = communitySql();
     if (body.action === "submit") {
       if (!submissionsOpen()) return reply({error:"Contributions are not open yet."},503);
+      if (body.adultConfirmed !== true) return reply({error:"The initial participation period is limited to adults aged 19 and older. Please confirm your eligibility."},400);
       if (body.consent !== true || body.website || !prompts.some(p => p.id === body.prompt) || typeof body.response !== "string") return reply({error:"Please select a question, provide your response and confirm the privacy notice."},400);
       const response = body.response.trim();
       if (response.length < 10 || response.length > 1500) return reply({error:"Please use 10–1500 characters."},400);

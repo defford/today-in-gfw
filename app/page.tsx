@@ -2,6 +2,7 @@ import EventCalendar from "@/components/EventCalendar";
 import MobileMenu from "@/components/MobileMenu";
 import Stories from "@/components/Stories";
 import CivicActions from "@/components/CivicActions";
+import { submissionsOpen } from "@/lib/community-server";
 import storiesData from "@/data/stories.json";
 import eventsData from "@/data/events.json";
 
@@ -14,6 +15,7 @@ function gfwToday() {
 }
 export default function Page() {
   const today = gfwToday();
+  const open = submissionsOpen();
   const fullToday = new Intl.DateTimeFormat("en-CA", {timeZone: "UTC", weekday: "long", month: "long", day: "numeric", year: "numeric"}).format(new Date(`${today}T12:00:00Z`));
   return <>
 
@@ -54,13 +56,13 @@ export default function Page() {
       <a href="/bigger-picture">Meet the bigger picture <span aria-hidden="true">↗</span></a>
     </div></section>
     <section className="movement-home" id="participate"><div className="wrap">
-      <p className="movement-kicker">OUR FIRST INITIATIVE · IN DEVELOPMENT</p>
-      <div className="movement-home-intro"><div><h2>Our town, <em>our future.</em></h2><p>A planned 90-day community discovery initiative. Together, we will explore our strengths, everyday needs, shared values and opportunities.</p></div><div><p className="movement-question">What makes you proud to call Grand Falls-Windsor home?</p><p>Our opening question. Contributions will open once the submission and feedback process is ready.</p><a className="btn btn-outline" href="/our-future">Discover the initiative ↗</a></div></div>
+      <p className="movement-kicker">OUR FIRST INITIATIVE · {open ? "PARTICIPATION OPEN" : "IN DEVELOPMENT"}</p>
+      <div className="movement-home-intro"><div><h2>Our town, <em>our future.</em></h2><p>A planned 90-day community discovery initiative. Together, we will explore our strengths, everyday needs, shared values and opportunities.</p></div><div><p className="movement-question">What makes you proud to call Grand Falls-Windsor home?</p><p>Our opening question. {open ? "Share your perspective in a few sentences." : "Contributions will open when the operational safeguards are ready."}</p><a className="btn btn-outline" href="/our-future#contribute">{open ? "Share your voice" : "Discover the initiative"} ↗</a></div></div>
       <div className="movement-grid movement-home-links">
         <article><h3>Understand</h3><p>Find out what’s happening and why it matters.</p><a href="#stories">Read the briefing ↗</a></article>
         <article><h3>Connect</h3><p>Discover activities and community experiences.</p><a href="#events">See what’s on ↗</a></article>
         <article><h3>Participate</h3><p>Learn how we plan to listen, investigate and share findings.</p><a href="/our-future">Our first initiative ↗</a></article>
-        <article><h3>Follow progress</h3><p>Explore local decisions and long-term opportunities.</p><a href="/issues">Civic tracker ↗</a> · <a href="/bigger-picture">Research ↗</a></article>
+        <article><h3>Follow progress</h3><p>Explore local decisions and long-term opportunities.</p><a href="/our-future/findings">Community findings ↗</a> · <a href="/issues">Civic tracker ↗</a></article>
       </div>
     </div></section>
     {today === "2026-10-28" && <section className="notice-banner"><div className="wrap notice-inner"><div className="notice-tag"><span className="notice-dot"></span> TODAY'S DEADLINE</div><p><strong>Scott Avenue housing consultation closes October 28.</strong> Residents can submit written comments to the Town's Development Department.</p><a href="https://grandfallswindsor.com/discretionary-use-application-scott-avenue/" target="_blank" rel="noopener noreferrer" className="notice-link">Official notice ↗</a></div></section>}

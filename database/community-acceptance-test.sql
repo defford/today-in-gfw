@@ -9,14 +9,15 @@ begin
   if exists(select 1 from public.community_contributions) or exists(select 1 from public.community_rate_limits) then
     raise exception 'Acceptance tests require an empty test database';
   end if;
-  if has_table_privilege('anon','public.community_contributions','SELECT,INSERT,UPDATE,DELETE')
-     or has_table_privilege('authenticated','public.community_contributions','SELECT,INSERT,UPDATE,DELETE')
-     or has_table_privilege('anon','public.community_rate_limits','SELECT,INSERT,UPDATE,DELETE')
-     or has_table_privilege('authenticated','public.community_rate_limits','SELECT,INSERT,UPDATE,DELETE')
-     or has_function_privilege('anon','public.community_submit(text,text,text,text)','EXECUTE')
-     or has_function_privilege('authenticated','public.community_submit(text,text,text,text)','EXECUTE') then
-    raise exception 'Unexpected public privilege';
-  end if;
+  if exists (
+    select 1 from pg_class c join pg_namespace n on n.oid=c.relnamespace
+    cross join lateral aclexplode(coalesce(c.relacl,acldefault('r',c.relowner))) a
+    where n.nspname='public' and c.relname in ('community_contributions','community_rate_limits') and a.grantee<>c.relowner
+  ) or exists (
+    select 1 from pg_proc p join pg_namespace n on n.oid=p.pronamespace
+    cross join lateral aclexplode(coalesce(p.proacl,acldefault('f',p.proowner))) a
+    where n.nspname='public' and p.proname='community_submit' and a.grantee<>p.proowner
+  ) then raise exception 'Unexpected non-owner privilege'; end if;
   if (select count(*) from pg_class c join pg_namespace n on n.oid=c.relnamespace where n.nspname='public' and c.relname in ('community_contributions','community_rate_limits') and c.relrowsecurity) <> 2 then
     raise exception 'RLS not enabled on both tables';
   end if;

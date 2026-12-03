@@ -11,7 +11,7 @@ for (const [path,expected] of [["/our-future","Contributions are not open yet"],
   assert.ok((await r.text()).includes(expected),path+" missing expected closed-launch content");
   console.log(path+": OK");
 }
-const valid={action:"submit",prompt:"pride",response:"Synthetic closed-gate check; not a resident response.",consent:true};
+const valid={action:"submit",prompt:"pride",response:"Synthetic closed-gate check; not a resident response.",consent:true,adultConfirmed:true};
 async function post(body,status,extraHeaders={}) {
   const r=await request("/api/community",{method:"POST",headers:{"content-type":"application/json",...extraHeaders},body:JSON.stringify(body)});
   assert.equal(r.status,status);

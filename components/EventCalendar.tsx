@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 
 export type RegistryEvent = {
   id: string; title: string; dates: string[]; multiday: { start: string; end: string } | null;
@@ -85,8 +85,20 @@ export default function EventCalendar({ events, asOf, today }: { events: Registr
       .filter(e => !search.trim() || `${e.title} ${e.venue} ${e.town} ${e.notes || ""}`.toLowerCase().includes(search.toLowerCase().trim()))
       .sort((a, b) => a.date.localeCompare(b.date) || sortTime(a.time) - sortTime(b.time) || a.title.localeCompare(b.title));
   }, [events, today, period, category, search]);
-  const reset = () => { setPeriod("7"); setCategory("all"); setSearch(""); };
-  let prev = "";
+  const reset = () => { setPeriod("7"); setCategory("all"); setSearch(""); setExpanded({}); };
+  const days = useMemo(() => {
+    const grouped = new Map<string, Occurrence[]>();
+    for (const e of entries) {
+      const list = grouped.get(e.date) ?? [];
+      list.push(e);
+      grouped.set(e.date, list);
+    }
+    return Array.from(grouped.entries());
+  }, [entries]);
+  const [expanded, setExpanded] = useState<Record<string,boolean>>({});
+  const filterKey = JSON.stringify([period, category, search.trim()]);
+  const dayOpen = (date:string) => expanded[filterKey+date] ?? (period === "today" || Boolean(search.trim()));
+  const toggleDay = (date:string) => setExpanded(old => ({...old,[filterKey+date]:!dayOpen(date)}));
   return <>
     <div className="event-toolbar"><div className="tabs" role="group" aria-label="When">
       {([ ["today", "Today"], ["7", "Next 7 days"], ["30", "Next 30 days"] ] as const).map(([v, label]) => <button key={v} type="button" className={`tab ${period === v ? "active" : ""}`} onClick={() => setPeriod(v)} aria-pressed={period === v}>{label}</button>)}
@@ -94,13 +106,17 @@ export default function EventCalendar({ events, asOf, today }: { events: Registr
     <div className="filter-row"><label className="filter-label" htmlFor="category-filter">INTEREST</label><select id="category-filter" value={category} onChange={e => setCategory(e.target.value)}><option value="all">Everything</option><option value="music">Music & nights out</option><option value="family">Family & kids</option><option value="arts">Arts & creativity</option><option value="markets">Markets & fairs</option><option value="community">Community</option></select><span className="event-count" aria-live="polite">{entries.length} {entries.length === 1 ? "listing" : "listings"}</span></div>
     <div className="event-list" id="event-list">
       {entries.length === 0 && <div className="empty-state"><h3>Nothing listed here just yet.</h3><p>Try a wider date range or another interest.</p><button type="button" onClick={reset}>Reset event filters</button></div>}
-      {entries.map(e => {
-        const isNew = e.date !== prev;
-        prev = e.date;
-        return <Fragment key={`${e.id}-${e.date}`}>
-          {isNew && <div className="event-group-header"><span>{prettyDay(e.date)}</span><span>{e.date === today ? "TODAY" : e.date === addDays(today, 1) ? "TOMORROW" : ""}</span></div>}
-          <EventRow event={e} />
-        </Fragment>;
+      {days.map(([date, items]) => {
+        const isOpen = dayOpen(date);
+        const label = date === today ? "Today" : date === addDays(today,1) ? "Tomorrow" : "";
+        return <section className="calendar-day" key={date}>
+          <h3 className="calendar-day-heading"><button className="calendar-day-toggle" type="button" aria-expanded={isOpen} aria-controls={`events-${date}`} onClick={()=>toggleDay(date)}>
+            <span className="calendar-day-label">{label && <span className="calendar-relative">{label} · </span>}{prettyDay(date)}</span>
+            <span className="calendar-day-count">{items.length} {items.length === 1 ? "event" : "events"}</span>
+            <span className="calendar-chevron" aria-hidden="true">{isOpen ? "−" : "+"}</span>
+          </button></h3>
+          <div id={`events-${date}`} hidden={!isOpen} className="calendar-day-events">{items.map(e=><EventRow key={`${e.id}-${e.date}`} event={e}/>)}</div>
+        </section>;
       })}
     </div>
     {today > asOf && <p className="freshness">Updated <strong>{asOf}</strong>. Check with organizers before attending.</p>}

@@ -1,0 +1,19 @@
+name: P1 closed-launch smoke checks
+on:
+  pull_request:
+    paths:
+      - 'scripts/test-community-live-closed.mjs'
+      - '.github/workflows/p1-smoke.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify public deployment remains closed
+        run: node scripts/test-community-live-closed.mjs

@@ -2,7 +2,7 @@
 Status: proposed; not authorization to collect resident contributions or contact participants.
 
 ## Purpose and scope
-Recruit 10–15 invited adult residents (initial proposed threshold: 19+), representing different ages, households, livelihoods and levels of civic involvement. Seek people who are not already enthusiastic about the project. No claim of representative sampling. Do not recruit children or collect names/ages/identifying data in the contribution form. Do not use the production contribution system for the pilot until the human safeguards below are approved.
+Recruit 10–15 invited adult residents (approved interim threshold: 19+), representing different ages, households, livelihoods and levels of civic involvement. Seek people who are not already enthusiastic about the project. No claim of representative sampling. Do not recruit children or collect names/ages/identifying data in the contribution form. Do not use the production contribution system for the pilot until the human safeguards below are approved.
 
 ## Pilot protocol
 Phase A: ask participants to use the public read-only website, without explaining its mission first. Observe independently whether they can articulate its purpose, locate useful information, distinguish source facts from interpretations, and find how to contribute. Ask them what is missing or confusing. Do not invite them to submit sensitive information.
@@ -23,11 +23,11 @@ Phase C: once technical, privacy and human coverage gates pass, consider an invi
 - Privacy and community contact: hello@todayingfw.ca, dedicated role mailbox; owner confirmed successful incoming and outgoing email tests on December 3, 2026. Public notice identifies the role contact and US hosting. Never publish a personal address without approval.
 - Daily review during pilot; proposed initial acknowledgement target 2 business days, substantive status update within 7 days where feasible. Do not promise these publicly until capacity is accepted.
 - Review for personal identifiers, allegations, threats, emergencies, sensitive details, abuse and relevance. Do not publish or send raw submissions to AI. Escalate privacy/security incidents to the responsible operator; disable collection when containment requires it. Provide neutral private feedback and retain only what is necessary.
-- Youth: adult-only pilot proposed; age self-attestation rather than DOB or identification documents. Revisit age-appropriate participation before admitting minors.
-- Retention proposal: raw contributions 180 days, pseudonymous counters seven days, daily scheduled cleanup; assess backup expiry, hosting logs, incident process and deletion limitations. Verify authenticated cleanup and first scheduled execution. Do not claim an approved policy before acceptance.
+- Youth: 19+ initial pilot approved December 3, 2026; require age self-attestation rather than DOB or identification documents. The API rejects submissions without explicit confirmation. Revisit age-appropriate participation before admitting minors.
+- Retention: interim policy approved December 3, 2026: raw contributions 180 days, pseudonymous counters seven days, daily scheduled cleanup. Backup expiry, hosting logs, incident process and deletion limitations still require review. Authenticated cleanup passed in isolation; verify first scheduled production execution.
 - Abuse: keep database throttles, origin checks and private receipts; verify platform-level protections and monitor failed requests. On abuse, close collection and investigate rather than removing safeguards.
 - Weekly public synthesis only after human review; no raw quotes, small identifiable groups, fabricated consensus, or personal detail. Separate evidence, lived experience, disagreement, uncertainty and next steps. Update receipts without revealing others' information.
-- The primary reviewer and contact are confirmed; backup coverage, youth/retention approval and capacity still require confirmation before collection. Keep GFW_PARTICIPATION_OPEN=false in production.
+- The primary reviewer and contact are confirmed; backup coverage, retention operational verification and capacity still require confirmation before collection. Keep GFW_PARTICIPATION_OPEN=false in production.
 
 ## Pilot invitation draft — do not send yet
 We're preparing Today in GFW, an independent community initiative to help Grand Falls-Windsor better understand itself and work toward a more prosperous future. Before inviting the town to participate, we'd like a small group of residents to try the website and tell us what is useful, unclear or missing. This is a short usability test, not a public consultation or a request for personal information. We'd especially value honest criticism. Participation is voluntary.

@@ -19,7 +19,7 @@ export async function GET(req:NextRequest){
   if(status!=="all"&&!allowed.has(status))return reply({error:"Invalid filter."},400);
   const [counts,rows,retention]=await sql.transaction([
    sql`select status,count(*)::int as count from public.community_contributions group by status`,
-   sql`select id,prompt_id,response,status,feedback,created_at,updated_at from public.community_contributions where (${status}='all' or status=${status}) order by created_at desc,id desc limit 26 offset ${page*25}`,
+   sql`select id,prompt_id,response,status,feedback,created_at,updated_at::text as updated_at from public.community_contributions where (${status}='all' or status=${status}) order by created_at desc,id desc limit 26 offset ${page*25}`,
    sql`select last_success_at,contributions_removed,rate_records_removed from public.community_retention_health where singleton=true`
   ]);
   return reply({counts,rows:rows.slice(0,25),hasMore:rows.length>25,retention:retention[0]??null});

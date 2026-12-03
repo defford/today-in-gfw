@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import {randomBytes,createHmac} from "node:crypto";
 import {spawn} from "node:child_process";
+import {request as httpRequest} from "node:http";
 import {neon} from "@neondatabase/serverless";
 const db=process.env.GFW_TEST_DATABASE_URL;
 assert.ok(db&&process.env.VERCEL_ENV==="preview","Dedicated preview build only");
@@ -14,7 +15,7 @@ const session=(expiry)=>{const p=expiry+"."+randomBytes(24).toString("hex");retu
 const cookie="__Host-gfw-google-moderator="+session(Math.floor(Date.now()/1000)+3600);
 let receipt;
 async function call(path,status,body,headers={}){
- const r=await fetch(base+path,{method:body===undefined?"GET":"POST",headers:{...(body!==undefined?{"content-type":"application/json"}:{}),...headers},body:body===undefined?undefined:JSON.stringify(body),signal:AbortSignal.timeout(15000),redirect:"manual"});
+ const r=await new Promise((resolve,reject)=>{const data=body===undefined?undefined:JSON.stringify(body);const req=httpRequest(base+path,{method:data===undefined?"GET":"POST",headers:{...(data===undefined?{}:{"content-type":"application/json","content-length":Buffer.byteLength(data)}),...headers},timeout:15000},res=>{let s="";res.setEncoding("utf8");res.on("data",x=>s+=x);res.on("end",()=>resolve({status:res.statusCode,headers:{get:k=>res.headers[k]},json:async()=>JSON.parse(s)}));});req.on("error",reject);req.on("timeout",()=>req.destroy(new Error("Request timeout")));req.end(data);});
  assert.equal(r.status,status,path+" unexpected status");
  assert.match(r.headers.get("cache-control")||"",/no-store/);return r;
 }

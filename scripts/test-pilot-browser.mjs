@@ -1,0 +1,57 @@
+import assert from "node:assert/strict";
+import {spawn} from "node:child_process";
+import {chromium} from "playwright";
+import AxeBuilder from "@axe-core/playwright";
+const origin="http://127.0.0.1:3100";
+const child=spawn(process.execPath,["node_modules/next/dist/bin/next","start","-H","127.0.0.1","-p","3100"],{env:{...process.env,GFW_PARTICIPATION_OPEN:"true",GFW_RATE_SECRET:"synthetic-browser-test-only-key-not-production",DATABASE_URL:"postgresql://fixture:fixture@invalid.invalid/fixture",VERCEL:"0",VERCEL_ENV:"preview"},stdio:"inherit"});
+let browser;
+try {
+ let ready=false;
+ for(let i=0;i<45;i++){try{if((await fetch(origin+"/our-future")).ok){ready=true;break;}}catch{}await new Promise(r=>setTimeout(r,1000));}
+ assert.ok(ready,"Local test server not ready");
+ browser=await chromium.launch({headless:true});
+ for(const viewport of [{width:390,height:844},{width:1280,height:900}]){
+  const page=await browser.newPage({viewport});
+  const receipt="a".repeat(64);let saved=false,reviewed=false;
+  await page.route("**/api/community",async route=>{
+   const body=route.request().postDataJSON();let json,status=200;
+   if(body.action==="submit"){assert.equal(body.consent,true);assert.equal(body.adultConfirmed,true);saved=true;json={receipt};}
+   else if(!saved||body.receipt!==receipt){status=404;json={error:"Receipt not found."};}
+   else if(body.action==="withdraw"){saved=false;json={withdrawn:true};}
+   else {json={status:reviewed?"reviewed":"received",feedback:reviewed?"Synthetic moderator feedback.":null,updated_at:"2026-12-03T12:00:00Z"};}
+   await route.fulfill({status,json});
+  });
+  await page.goto(origin+"/our-future");
+  const submit=page.getByRole("button",{name:"Submit privately"});
+  assert.ok(await submit.isDisabled());
+  await page.getByLabel("Your response",{exact:true}).fill("Synthetic browser response, not resident information.");
+  assert.ok(await submit.isDisabled());
+  await page.getByRole("checkbox",{name:/19 years/}).check();
+  assert.ok(await submit.isDisabled());
+  await page.getByRole("checkbox",{name:/I understand/}).check();
+  assert.ok(await submit.isEnabled());
+  if(viewport.width>400){await submit.focus();await page.keyboard.press("Enter");}else await submit.click();
+  await page.getByText("Thank you. Your contribution was received.").waitFor();
+  assert.equal(await page.getByLabel("Your private receipt",{exact:true}).inputValue(),receipt);
+  await page.getByRole("button",{name:"I have saved my code"}).click();
+  reviewed=true;
+  await page.getByRole("button",{name:"Check status"}).click();
+  await page.getByText("Synthetic moderator feedback.").waitFor();
+  const results=await new AxeBuilder({page}).include(".participation-panel").withTags(["wcag2a","wcag2aa","wcag21a","wcag21aa"]).analyze();
+  const severe=results.violations.filter(v=>["critical","serious"].includes(v.impact));
+  assert.deepEqual(severe.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)})),[],"Serious or critical form accessibility violations");
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"Page overflows horizontally");
+  await page.getByRole("button",{name:"Withdraw my contribution"}).click();
+  await page.getByRole("button",{name:"Cancel",exact:true}).click();
+  await page.getByRole("button",{name:"Check status"}).click();
+  await page.getByText("Synthetic moderator feedback.").waitFor();
+  await page.getByRole("button",{name:"Withdraw my contribution"}).click();
+  await page.getByRole("button",{name:"Confirm withdrawal"}).click();
+  await page.getByText("Your original contribution has been withdrawn.").waitFor();
+  await page.getByLabel("Private receipt code",{exact:true}).fill(receipt);
+  await page.getByRole("button",{name:"Check status"}).click();
+  await page.getByRole("alert").filter({hasText:"Receipt not found."}).waitFor();
+  console.log("Browser fixture PASS",viewport.width,"px; age/consent, receipt, feedback, cancellation, withdrawal, error announcement, overflow, serious/critical axe checks");
+  await page.close();
+ }
+}finally{if(browser)await browser.close();child.kill("SIGTERM");}

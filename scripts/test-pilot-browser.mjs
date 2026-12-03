@@ -11,7 +11,8 @@ try {
  assert.ok(ready,"Local test server not ready");
  browser=await chromium.launch({headless:true});
  for(const viewport of [{width:390,height:844},{width:1280,height:900}]){
-  const page=await browser.newPage({viewport});
+  const context=await browser.newContext({viewport});
+  const page=await context.newPage();
   const receipt="a".repeat(64);let saved=false,reviewed=false;
   await page.route("**/api/community",async route=>{
    const body=route.request().postDataJSON();let json,status=200;
@@ -52,6 +53,6 @@ try {
   await page.getByRole("button",{name:"Check status"}).click();
   await page.getByRole("alert").filter({hasText:"Receipt not found."}).waitFor();
   console.log("Browser fixture PASS",viewport.width,"px; age/consent, receipt, feedback, cancellation, withdrawal, error announcement, overflow, serious/critical axe checks");
-  await page.close();
+  await context.close();
  }
 }finally{if(browser)await browser.close();child.kill("SIGTERM");}

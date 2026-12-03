@@ -34,3 +34,9 @@ Public contributions remain closed. This is a launch audit, not launch authoriza
 
 ## Remaining evidence
 Housing and highway source reviews are not fully resolved; no new approval/award is inferred. The knowledge pages show due review dates. Calendar-source freshness and mobile/keyboard/assisted-user testing still need verification. No launch date has been selected and no claim of representative community views has been made.
+
+## December 3 security and operational update
+- Vercel WAF active rule `rule_gfw_participation_api_burst_protection_65Sz4F` limits /api/community and /api/moderator to 60 requests per IP per minute. No paid upgrade. Retention and public pages excluded. Live threshold behavior still needs a controlled synthetic test.
+- Neon project setting history_retention_seconds=21600 (six hours), verified directly. Do not create copies of real contributions in test branches, exports, email or logs. Restore procedures must reapply expired-record cleanup and reconcile withdrawals before reopening; provider-level backup/log handling remains subject to review.
+- Added durable, aggregate-only retention success record; scheduled success remains unverified until actual cron execution. No raw response logging.
+- Moderator workspace is disabled unless a strong owner-configured server-only credential exists in production. The current design serves one authorized operator, not a multi-user governance system. See docs/moderator-operations.md. Never share the credential or expose it in chat, client code, logs or GitHub.

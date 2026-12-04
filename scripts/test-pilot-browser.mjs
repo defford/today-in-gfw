@@ -30,12 +30,41 @@ try {
   assert.ok(await hero.evaluate(el=>{const r=el.getBoundingClientRect();return r.height<720&&r.left>=0&&r.right<=innerWidth+1;}),"Hero is too tall or clipped");
   const heroImage=hero.getByRole("img");
   if(await heroImage.isVisible())assert.ok(await heroImage.evaluate(el=>{const r=el.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&r.width<=600&&r.height<=420;}),"Hero image exceeds its intended frame");
-  const day=page.locator(".calendar-day-toggle").first();
-  if(await day.count()){
-    assert.equal(await day.getAttribute("aria-expanded"),"false");
-    await day.click();assert.equal(await day.getAttribute("aria-expanded"),"true");
-    await day.click();assert.equal(await day.getAttribute("aria-expanded"),"false");
-  }
+  const calendar=page.getByTestId("event-calendar");
+  const frame=calendar.getByTestId("calendar-frame");
+  const day=calendar.locator('button[data-date]:not([disabled]):not([data-event-count="0"])').first();
+  await day.waitFor();
+  const chosenDate=await day.getAttribute("data-date");
+  const eventCount=Number(await day.getAttribute("data-event-count"));
+  assert.ok(eventCount>0,"Expected populated upcoming day");
+  const heat=eventCount<=2?1:eventCount<=4?2:eventCount<=7?3:4;
+  assert.equal(await day.getAttribute("data-heat"),String(heat));
+  const before=await frame.boundingBox();
+  await day.click();
+  const detail=calendar.getByTestId("calendar-day-detail");
+  await detail.waitFor({state:"visible"});
+  assert.equal(await detail.locator(".event-row").count(),eventCount,"Heatmap count must equal the day list");
+  const after=await frame.boundingBox(), panel=await detail.boundingBox();
+  assert.ok(Math.abs(before.width-after.width)<2&&Math.abs(before.height-after.height)<2,"Day view must preserve calendar footprint");
+  assert.ok(Math.abs(panel.width-after.width)<3&&Math.abs(panel.height-after.height)<3,"Detail must fill the calendar frame");
+  assert.ok(await detail.getByRole("button",{name:/Calendar/}).evaluate(el=>el===document.activeElement),"Back control receives focus");
+  await detail.getByRole("button",{name:/Calendar/}).click();
+  assert.ok(await calendar.locator('[data-date="'+chosenDate+'"]').evaluate(el=>el===document.activeElement),"Restore keyboard focus to chosen date");
+  assert.equal(await detail.count(),0);
+  const firstMonth=await calendar.getByTestId("calendar-month").getByRole("heading",{level:3}).innerText();
+  await calendar.getByRole("button",{name:"Next month"}).click();
+  assert.notEqual(await calendar.getByTestId("calendar-month").getByRole("heading",{level:3}).innerText(),firstMonth);
+  await calendar.getByRole("button",{name:"Previous month"}).click();
+  assert.equal(await calendar.getByTestId("calendar-month").getByRole("heading",{level:3}).innerText(),firstMonth);
+  await calendar.getByRole("searchbox",{name:"Search events"}).fill("no-match-synthetic-7942");
+  assert.equal(await calendar.locator('button[data-date]:not([disabled]):not([data-event-count="0"])').count(),0,"Search updates heatmap counts");
+  await calendar.locator("button[data-date]:not([disabled])").first().click();
+  await detail.getByText("No matching events listed for this day.").waitFor();
+  await detail.getByRole("button",{name:/Calendar/}).click();
+  await calendar.getByRole("searchbox",{name:"Search events"}).fill("");
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"Heatmap overflows horizontally");
+  const calendarAxe=await new AxeBuilder({page}).include('[data-testid="event-calendar"]').withTags(["wcag2a","wcag2aa","wcag21a","wcag21aa"]).analyze();
+  assert.deepEqual(calendarAxe.violations.filter(v=>["critical","serious"].includes(v.impact)).map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)})),[],"Serious or critical calendar accessibility violations");
   if(viewport.width<761){
    await page.getByRole("button",{name:"Open navigation menu"}).click();
    await page.getByRole("navigation",{name:"Mobile navigation"}).getByRole("link",{name:/^FAQ/}).click();

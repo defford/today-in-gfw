@@ -22,7 +22,7 @@ export default function CivicActions({ stories, today }: { stories: CivicStory[]
     <div className="wrap">
       <div className="civic-heading">
         <h2 id="participate-title">Have your say.</h2>
-        <p>Verified, time-sensitive opportunities for residents to take part.</p>
+        <p>Local decisions you can have a say in right now.</p>
       </div>
       <div className="civic-actions-grid">
         {opportunities.map(story => <article className="civic-action-card" key={story.id}>

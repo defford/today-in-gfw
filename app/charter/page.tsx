@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JournalNav from "@/components/JournalNav";
 
 export const metadata: Metadata = { title: "Founding charter · Today in GFW", description: "The proposed founding mission and commitments of Today in GFW." };
 
@@ -16,17 +17,17 @@ const principles = [
 ];
 
 export default function CharterPage() {
-  return <main className="movement-page">
-    <div className="wrap movement-nav"><Link href="/">← Today in GFW</Link><Link href="/our-future">Our first initiative ↗</Link></div>
+  return <><JournalNav/><main className="movement-page">
+
     <section className="movement-banner"><div className="wrap">
-      <p className="movement-kicker">FOUNDING CHARTER · PROPOSED VERSION 0.1</p>
+      <p className="movement-kicker">OUR PROPOSED FOUNDING VALUES</p>
       <h1>What we <em>stand for.</em></h1>
       <p>To advance the collective prosperity of Grand Falls-Windsor by empowering residents to understand their community, discover its potential, participate in its development and witness its progress.</p>
     </div></section>
     <div className="wrap movement-content">
       <section><h2>Our vision</h2><p>A knowledgeable, connected and ambitious community pursuing economic prosperity, cultural enrichment and a richer quality of life across all generations.</p><p>This is a founding proposal, not a claim to represent the values of all residents. Our first discovery initiative will invite the community to help refine it.</p></section>
       <section><h2>Our principles</h2><div className="movement-grid">{principles.map(([title, detail]) => <article key={title}><h3>{title}</h3><p>{detail}</p></article>)}</div></section>
-      <section><h2>Our commitment</h2><p>We do not claim to have all the answers. By learning together, coordinating our capabilities and measuring our progress, we hope to discover better answers together. We cannot promise to resolve every issue or speak on behalf of the town.</p><p>Governance, funding and oversight arrangements will be developed transparently as the initiative evolves.</p><Link className="btn btn-outline" href="/our-future">Explore Our Town, Our Future ↗</Link></section>
+      <section><h2>Our commitment</h2><p>We do not claim to have all the answers. By learning together, coordinating our capabilities and measuring our progress, we hope to discover better answers together. We cannot promise to resolve every issue or speak on behalf of the town.</p><p>We will share how the initiative is run as it develops.</p><Link className="btn btn-outline" href="/our-future">Get involved ↗</Link></section>
     </div>
-  </main>;
+  </main></>;
 }

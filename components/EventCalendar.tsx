@@ -1,6 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import styles from "./EventCalendar.module.css";
 
 export type RegistryEvent = {
   id: string; title: string; dates: string[]; multiday: { start: string; end: string } | null;
@@ -9,13 +10,14 @@ export type RegistryEvent = {
   sourceUrl: string | null; sourceType?: string; lastVerified?: string; notes?: string | null;
 };
 type Occurrence = RegistryEvent & { date: string; ongoing?: boolean };
-type Period = "today" | "7" | "30";
 const DAY = 86_400_000;
 const asNoon = (iso: string) => new Date(`${iso}T12:00:00Z`);
 const addDays = (iso: string, n: number) => new Date(asNoon(iso).getTime() + n * DAY).toISOString().slice(0, 10);
 const weekday = (iso: string) => asNoon(iso).getUTCDay();
 const prettyDay = (iso: string) => new Intl.DateTimeFormat("en-CA", { timeZone: "UTC", weekday: "long", month: "long", day: "numeric" }).format(asNoon(iso));
-const month = (iso: string) => new Intl.DateTimeFormat("en-CA", { timeZone: "UTC", month: "short" }).format(asNoon(iso)).toUpperCase();
+const monthName = (iso: string) => new Intl.DateTimeFormat("en-CA", { timeZone: "UTC", month: "long", year: "numeric" }).format(asNoon(iso));
+function shiftMonth(iso:string,n:number){const d=asNoon(iso);return new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+n,1,12)).toISOString().slice(0,10);}
+const heatLevel=(n:number)=>n===0?0:n<=2?1:n<=4?2:n<=7?3:4;
 function safeUrl(s: string | null) {
   try { if (!s) return null; const u = new URL(s); return ["http:", "https:"].includes(u.protocol) ? u.href : null; }
   catch { return null; }
@@ -38,8 +40,8 @@ function sortTime(s: string | null) {
   if (m[3].toLowerCase() === "pm") h += 12;
   return h * 60 + Number(m[2] || 0);
 }
-function expand(e: RegistryEvent, base: string): Occurrence[] {
-  const result: Occurrence[] = [], max = addDays(base, 31);
+function expand(e: RegistryEvent, base: string, max: string): Occurrence[] {
+  const result: Occurrence[] = [];
   if (Array.isArray(e.dates)) for (const d of e.dates) if (d >= base && d <= max) result.push({ ...e, date: d });
   if (e.multiday?.start && e.multiday?.end) {
     let d = e.multiday.start > base ? e.multiday.start : base;
@@ -50,6 +52,7 @@ function expand(e: RegistryEvent, base: string): Occurrence[] {
     const day = (e.weekday + 1) % 7;
     for (let i = 0; i < 31; i++) {
       const d = addDays(base, i);
+      if (d > max) break;
       if (weekday(d) === day) result.push({ ...e, date: d });
     }
   }
@@ -61,10 +64,9 @@ function EventRow({ event: e }: { event: Occurrence }) {
   const price = e.price?.trim();
   const isFree = /^free$/i.test(price ?? "");
   return <article className="event-row">
-    <div className="event-day"><span>{month(e.date)}</span><strong>{e.date.slice(8)}</strong></div>
     <div className="event-info">
       <div className="event-meta">{e.recurring ? "WEEKLY" : e.ongoing ? "FESTIVAL" : (e.category || "EVENT").toUpperCase()}</div>
-      <h3 className="event-title">{e.title}</h3>
+      <h4 className="event-title">{e.title}</h4>
       <p className="event-description">{e.time || "Time to be confirmed"}{e.ongoing ? " · Festival continues" : ""}</p>
     </div>
     <div className="event-place"><b>{e.venue || "Venue to be confirmed"}</b></div>
@@ -75,50 +77,67 @@ function EventRow({ event: e }: { event: Occurrence }) {
   </article>;
 }
 export default function EventCalendar({ events, asOf, today }: { events: RegistryEvent[]; asOf: string; today: string }) {
-  const [period, setPeriod] = useState<Period>("7");
-  const [category, setCategory] = useState("all");
-  const [search, setSearch] = useState("");
-  const entries = useMemo(() => {
-    const cutoff = addDays(today, period === "today" ? 0 : Number(period) - 1);
-    return events.filter(e => e.town === "Grand Falls-Windsor").flatMap(e => expand(e, today))
-      .filter(e => e.date <= cutoff && categorize(e, category))
-      .filter(e => !search.trim() || `${e.title} ${e.venue} ${e.town} ${e.notes || ""}`.toLowerCase().includes(search.toLowerCase().trim()))
-      .sort((a, b) => a.date.localeCompare(b.date) || sortTime(a.time) - sortTime(b.time) || a.title.localeCompare(b.title));
-  }, [events, today, period, category, search]);
-  const reset = () => { setPeriod("7"); setCategory("all"); setSearch(""); setExpanded({}); };
-  const days = useMemo(() => {
-    const grouped = new Map<string, Occurrence[]>();
-    for (const e of entries) {
-      const list = grouped.get(e.date) ?? [];
-      list.push(e);
-      grouped.set(e.date, list);
-    }
-    return Array.from(grouped.entries());
-  }, [entries]);
-  const [expanded, setExpanded] = useState<Record<string,boolean>>({});
-  const filterKey = JSON.stringify([period, category, search.trim()]);
-  const dayOpen = (date:string) => expanded[filterKey+date] ?? (period === "today" || Boolean(search.trim()));
-  const toggleDay = (date:string) => setExpanded(old => ({...old,[filterKey+date]:!dayOpen(date)}));
-  return <>
-    <div className="event-toolbar"><div className="tabs" role="group" aria-label="When">
-      {([ ["today", "Today"], ["7", "Next 7 days"], ["30", "Next 30 days"] ] as const).map(([v, label]) => <button key={v} type="button" className={`tab ${period === v ? "active" : ""}`} onClick={() => setPeriod(v)} aria-pressed={period === v}>{label}</button>)}
-    </div><label className="search-box"><span aria-hidden="true">⌕</span><input type="search" aria-label="Search events" placeholder="Search events or places…" value={search} onChange={e => setSearch(e.target.value)} /></label></div>
-    <div className="filter-row"><label className="filter-label" htmlFor="category-filter">INTEREST</label><select id="category-filter" value={category} onChange={e => setCategory(e.target.value)}><option value="all">Everything</option><option value="music">Music & nights out</option><option value="family">Family & kids</option><option value="arts">Arts & creativity</option><option value="markets">Markets & fairs</option><option value="community">Community</option></select><span className="event-count" aria-live="polite">{entries.length} {entries.length === 1 ? "listing" : "listings"}</span></div>
-    <div className="event-list" id="event-list">
-      {entries.length === 0 && <div className="empty-state"><h3>Nothing listed here just yet.</h3><p>Try a wider date range or another interest.</p><button type="button" onClick={reset}>Reset event filters</button></div>}
-      {days.map(([date, items]) => {
-        const isOpen = dayOpen(date);
-        const label = date === today ? "Today" : date === addDays(today,1) ? "Tomorrow" : "";
-        return <section className="calendar-day" key={date}>
-          <h3 className="calendar-day-heading"><button className="calendar-day-toggle" type="button" aria-expanded={isOpen} aria-controls={`events-${date}`} onClick={()=>toggleDay(date)}>
-            <span className="calendar-day-label">{label && <span className="calendar-relative">{label} · </span>}{prettyDay(date)}</span>
-            <span className="calendar-day-count">{items.length} {items.length === 1 ? "event" : "events"}</span>
-            <span className="calendar-chevron" aria-hidden="true">{isOpen ? "−" : "+"}</span>
-          </button></h3>
-          <div id={`events-${date}`} hidden={!isOpen} className="calendar-day-events">{items.map(e=><EventRow key={`${e.id}-${e.date}`} event={e}/>)}</div>
-        </section>;
-      })}
+  const [offset,setOffset]=useState(0);
+  const [category,setCategory]=useState("all");
+  const [search,setSearch]=useState("");
+  const [selected,setSelected]=useState<string|null>(null);
+  const monthStart=shiftMonth(today,offset);
+  const monthEnd=addDays(shiftMonth(monthStart,1),-1);
+  const first=weekday(monthStart);
+  const monthLength=Number(monthEnd.slice(8));
+  const days=Array.from({length:42},(_,i)=>i>=first&&i<first+monthLength?addDays(monthStart,i-first):null);
+  const byDay=useMemo(()=>{
+    const base=monthStart>today?monthStart:today;
+    const entries=events.filter(e => e.town === "Grand Falls-Windsor").flatMap(e=>expand(e,base,monthEnd))
+      .filter(e=>categorize(e,category))
+      .filter(e=>!search.trim()||`${e.title} ${e.venue} ${e.notes||""}`.toLowerCase().includes(search.trim().toLowerCase()))
+      .sort((a,b)=>a.date.localeCompare(b.date)||sortTime(a.time)-sortTime(b.time)||a.title.localeCompare(b.title));
+    const map=new Map<string,Occurrence[]>();
+    for(const e of entries){const list=map.get(e.date)??[];list.push(e);map.set(e.date,list);}
+    return map;
+  },[events,today,monthStart,monthEnd,category,search]);
+  const lastDate=useRef<string|null>(null),back=useRef<HTMLButtonElement>(null),monthRef=useRef<HTMLDivElement>(null);
+  useEffect(()=>{
+    if(selected){back.current?.focus();}
+    else if(lastDate.current){monthRef.current?.querySelector<HTMLButtonElement>(`[data-date="${lastDate.current}"]`)?.focus();lastDate.current=null;}
+  },[selected]);
+  const selectDate=(date:string)=>{lastDate.current=date;setSelected(date);};
+  const selectedEvents=selected?byDay.get(selected)??[]:[];
+  return <div className={styles.calendar} data-testid="event-calendar">
+    <div className={styles.filters}>
+      <label className={styles.search}><input type="search" aria-label="Search events" placeholder="Search events or places…" value={search} onChange={e=>setSearch(e.target.value)}/></label>
+      <select aria-label="Event category" value={category} onChange={e=>setCategory(e.target.value)}><option value="all">All events</option><option value="music">Music & nights out</option><option value="family">Family & kids</option><option value="arts">Arts & creativity</option><option value="markets">Markets & fairs</option><option value="community">Community</option></select>
     </div>
-    {today > asOf && <p className="freshness">Updated <strong>{asOf}</strong>. Check with organizers before attending.</p>}
-  </>;
+    <div className={styles.shell} data-testid="calendar-frame">
+      <div ref={monthRef} className={styles.month} data-hidden={Boolean(selected)} aria-hidden={selected?true:undefined} data-testid="calendar-month">
+        <div className={styles.header}>
+          <button className={styles.arrow} type="button" aria-label="Previous month" disabled={offset===0} onClick={()=>setOffset(0)}>‹</button>
+          <h3 aria-live="polite">{monthName(monthStart)}</h3>
+          <button className={styles.arrow} type="button" aria-label="Next month" disabled={offset===1} onClick={()=>setOffset(1)}>›</button>
+        </div>
+        <div className={styles.weekdays} aria-hidden="true">{["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].map(d=><span key={d}>{d}</span>)}</div>
+        <div className={styles.grid} role="group" aria-label={`Events in ${monthName(monthStart)}`}>
+          {days.map((date,i)=>{
+            if(!date)return <div key={`blank-${i}`} className={styles.blank} aria-hidden="true"/>;
+            const count=byDay.get(date)?.length??0,past=date<today;
+            return <button type="button" key={date} className={styles.day} data-date={date} data-event-count={count} data-heat={heatLevel(count)} disabled={past} aria-current={date===today?"date":undefined} aria-label={`${prettyDay(date)}${date===today?", today":""}, ${past?"past date":count+" "+(count===1?"event":"events")}`} onClick={()=>selectDate(date)}>
+              <span className={styles.date}>{Number(date.slice(8))}</span>
+              {!past&&<span className={styles.count}>{count}<span className={styles.countWord}> {count===1?"event":"events"}</span></span>}
+            </button>;
+          })}
+        </div>
+        <div className={styles.legend} aria-label="Event count colour scale">{["0","1–2","3–4","5–7","8+"].map((n,i)=><span key={n}><i className={styles.swatch} data-heat={i} aria-hidden="true"/>{n}</span>)}<span>events per day</span></div>
+      </div>
+      {selected&&<section className={styles.detail} aria-label={`Events on ${prettyDay(selected)}`} data-testid="calendar-day-detail">
+        <div className={styles.detailHeader}>
+          <button type="button" className={styles.back} ref={back} onClick={()=>setSelected(null)}>← Calendar</button>
+          <div><h3>{prettyDay(selected)}</h3><p aria-live="polite">{selectedEvents.length} {selectedEvents.length===1?"event":"events"}</p></div>
+        </div>
+        <div className={styles.detailBody} tabIndex={0} aria-label="Events list" role="region">
+          {selectedEvents.length?selectedEvents.map(e=><EventRow key={`${e.id}-${e.date}`} event={e}/>):<p className={styles.empty}>No matching events listed for this day.</p>}
+        </div>
+      </section>}
+    </div>
+    <p className={styles.note}>Choose a date to see its events. Upcoming recurring events follow their listed schedule; check with organizers before attending. Updated <time dateTime={asOf}>{asOf}</time>.</p>
+  </div>;
 }

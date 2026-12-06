@@ -4,14 +4,11 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 
 const links = [
-  { href: "/#stories", label: "The briefing" },
-  { href: "/issues", label: "Civic tracker" },
   { href: "/#events", label: "What's on" },
-  { href: "/knowledge", label: "Understand our town" },
-  { href: "/bigger-picture", label: "The bigger picture" },
-  { href: "/our-future", label: "Our first initiative" },
-  { href: "/charter", label: "Founding charter" },
-  { href: "/#about", label: "About" },
+  { href: "/#stories", label: "Local news" },
+  { href: "/issues", label: "Local decisions" },
+  { href: "/our-future", label: "Get involved" },
+  { href: "/faq", label: "FAQ" },
 ];
 
 export default function MobileMenu() {
@@ -61,9 +58,6 @@ export default function MobileMenu() {
             {link.label}<span aria-hidden="true">↗</span>
           </Link>
         ))}
-        <a href="https://www.facebook.com/groups/1465414595688357/" target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>
-          Share an event <span aria-hidden="true">↗</span>
-        </a>
       </div>
     </div>
   );

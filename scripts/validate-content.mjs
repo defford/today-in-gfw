@@ -18,6 +18,7 @@ const unique = (values, label) => check(values.length === new Set(values).size, 
 const journal = load('data/perspectives.json');
 const stories = load('data/stories.json');
 const registry = load('data/events.json');
+const venueMap = load('data/event-venue-map.json');
 const civic = load('data/civic-issues.json');
 
 check(Array.isArray(journal.posts), 'perspectives.posts must be an array');
@@ -96,9 +97,14 @@ for (const item of cases) {
 
 check(Array.isArray(registry.events), 'events.events must be an array');
 const events = Array.isArray(registry.events) ? registry.events : [];
+check(venueMap.schemaVersion === 1 && venueMap.venues && typeof venueMap.venues === 'object' && !Array.isArray(venueMap.venues), 'Venue map: invalid schema');
 unique(events.map(e => e.id), 'Event IDs');
 for (const e of events) {
   check(nonempty(e.id) && nonempty(e.title) && nonempty(e.town), `Event ${e.id}: missing identifying text`);
+  check(e.town === 'Grand Falls-Windsor', `Event ${e.id}: only Grand Falls-Windsor events are public`);
+  check(nonempty(e.venue), `Event ${e.id}: missing venue`);
+  const classification = venueMap.venues?.[e.venue];
+  check(classification?.town === 'Grand Falls-Windsor' && nonempty(classification?.basis), `Event ${e.id}: venue has no exact documented Grand Falls-Windsor classification`);
   check(Array.isArray(e.dates) && e.dates.every(isISODate), `Event ${e.id}: invalid event dates`);
   check(e.multiday === null || (isISODate(e.multiday?.start) && isISODate(e.multiday?.end) && e.multiday.start <= e.multiday.end), `Event ${e.id}: invalid multi-day range`);
   check(e.weekday === null || (Number.isInteger(e.weekday) && e.weekday >= 0 && e.weekday <= 6), `Event ${e.id}: invalid weekday`);

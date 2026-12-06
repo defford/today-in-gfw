@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-03",
-  "provenance": "Exploits Events Registry read December 3, 2026, active entries matched to known or source-confirmed Grand Falls-Windsor venues; source details reflect curator records rather than independent event confirmation. Unknown venues, unscheduled items and other municipalities withheld. Historical past listings retained. Registry unchanged.",
+  "asOf": "2026-12-06",
+  "provenance": "Exploits Events Registry read December 6, 2026 (source modified 2026-12-06T11:29:20.840Z). Only active dated entries with documented exact GFW venue classifications included; registry curator's last-verified dates retained and not claimed as fresh independent event confirmation. Unknown/out-of-town venues withheld; ended dated entries remain historical and are hidden by date filtering. Regional registry unchanged.",
   "totalActiveDated": 10,
   "events": [
     {
@@ -433,7 +433,7 @@
       "recurrenceDetail": null,
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1491984886364661/",
       "sourceType": "Flyer (registry curator)",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-04",
       "notes": "Fundraiser for GFW Community Kitchen; message EAT Restaurant to book.",
       "dates": [
         "2026-11-29",
@@ -664,7 +664,7 @@
       "recurrenceDetail": null,
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1510155151214301/",
       "sourceType": "Community comment (registry)",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-04",
       "notes": "Includes local musical entertainment.",
       "dates": [
         "2026-12-06"
@@ -1174,6 +1174,86 @@
       "sourceType": "Community flyer (registry curator media read 2026-11-23)",
       "lastVerified": "2026-11-23",
       "notes": "Exploits Valley Community Market; curator reports flyer and community-comment corroboration. Venue and admission not independently confirmed by organizer."
+    },
+    {
+      "id": "EVT-149",
+      "title": "Live Music: Ed Mulrooney",
+      "venue": "Legion Branch 012, GFW",
+      "town": "Grand Falls-Windsor",
+      "price": "no cover",
+      "category": "Live Music",
+      "recurring": false,
+      "recurrenceDetail": null,
+      "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1507449854818164/",
+      "sourceType": "flyer (direct visual read) (registry; event not independently confirmed)",
+      "lastVerified": "2026-12-06",
+      "notes": "Venue cross-checked by the registry with a separate Legion December live music flyer.",
+      "dates": [
+        "2026-12-18"
+      ],
+      "multiday": null,
+      "weekday": null,
+      "time": "7:00-9:00pm"
+    },
+    {
+      "id": "EVT-154",
+      "title": "Exploits Jazz Band - Terrace Pub Holiday Show",
+      "venue": "The Terrace Pub & Patio",
+      "town": "Grand Falls-Windsor",
+      "price": "Cover by donation",
+      "category": "Live Music",
+      "recurring": false,
+      "recurrenceDetail": null,
+      "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1516123860617430/",
+      "sourceType": "flyer (direct visual read) (registry; event not independently confirmed)",
+      "lastVerified": "2026-12-06",
+      "notes": "Proceeds support Exploits Search & Rescue; please check the original listing for changes.",
+      "dates": [
+        "2026-12-11"
+      ],
+      "multiday": null,
+      "weekday": null,
+      "time": "7:00-9:00 PM"
+    },
+    {
+      "id": "EVT-155",
+      "title": "Live Music: Brian Gruchy",
+      "venue": "Legion Branch 012, GFW",
+      "town": "Grand Falls-Windsor",
+      "price": "no cover",
+      "category": "Live Music",
+      "recurring": false,
+      "recurrenceDetail": null,
+      "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1515726757323807/",
+      "sourceType": "flyer (direct visual read) (registry; event not independently confirmed)",
+      "lastVerified": "2026-12-06",
+      "notes": null,
+      "dates": [
+        "2026-12-11"
+      ],
+      "multiday": null,
+      "weekday": null,
+      "time": null
+    },
+    {
+      "id": "EVT-156",
+      "title": "Live Music: Kacie Callahan",
+      "venue": "Legion Branch 012, GFW",
+      "town": "Grand Falls-Windsor",
+      "price": "no cover",
+      "category": "Live Music",
+      "recurring": false,
+      "recurrenceDetail": null,
+      "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1515726757323807/",
+      "sourceType": "flyer (direct visual read) (registry; event not independently confirmed)",
+      "lastVerified": "2026-12-06",
+      "notes": null,
+      "dates": [
+        "2026-12-23"
+      ],
+      "multiday": null,
+      "weekday": null,
+      "time": null
     }
   ]
 }

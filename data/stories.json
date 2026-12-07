@@ -1,8 +1,21 @@
 {
   "editionDate": "2026-11-10",
   "editionTitle": "Tuesday, November 10, 2026",
-  "lastReviewed": "2026-12-03",
+  "lastReviewed": "2026-12-07",
   "stories": [
+    {
+      "id": "STORY-HOUSING-2026-11-20",
+      "date": "2026-11-20",
+      "updated": "2026-12-07",
+      "topic": "Housing & planning",
+      "importance": "More options for eligible residential properties",
+      "title": "New housing rules expand options for apartments and garden suites",
+      "summary": "On November 20, the Town announced changes to its planning rules that could allow up to four dwelling units on an eligible residential property, depending on lot size and development standards. Options include apartments within homes and small detached garden suites.",
+      "why": "If you want to create a rental unit or independent living space for family, ask the Town's Development Department at 709-489-0427 what is permitted on your particular property before committing to construction. The changes do not mean every lot qualifies or that new homes have already been built.",
+      "source": "Town of Grand Falls-Windsor — November 20 housing announcement",
+      "sourceUrl": "https://grandfallswindsor.com/town-of-grand-falls-windsor-advances-changes-to-create-more-housing-options/",
+      "readTime": "2 min"
+    },
     {
       "id": "STORY-TOURISM-2026-11-25",
       "date": "2026-11-25",

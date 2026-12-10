@@ -45,7 +45,7 @@ export default function Page() {
     <section id="stories" className="section stories-section resident-section"><div className="wrap">
       <div className="section-title-row"><h2>Local <em>news.</em></h2></div>
       <Stories stories={storiesData.stories.filter((story) => !("expiresOn" in story) || String(story.expiresOn) >= today)} />
-      <div className="resident-inline"><a href="/issues">Follow local decisions ↗</a><a href="/knowledge">Explore what matters to our town ↗</a></div>
+      <div className="resident-inline"><a href="/issues">Follow local decisions ↗</a><a href="/knowledge">Our town in numbers & local research ↗</a></div>
     </div></section>
     <section className="movement-home resident-initiative" id="community"><div className="wrap">
       <h2>Have a say in our future.</h2><p>What makes you proud to call Grand Falls-Windsor home?</p>

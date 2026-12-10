@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-07",
-  "provenance": "Exploits Events Registry read December 7, 2026 (source modified 2026-12-07T11:27:45.332Z). Only active dated entries with documented exact GFW venue classifications included; registry curator's last-verified dates retained and not claimed as fresh independent event confirmation. Unknown/out-of-town venues withheld; ended dated entries remain historical and are hidden by date filtering. Regional registry unchanged.",
-  "totalActiveDated": 8,
+  "asOf": "2026-12-10",
+  "provenance": "Exploits Events Registry read December 10, 2026 (source modified 2026-12-10T14:02:06.541Z). Only active dated entries with documented exact GFW venue classifications included; registry curator's last-verified dates retained and not claimed as fresh independent event confirmation. Unknown/out-of-town venues withheld; ended dated entries remain historical and are hidden by date filtering. Regional registry unchanged.",
+  "totalActiveDated": 9,
   "events": [
     {
       "id": "EVT-001",
@@ -14,7 +14,7 @@
       "recurrenceDetail": "Every Monday & Tuesday",
       "sourceUrl": null,
       "sourceType": "Known series (registry)",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-09",
       "notes": "Weekly Monday and Tuesday.",
       "dates": [],
       "multiday": null,
@@ -32,7 +32,7 @@
       "recurrenceDetail": "Every Monday & Tuesday",
       "sourceUrl": null,
       "sourceType": "Known series (registry)",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-09",
       "notes": "Weekly Monday and Tuesday.",
       "dates": [],
       "multiday": null,
@@ -1206,7 +1206,7 @@
       "recurrenceDetail": null,
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1516123860617430/",
       "sourceType": "flyer (direct visual read) (registry; event not independently confirmed)",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-09",
       "notes": "Proceeds support Exploits Search & Rescue; please check the original listing for changes.",
       "dates": [
         "2026-12-11"
@@ -1226,7 +1226,7 @@
       "recurrenceDetail": null,
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1515726757323807/",
       "sourceType": "flyer (direct visual read) (registry; event not independently confirmed)",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-09",
       "notes": null,
       "dates": [
         "2026-12-11"
@@ -1254,6 +1254,26 @@
       "multiday": null,
       "weekday": null,
       "time": null
+    },
+    {
+      "id": "EVT-159",
+      "title": "The Rogue Notes @ Kelly's Pub",
+      "venue": "Kelly's Pub",
+      "town": "Grand Falls-Windsor",
+      "price": null,
+      "category": "Live Music",
+      "recurring": false,
+      "recurrenceDetail": null,
+      "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1521165243446625/",
+      "sourceType": "Community flyer (registry; event not independently confirmed)",
+      "lastVerified": "2026-12-10",
+      "notes": null,
+      "dates": [
+        "2026-12-11"
+      ],
+      "multiday": null,
+      "weekday": null,
+      "time": "5:30-8:30 PM"
     }
   ]
 }

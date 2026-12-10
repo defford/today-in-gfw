@@ -124,7 +124,7 @@
       "featured": true,
       "graphic": "housing",
       "date": "2026-10-28",
-      "updated": "2026-11-11",
+      "updated": "2026-12-10",
       "readTime": 6,
       "status": "Active civic watch",
       "cardText": "A Lincoln Road infrastructure request and local housing incentives reveal what a zoning map leaves out.",
@@ -139,8 +139,8 @@
           "detail": "Published Housing Incentive Program amount for an eligible additional dwelling; payment depends on development milestones."
         },
         {
-          "label": "Nov 16",
-          "detail": "Deadline for signed written representations on a separate Lincoln Road land-use amendment."
+          "label": "2 homes",
+          "detail": "The Town announced the first two Habitat for Humanity homes had been completed and keys presented on November 17, 2026."
         }
       ],
       "sections": [
@@ -168,7 +168,7 @@
         {
           "heading": "Land also serves people who do not live on it",
           "body": [
-            "The separate Lincoln Road amendments would redesignate Recreation Open Space as Urban Residential and rezone it for low- and medium-density multi-unit housing. The Town's notice schedules a hearing for November 18, 2026, but says it may be cancelled if no objection is filed. Residents wishing to make a formal objection or representation must deliver two signed copies to the Town Clerk by 4:30 p.m. on November 16. It is an actual participation window, not simply a planning illustration.",
+            "The separate Lincoln Road amendments would redesignate Recreation Open Space as Urban Residential and rezone it for low- and medium-density multi-unit housing. The November 16 written-representation deadline passed, and the Town announced on November 17 that the November 18 hearing had been cancelled under the planning legislation. That does not establish final registration of the amendments or approval of a particular development.",
             "More housing and accessible public space are both legitimate local interests. The relevant test is not whether 'density' or 'green space' wins as a slogan. It is which parcel is affected, what its present uses and legal rights are, how walking connections would work after a change, and what site-specific safeguards are proposed. References elsewhere to the Mill Stretch corridor do not establish that this particular amendment crosses a trail. Draw the map before making that claim."
           ]
         },
@@ -176,6 +176,7 @@
           "heading": "A housing strategy should publish its receipts",
           "body": [
             "The Town's housing webpage lists sites, concepts and incentive schemes; its Council minutes expose the costs that concept art leaves out. Together they offer the outline of a better public ledger: for each site, show the permission sought, whether it was granted, what servicing is required and funded, which public connections are preserved, when construction starts, and how many homes actually receive occupancy permits. Where affordability is invoked, publish a measurable definition rather than assuming every additional unit meets that promise.",
+            "There is now a concrete local example of the sequence working. On November 17, 2026, the Town announced that two families received keys to the first Habitat for Humanity homes in Grand Falls-Windsor. Discussions began in 2022, the Town donated the land in January 2023, and Housing Accelerator Fund support helped install water and storm lines and complete street improvements. These two completed homes are a documented outcome, unlike a development illustration. The announcement does not disclose the full public cost per home or establish whether the same model can be repeated at scale.",
             "A neighbourhood does not become more liveable when a parcel changes colour on a map. It becomes more liveable when people can find homes, reach daily necessities, and trust that the infrastructure and public places around them will last. The decisive housing number comes last."
           ]
         }
@@ -184,7 +185,8 @@
         "The Town has pursued distinct planning processes at 109A Lincoln Road, Scott Avenue and another Lincoln Road parcel.",
         "Council voted in September 2025 to submit a Lincoln Road servicing funding application; the minutes do not establish a grant award or finished work.",
         "The published Housing Incentive and Developer Incentive programs offer support for eligible additional homes or serviced lots, subject to separate rules.",
-        "The November 16 deadline precedes a conditional November 18 public hearing on recreation open space proposed for residential designation."
+        "The November 16 written-representation deadline passed; the Town cancelled the November 18 Lincoln Road hearing on November 17. Final registration has not been verified.",
+        "The Town reported that two Habitat for Humanity homes were completed and keys presented on November 17, 2026; public support included donated land and site servicing."
       ],
       "inference": [
         "New housing creates durable community value only when land permissions, funded servicing, public access and eventual occupancy are assessed together, rather than counting proposed units as delivered homes."
@@ -222,6 +224,10 @@
         {
           "label": "Town — Housing and Land Development: homeowner and developer incentives",
           "url": "https://grandfallswindsor.com/housing/"
+        },
+        {
+          "label": "Town — November 17, 2026 Habitat for Humanity key presentation",
+          "url": "https://grandfallswindsor.com/first-habitat-for-humanity-homes-in-grand-falls-windsor-welcomed-with-key-presentation-ceremony/"
         }
       ],
       "related": [
@@ -240,6 +246,10 @@
         {
           "date": "2026-11-11",
           "note": "Substantive revision: connected September 2025 servicing-funding applications and currently published incentive rules to the three distinct 2026 housing processes. Distinguished funding applications from awards, proposals from occupied units, and public access questions from unsupported trail-impact claims; updated November hearing deadline."
+        },
+        {
+          "date": "2026-12-10",
+          "note": "Corrected the expired Lincoln Road hearing guidance using the Town's November 17 cancellation update; added the documented completion of two Habitat homes as a concrete example of land, servicing and delivery, without claiming broader affordability or cost outcomes."
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-10",
-  "provenance": "Exploits Events Registry read December 10, 2026 (source modified 2026-12-10T14:02:06.541Z). Only active dated entries with documented exact GFW venue classifications included; registry curator's last-verified dates retained and not claimed as fresh independent event confirmation. Unknown/out-of-town venues withheld; ended dated entries remain historical and are hidden by date filtering. Regional registry unchanged.",
+  "asOf": "2026-12-13",
+  "provenance": "Exploits Events Registry read December 13, 2026 (source modified 2026-12-13T11:37:37.316Z). Active dated and recurring entries checked through January 3, 2027 using exact GFW venue classifications; registry last-verified dates retained, not fresh independent event confirmation. Unknown or out-of-town venues withheld; historical entries preserved and hidden by date filtering. Regional registry unchanged.",
   "totalActiveDated": 9,
   "events": [
     {
@@ -266,14 +266,32 @@
       "price": "FREE",
       "category": "Community",
       "recurring": true,
-      "recurrenceDetail": "Every Friday",
+      "recurrenceDetail": "Every Friday 1:05 PM live; Sunday 1:05 PM rebroadcast",
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1469532771943206/",
       "sourceType": "Flyer (registry curator)",
-      "lastVerified": "2026-11-25",
+      "lastVerified": "2026-12-13",
       "notes": "Radio broadcast, 94.5 FM.",
       "dates": [],
       "multiday": null,
       "weekday": 4,
+      "time": "1:05 PM"
+    },
+    {
+      "id": "EVT-056-SUN",
+      "title": "Retro Active with Ken Marshall",
+      "venue": "CHEV 94.5 FM (Valley Radio)",
+      "town": "Grand Falls-Windsor",
+      "price": "FREE",
+      "category": "Community",
+      "recurring": true,
+      "recurrenceDetail": "Every Friday 1:05 PM live; Sunday 1:05 PM rebroadcast",
+      "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1469532771943206/",
+      "sourceType": "Flyer (registry curator)",
+      "lastVerified": "2026-12-13",
+      "notes": "Radio broadcast, 94.5 FM.",
+      "dates": [],
+      "multiday": null,
+      "weekday": 6,
       "time": "1:05 PM"
     },
     {
@@ -1274,6 +1292,67 @@
       "multiday": null,
       "weekday": null,
       "time": "5:30-8:30 PM"
+    },
+    {
+      "id": "EVT-162",
+      "title": "A Rum Ragged Christmas Concert",
+      "venue": "Gordon Pinsent Centre for the Arts (Arts and Culture Centre)",
+      "town": "Grand Falls-Windsor",
+      "price": "$40 ($32 students & seniors)",
+      "category": "Live Music",
+      "recurring": false,
+      "recurrenceDetail": null,
+      "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1521165243446625/",
+      "sourceType": "Community listing (registry; event not independently confirmed)",
+      "lastVerified": "2026-12-13",
+      "notes": null,
+      "dates": [
+        "2026-12-16"
+      ],
+      "multiday": null,
+      "weekday": null,
+      "time": "8:00 PM"
+    },
+    {
+      "id": "EVT-163",
+      "title": "Christmas With The Ennis Sisters",
+      "venue": "Gordon Pinsent Centre for the Arts (Arts and Culture Centre)",
+      "town": "Grand Falls-Windsor",
+      "price": "$59.50",
+      "category": "Live Music",
+      "recurring": false,
+      "recurrenceDetail": null,
+      "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1521165243446625/",
+      "sourceType": "Community listing (registry; event not independently confirmed)",
+      "lastVerified": "2026-12-13",
+      "notes": null,
+      "dates": [
+        "2026-12-13",
+        "2026-12-14"
+      ],
+      "multiday": null,
+      "weekday": null,
+      "time": "7:30 PM"
+    },
+    {
+      "id": "EVT-164",
+      "title": "Lesley Oake School of Dance: A Christmas Spectacular",
+      "venue": "Gordon Pinsent Centre for the Arts (Arts and Culture Centre)",
+      "town": "Grand Falls-Windsor",
+      "price": null,
+      "category": "Arts & Crafts",
+      "recurring": false,
+      "recurrenceDetail": null,
+      "sourceUrl": "https://artsandculturecentre.com/gfw/Online/",
+      "sourceType": "ACC official listing (registry; event not independently confirmed)",
+      "lastVerified": "2026-12-13",
+      "notes": null,
+      "dates": [
+        "2026-12-19"
+      ],
+      "multiday": null,
+      "weekday": null,
+      "time": "6:30 PM"
     }
   ]
 }

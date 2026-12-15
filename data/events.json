@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-13",
-  "provenance": "Exploits Events Registry read December 13, 2026 (source modified 2026-12-13T11:37:37.316Z). Active dated and recurring entries checked through January 3, 2027 using exact GFW venue classifications; registry last-verified dates retained, not fresh independent event confirmation. Unknown or out-of-town venues withheld; historical entries preserved and hidden by date filtering. Regional registry unchanged.",
-  "totalActiveDated": 9,
+  "asOf": "2026-12-15",
+  "provenance": "Exploits Events Registry read December 15, 2026 (source modified 2026-12-15T11:32:05.028Z). Active dated and recurring entries checked through January 5, 2027 using exact GFW venue classifications; registry last-verified dates retained, not fresh independent event confirmation. Unknown or out-of-town venues withheld; historical entries preserved and hidden by date filtering. Regional registry unchanged.",
+  "totalActiveDated": 8,
   "events": [
     {
       "id": "EVT-001",
@@ -269,7 +269,7 @@
       "recurrenceDetail": "Every Friday 1:05 PM live; Sunday 1:05 PM rebroadcast",
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1469532771943206/",
       "sourceType": "Flyer (registry curator)",
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "notes": "Radio broadcast, 94.5 FM.",
       "dates": [],
       "multiday": null,
@@ -287,7 +287,7 @@
       "recurrenceDetail": "Every Friday 1:05 PM live; Sunday 1:05 PM rebroadcast",
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1469532771943206/",
       "sourceType": "Flyer (registry curator)",
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-14",
       "notes": "Radio broadcast, 94.5 FM.",
       "dates": [],
       "multiday": null,
@@ -1304,8 +1304,8 @@
       "recurrenceDetail": null,
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1521165243446625/",
       "sourceType": "Community listing (registry; event not independently confirmed)",
-      "lastVerified": "2026-12-13",
-      "notes": null,
+      "lastVerified": "2026-12-15",
+      "notes": "Rescheduled from December 12 to December 16 according to the venue listing reviewed by the registry.",
       "dates": [
         "2026-12-16"
       ],
@@ -1345,8 +1345,8 @@
       "recurrenceDetail": null,
       "sourceUrl": "https://artsandculturecentre.com/gfw/Online/",
       "sourceType": "ACC official listing (registry; event not independently confirmed)",
-      "lastVerified": "2026-12-13",
-      "notes": null,
+      "lastVerified": "2026-12-15",
+      "notes": "Sold out according to the venue listing reviewed by the registry; check the venue for changes.",
       "dates": [
         "2026-12-19"
       ],

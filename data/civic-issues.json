@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-13",
+  "edition": "2026-12-19",
   "editorialNote": "Cases reflect documented public information, not assurances of approval or completion. A date marked 'scheduled' is not evidence an event happened. We update records when new evidence is verified.",
   "issues": [
     {
@@ -19,8 +19,8 @@
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-13",
-      "nextCheck": "2026-12-16",
+      "lastChecked": "2026-12-19",
+      "nextCheck": "2026-12-22",
       "nextToWatch": "Check for provincial registration or further Town notice on Amendments 25/2025 and 32/2025. No final rezoning or development approval has been verified.",
       "known": [
         "The amendments concern a change from Recreation Open Space to Urban Residential and RM-1 low- and medium-density multi-unit residential zoning.",
@@ -59,17 +59,17 @@
         {
           "label": "Town of Grand Falls-Windsor — Notice of Public Hearing (October 22, 2026)",
           "url": "https://grandfallswindsor.com/notice-of-public-hearing-12/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
         },
         {
           "label": "Town of Grand Falls-Windsor — November 17 hearing cancellation update",
           "url": "https://grandfallswindsor.com/notice-of-public-hearing-12/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
         },
         {
           "label": "Provincial Land Use Planning Registry — Grand Falls-Windsor",
           "url": "https://www.gov.nl.ca/mca/registry/community/grand-falls-windsor/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
         },
         {
           "label": "Town — published Council minutes",
@@ -92,6 +92,11 @@
           "date": "2026-12-13",
           "kind": "update",
           "note": "Rechecked hearing cancellation, provincial registry listing and Council minutes index. No final registration verified; the minutes index reviewed only listed meetings through October 20."
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "update",
+          "note": "Rechecked the Town hearing notice and provincial registry; no registration verified. The December 15 budget describes planned Lincoln Road infrastructure, not final zoning approval. Council minutes page returned a verification interstitial."
         }
       ]
     },
@@ -111,8 +116,8 @@
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-13",
-      "nextCheck": "2026-12-16",
+      "lastChecked": "2026-12-19",
+      "nextCheck": "2026-12-22",
       "nextToWatch": "Look for an official Council decision, final application details, conditions or a development award. None is established by the original October 16 notice.",
       "known": [
         "The Town published a draft development concept as one possible option, alongside plans to seek developer interest.",
@@ -151,7 +156,7 @@
         {
           "label": "Town of Grand Falls-Windsor — Scott Avenue discretionary-use application (October 16, 2026)",
           "url": "https://grandfallswindsor.com/discretionary-use-application-scott-avenue/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
         },
         {
           "label": "Town — Scott Avenue/Carmelite Road offer of sale",
@@ -161,7 +166,7 @@
         {
           "label": "Town — Housing and Land Development",
           "url": "https://grandfallswindsor.com/housing/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
         },
         {
           "label": "Town — published Council minutes",
@@ -179,6 +184,11 @@
           "date": "2026-12-13",
           "kind": "update",
           "note": "Added the Town's land-sale offer and expired bid deadline as separate evidence from the discretionary-use consultation. No award or approval verified."
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "update",
+          "note": "Rechecked the original discretionary-use notice and Town housing listings. No final decision or developer award verified; Council minutes page returned a verification interstitial."
         }
       ]
     },
@@ -187,8 +197,8 @@
       "title": "2026 municipal by-election",
       "theme": "Local democracy",
       "location": "Town-wide",
-      "status": "Official result declared; swearing-in scheduled",
-      "summary": "The Town's December 1 release confirms Wayde Thompson won the municipal by-election with 815 votes. The incoming councillor is scheduled to be sworn in December 15.",
+      "status": "Official result declared; swearing-in deferred",
+      "summary": "The Town's December 1 release confirms Wayde Thompson won with 815 votes. A December 15 update from the Town's public social account, available via a public mirror, says the swearing-in will take place later. A new date or completion has not been independently confirmed.",
       "whyItMatters": "The election result is now known. The remaining transition is the incoming councillor taking office; follow the official record rather than assume that step has already occurred.",
       "stages": [
         "By-election called",
@@ -198,18 +208,19 @@
         "Official result"
       ],
       "currentStage": 4,
-      "lastChecked": "2026-12-13",
-      "nextCheck": "2026-12-16",
-      "nextToWatch": "Check the official record for the scheduled December 15 swearing-in and any subsequent council changes.",
+      "lastChecked": "2026-12-19",
+      "nextCheck": "2026-12-22",
+      "nextToWatch": "Check the Town for a new swearing-in date or official confirmation that the councillor has taken office.",
       "known": [
         "The Town has published four official nominees: David (Pot) Canning, Andrew Little, Jamie Marshall and Wayde Thompson. Nominations closed after November 9.",
         "The advance poll is scheduled for November 21, 8 a.m.–8 p.m., at 97 King Street (see the Town's election page for the venue name). The Town also describes voter and proxy rules on its official election page.",
         "The Town's official election page now links to a 2026 Polling Stations document for December 1 voting.",
         "The December 1 official result lists Wayde Thompson with 815 votes, David (Pot) Canning with 582, Andrew Little with 552 and Jamie Marshall with 75.",
-        "The Town announced a December 15 swearing-in at 6:30 p.m. in the council chambers."
+        "The Town announced a December 15 swearing-in at 6:30 p.m. in the council chambers.",
+        "The Town's December 15 public social update, as reproduced by a public mirror, says the ceremony was deferred."
       ],
       "openQuestions": [
-        "Has the scheduled December 15 swearing-in taken place?"
+        "When will the swearing-in take place, and when will the Town confirm completion?"
       ],
       "milestones": [
         {
@@ -249,8 +260,8 @@
         },
         {
           "date": "2026-12-15",
-          "label": "Swearing-in scheduled",
-          "detail": "Scheduled for 6:30 p.m. in the council chambers; completion not yet verified.",
+          "label": "Original swearing-in date (deferred)",
+          "detail": "Originally scheduled for December 15. A December 15 public Town social update reported a later ceremony; new date unconfirmed.",
           "state": "scheduled",
           "sourceUrl": "https://grandfallswindsor.com/town-of-grand-falls-windsor-releases-result-of-2026-municipal-by-election/"
         }
@@ -259,17 +270,22 @@
         {
           "label": "Town of Grand Falls-Windsor — Municipal By-Election 2026",
           "url": "https://grandfallswindsor.com/municipal-by-election-2026/",
-          "checked": "2026-11-23"
+          "checked": "2026-12-19"
         },
         {
           "label": "Town of Grand Falls-Windsor — December 1 official by-election result",
           "url": "https://grandfallswindsor.com/town-of-grand-falls-windsor-releases-result-of-2026-municipal-by-election/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
         },
         {
           "label": "Town Hall — public meeting schedule",
           "url": "https://grandfallswindsor.com/town-hall/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
+        },
+        {
+          "label": "Town public social update, December 15 (public mirror of @towngfw)",
+          "url": "https://xitter.cf/towngfw",
+          "checked": "2026-12-19"
         }
       ],
       "revisions": [
@@ -302,6 +318,11 @@
           "date": "2026-12-13",
           "kind": "update",
           "note": "Rechecked the official election result and December 15 public meeting schedule; swearing-in remains scheduled, not completed."
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "update",
+          "note": "Corrected past ceremony date and recorded December 15 Town social update reporting deferral (available via a public mirror); new date and completion not verified."
         }
       ]
     },
@@ -321,8 +342,8 @@
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-13",
-      "nextCheck": "2026-12-16",
+      "lastChecked": "2026-12-19",
+      "nextCheck": "2026-12-22",
       "nextToWatch": "Monitor the provincial tender outcome, award and construction schedule, and any confirmed change to local recreation access. Do not infer closures or local contract awards from the original releases.",
       "known": [
         "The Province announced expropriation of land along the south side of the Trans-Canada Highway on October 16.",
@@ -353,12 +374,12 @@
         {
           "label": "Government of Newfoundland and Labrador — Land expropriation release (October 16, 2026)",
           "url": "https://www.gov.nl.ca/releases/2026/ti/1016n05/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
         },
         {
           "label": "Government of Newfoundland and Labrador — First-phase tender release (October 22, 2026)",
           "url": "https://www.gov.nl.ca/releases/2026/ti/1022n02/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
         }
       ],
       "revisions": [
@@ -371,6 +392,11 @@
           "date": "2026-12-13",
           "kind": "update",
           "note": "Rechecked the provincial expropriation and first-phase tender releases; no subsequent award or construction start verified in the public sources reviewed."
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "update",
+          "note": "Rechecked the October 16 expropriation and October 22 tender releases and searched for later award notices; no award or start verified."
         }
       ]
     },
@@ -389,8 +415,8 @@
         "Registration and implementation"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-13",
-      "nextCheck": "2026-12-16",
+      "lastChecked": "2026-12-19",
+      "nextCheck": "2026-12-22",
       "nextToWatch": "Confirm the correct development-regulations amendment number with the Town and monitor official notices and registry for the decision. No approval is established by a closed consultation.",
       "known": [
         "The Town published the proposed amendments on November 25.",
@@ -423,12 +449,12 @@
         {
           "label": "Town of Grand Falls-Windsor — November 25 Notice of Proposed Change",
           "url": "https://grandfallswindsor.com/notice-of-proposed-change-17/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
         },
         {
           "label": "Provincial Land Use Planning Registry — Grand Falls-Windsor",
           "url": "https://www.gov.nl.ca/mca/registry/community/grand-falls-windsor/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-19"
         },
         {
           "label": "Town — published Council minutes",
@@ -451,6 +477,11 @@
           "date": "2026-12-13",
           "kind": "update",
           "note": "Rechecked indexed November 25 notice, which contains inconsistent amendment numbers, and provincial registry. Direct notice returned a verification interstitial; no approval or registration inferred."
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "update",
+          "note": "The current indexed Town notice identifies Development Regulations Amendment 29/2025, while the earlier version had inconsistent numbering. The December 15 budget says funding opportunities will continue to be pursued. No final zoning registration or approval verified; Council minutes page returned a verification interstitial."
         }
       ]
     }

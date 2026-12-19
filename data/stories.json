@@ -1,8 +1,36 @@
 {
-  "editionDate": "2026-11-10",
-  "editionTitle": "Tuesday, November 10, 2026",
+  "editionDate": "2026-12-19",
+  "editionTitle": "Saturday, December 19, 2026",
   "lastReviewed": "2026-12-19",
   "stories": [
+    {
+      "id": "STORY-HOLIDAY-2026-12-16",
+      "date": "2026-12-16",
+      "updated": "2026-12-19",
+      "topic": "Town services",
+      "importance": "December 24 – January 4",
+      "title": "Holiday garbage collection and Town Hall hours change",
+      "summary": "Friday, December 25 garbage collection moves to Thursday, December 24; Monday, December 28 collection moves to Tuesday, December 29; Friday, January 1 collection moves to Monday, January 4. Town Hall reception closes at noon December 24 and reopens January 4 at 8:30 a.m.",
+      "why": "Check your regular collection day against these three changes before putting out waste. Plan in-person Town Hall business before the holiday closure or after January 4.",
+      "source": "Town of Grand Falls-Windsor — December 16 holiday schedule",
+      "sourceUrl": "https://grandfallswindsor.com/holiday-schedule-changes-2026/",
+      "deadline": "December 24–January 4",
+      "readTime": "1 min",
+      "expiresOn": "2027-01-04"
+    },
+    {
+      "id": "STORY-BUDGET-2027",
+      "date": "2026-12-15",
+      "updated": "2026-12-19",
+      "topic": "Municipal budget",
+      "importance": "Residential mil rate and water/sewer charge unchanged",
+      "title": "2027 budget holds residential tax rates; changes low-income discount",
+      "summary": "The Town announced a balanced $26.36 million operating budget, up about 3.8% from 2026. The residential mil rate remains 9.15 and annual residential water and sewer charge remains $545. The low-income tax discount rises from 20% to 25%, while the separate 5% seniors’ discount is removed under provincial legislation.",
+      "why": "An unchanged mil rate does not guarantee an unchanged bill if a property's assessment or discounts change. Review the 2027 schedule of rates and fees on the Town's Publications page. The budget also outlines $23.9 million in planned capital work and equipment, with $16.1 million expected from other governments; plans and anticipated funding do not establish completed projects.",
+      "source": "Town of Grand Falls-Windsor — December 15 budget announcement",
+      "sourceUrl": "https://grandfallswindsor.com/town-of-grand-falls-windsor-adopts-2027-municipal-budget-focusing-on-affordability-growth-and-infrastructure/",
+      "readTime": "3 min"
+    },
     {
       "id": "STORY-HOUSING-2026-11-20",
       "date": "2026-11-20",

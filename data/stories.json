@@ -1,7 +1,7 @@
 {
   "editionDate": "2026-11-10",
   "editionTitle": "Tuesday, November 10, 2026",
-  "lastReviewed": "2026-12-07",
+  "lastReviewed": "2026-12-19",
   "stories": [
     {
       "id": "STORY-HOUSING-2026-11-20",
@@ -33,15 +33,14 @@
     {
       "id": "STORY-06",
       "date": "2026-10-13",
-      "updated": "2026-12-03",
+      "updated": "2026-12-19",
       "topic": "Local democracy",
-      "importance": "Official result · swearing-in December 15",
+      "importance": "Official result · new ceremony date unconfirmed",
       "title": "Wayde Thompson elected in municipal by-election",
       "summary": "The Town released its official December 1 result: Wayde Thompson received 815 votes, David (Pot) Canning 582, Andrew Little 552 and Jamie Marshall 75.",
-      "why": "The Town says the incoming councillor is scheduled to take office at a ceremony on December 15 at 6:30 p.m. in the council chambers. The ceremony has not yet occurred.",
+      "why": "The original December 15 ceremony date has passed. A December 15 public update from the Town's social account, reproduced by a public mirror, says the ceremony will occur later. Check the Town for a new date; completion has not been confirmed.",
       "source": "Town of Grand Falls-Windsor — December 1 official result",
       "sourceUrl": "https://grandfallswindsor.com/town-of-grand-falls-windsor-releases-result-of-2026-municipal-by-election/",
-      "deadline": "Swearing-in scheduled December 15",
       "readTime": "2 min"
     },
     {

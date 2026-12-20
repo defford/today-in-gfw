@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-19",
+  "edition": "2026-12-20",
   "editorialNote": "Cases reflect documented public information, not assurances of approval or completion. A date marked 'scheduled' is not evidence an event happened. We update records when new evidence is verified.",
   "issues": [
     {
@@ -8,8 +8,8 @@
       "title": "Lincoln Road: land use and housing",
       "theme": "Housing & public space",
       "location": "Lincoln Road",
-      "status": "Hearing cancelled; registration unverified",
-      "summary": "The Town cancelled the November 18 hearing on November 17, citing sections 20 and 21(1) of the Urban and Rural Planning Act. Proposed residential redesignation remains subject to verification of final registration and any subsequent development.",
+      "status": "Council approved amendments; registration unverified",
+      "summary": "On November 24, Council voted 6–0 to approve the residential land-use amendments for approximately 2.5 hectares on Lincoln Road. Provincial registration and subsequent development approval remain unverified.",
       "whyItMatters": "The question is how additional housing might be balanced with existing recreation space and pedestrian connections. The final planning and site outcomes are not yet established.",
       "stages": [
         "Amendments proposed",
@@ -19,18 +19,19 @@
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "nextCheck": "2026-12-22",
-      "nextToWatch": "Check for provincial registration or further Town notice on Amendments 25/2025 and 32/2025. No final rezoning or development approval has been verified.",
+      "nextToWatch": "Check provincial registration of Amendments 25/2025 and 32/2025, then any specific development approvals, site plans and servicing.",
       "known": [
         "The amendments concern a change from Recreation Open Space to Urban Residential and RM-1 low- and medium-density multi-unit residential zoning.",
         "The Town's October 22 notice identifies a public hearing and a procedure for written objections or representations.",
-        "The provincial registry list reviewed December 13 did not show the specific Municipal Plan Amendment 25/2025 and Development Regulations Amendment 32/2025 pair. This does not establish that registration has not occurred."
+        "The provincial registry list reviewed December 13 did not show the specific Municipal Plan Amendment 25/2025 and Development Regulations Amendment 32/2025 pair. This does not establish that registration has not occurred.",
+        "Resolution CM26-R-11-139 passed 6–0 on November 24; the attached decision note identifies provincial registration as the next step."
       ],
       "openQuestions": [
-        "What final land-use amendment, if any, is registered after the hearing process?",
-        "What space, walking links or other public-realm features would a later development retain?",
-        "When, if at all, will the adopted amendments be registered and become effective?"
+        "When will the approved amendments be registered and take effect?",
+        "What recreation space and walking links would a specific development retain?",
+        "Will any development be approved, serviced and built?"
       ],
       "milestones": [
         {
@@ -53,6 +54,13 @@
           "detail": "The Town’s 3:15 p.m. update cancelled the hearing originally scheduled for November 18, 6:30–9 p.m., at the Fire Hall, citing sections 20 and 21(1). Final registration has not been verified.",
           "state": "occurred",
           "sourceUrl": "https://grandfallswindsor.com/notice-of-public-hearing-12/"
+        },
+        {
+          "date": "2026-11-24",
+          "label": "Council approved planning amendments",
+          "detail": "Resolution CM26-R-11-139 passed 6–0. Registration and project-level approval remain separate.",
+          "state": "occurred",
+          "sourceUrl": "https://grandfallswindsor.com/wp-content/uploads/2026/02/11.24.26-Council-Meeting-Minutes-Website.pdf"
         }
       ],
       "sources": [
@@ -69,12 +77,17 @@
         {
           "label": "Provincial Land Use Planning Registry — Grand Falls-Windsor",
           "url": "https://www.gov.nl.ca/mca/registry/community/grand-falls-windsor/",
-          "checked": "2026-12-19"
+          "checked": "2026-12-20"
         },
         {
           "label": "Town — published Council minutes",
           "url": "https://grandfallswindsor.com/town-hall/council-minutes/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-20"
+        },
+        {
+          "label": "Town — November 24, 2026 adopted Council minutes, item 9.9, page 5",
+          "url": "https://grandfallswindsor.com/wp-content/uploads/2026/02/11.24.26-Council-Meeting-Minutes-Website.pdf",
+          "checked": "2026-12-20"
         }
       ],
       "revisions": [
@@ -97,37 +110,43 @@
           "date": "2026-12-19",
           "kind": "update",
           "note": "Rechecked the Town hearing notice and provincial registry; no registration verified. The December 15 budget describes planned Lincoln Road infrastructure, not final zoning approval. Council minutes page returned a verification interstitial."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "note": "Corrected the prior decision uncertainty after reading the adopted November 24 minutes on December 20. Council approved the amendments; the provincial registry still does not list the pair."
         }
       ]
     },
     {
       "slug": "scott-avenue-housing",
-      "title": "Scott Avenue: proposed multi-unit housing",
+      "title": "Scott Avenue: multi-unit housing",
       "theme": "Housing & planning",
       "location": "Scott Avenue",
-      "status": "Decision not confirmed",
-      "summary": "The Town invited comment on a proposed multi-unit housing use for vacant land between Mill Road and Carmelite Road. The consultation deadline has passed; the published concept is illustrative, not a completed approval.",
+      "status": "Discretionary use approved; detailed plans pending",
+      "summary": "Council voted 5–1 on November 24 to permit multi-unit residential use for about 10 affordable rental homes between Mill Road and Carmelite Road. Final layout and development plans require separate approval; no construction or developer award is confirmed.",
       "whyItMatters": "A proposal to add housing can change land use and neighbourhood services. Residents need to know whether an application advances, what is approved and what actually gets built.",
       "stages": [
         "Concept released",
         "Public consultation",
-        "Council decision pending",
+        "Discretionary-use decision",
         "Development",
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "nextCheck": "2026-12-22",
-      "nextToWatch": "Look for an official Council decision, final application details, conditions or a development award. None is established by the original October 16 notice.",
+      "nextToWatch": "Watch for detailed site-plan approval, developer selection, affordability terms, servicing and construction.",
       "known": [
         "The Town published a draft development concept as one possible option, alongside plans to seek developer interest.",
         "The opportunity to submit comments closed October 28, 2026, according to the Town's notice.",
-        "The Town's published offer of sale sought multi-unit proposals for approximately 5,380 square metres at Scott Avenue/Carmelite Road, with a reserve bid of $55,880 plus survey and legal fees and HST. Bids were due October 21 at 2 p.m.; the notice requires a subsequent development approval process."
+        "The Town's published offer of sale sought multi-unit proposals for approximately 5,380 square metres at Scott Avenue/Carmelite Road, with a reserve bid of $55,880 plus survey and legal fees and HST. Bids were due October 21 at 2 p.m.; the notice requires a subsequent development approval process.",
+        "Resolution CM26-R-11-136 approved the discretionary use on November 24, 5–1, with final plans and other development requirements still to be satisfied."
       ],
       "openQuestions": [
-        "Did the Town receive comments that lead to changes in the proposed use?",
-        "Has Council made a recorded decision, or has any developer been selected?",
-        "How many units, and with what affordability, accessibility and servicing commitments, would any eventual project deliver?"
+        "Has a developer been selected, and what final site layout is approved?",
+        "What rent levels, affordability period and accessibility commitments will apply?",
+        "When might construction and occupancy occur?"
       ],
       "milestones": [
         {
@@ -150,6 +169,13 @@
           "detail": "The Town's stated closing date for signed comments, concerns, objections or support.",
           "state": "occurred",
           "sourceUrl": "https://grandfallswindsor.com/discretionary-use-application-scott-avenue/"
+        },
+        {
+          "date": "2026-11-24",
+          "label": "Discretionary use approved",
+          "detail": "Resolution CM26-R-11-136 passed 5–1 for approximately 10 affordable rental units, subject to separate detailed-plan approval and applicable requirements.",
+          "state": "occurred",
+          "sourceUrl": "https://grandfallswindsor.com/wp-content/uploads/2026/02/11.24.26-Council-Meeting-Minutes-Website.pdf"
         }
       ],
       "sources": [
@@ -171,7 +197,12 @@
         {
           "label": "Town — published Council minutes",
           "url": "https://grandfallswindsor.com/town-hall/council-minutes/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-20"
+        },
+        {
+          "label": "Town — November 24, 2026 adopted Council minutes, item 9.6, pages 3–4",
+          "url": "https://grandfallswindsor.com/wp-content/uploads/2026/02/11.24.26-Council-Meeting-Minutes-Website.pdf",
+          "checked": "2026-12-20"
         }
       ],
       "revisions": [
@@ -189,6 +220,11 @@
           "date": "2026-12-19",
           "kind": "update",
           "note": "Rechecked the original discretionary-use notice and Town housing listings. No final decision or developer award verified; Council minutes page returned a verification interstitial."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "note": "Corrected decision status using the adopted November 24 minutes reviewed December 20; approval of the use does not establish a developer award or completed homes."
         }
       ]
     },
@@ -405,8 +441,8 @@
       "title": "Grand Falls House area: proposed tourism-commercial zoning",
       "theme": "Heritage & public space",
       "location": "Lincoln Road",
-      "status": "Written-comment window closed; decision unconfirmed",
-      "summary": "The Town's November 25 notice proposes tourism-commercial zoning near Grand Falls House under Municipal Plan Amendment No. 22, 2025. Its heading refers to Development Regulations Amendment No. 28, 2025, while the body identifies No. 29, 2025. The December 4 comment deadline has passed; the correct amendment reference and final decision require confirmation.",
+      "status": "Heritage boundary clarified; zoning decision unconfirmed",
+      "summary": "On November 24, Council clarified the municipal heritage designation and authorized consultation on Municipal Plan Amendment 22/2025 and Development Regulations Amendment 29/2025. The house and three landscaped areas retain designation; the December 4 comment deadline has passed. Final tourism zoning approval and registration remain unverified.",
       "whyItMatters": "Potential heritage amenities and commercial opportunities need to be considered alongside public access, recreation space and neighbourhood impacts.",
       "stages": [
         "Proposal",
@@ -415,14 +451,16 @@
         "Registration and implementation"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-19",
+      "lastChecked": "2026-12-20",
       "nextCheck": "2026-12-22",
-      "nextToWatch": "Confirm the correct development-regulations amendment number with the Town and monitor official notices and registry for the decision. No approval is established by a closed consultation.",
+      "nextToWatch": "Monitor Council's decision following consultation, provincial registration of Amendments 22/2025 and 29/2025, and any specific plans for heritage-compatible development and public access.",
       "known": [
         "The Town published the proposed amendments on November 25.",
         "The proposed changes include a tourism-commercial zone and redesignation of land currently designated for residential and open-space uses.",
         "The Town set December 4, 2026 as the deadline for signed written comments; that window has now passed.",
-        "The publicly indexed November 25 notice has inconsistent development-regulations amendment numbering (28 in the heading, 29 in the body). The provincial registry lists DRA-28-2025 alongside MPA-21-2025, not MPA-22-2025."
+        "The adopted November 24 minutes and the current November 25 notice both identify Development Regulations Amendment 29/2025; an earlier indexed notice had inconsistent numbering.",
+        "Resolution CM26-R-11-137 passed 5–1, clarifying that municipal heritage protection covers the house, birch-covered land alongside the entrance drive and the immediate grounds facing the river. Other property remains subject to normal approvals.",
+        "Resolution CM26-R-11-138 passed 6–0 to initiate statutory consultation, not to enact tourism zoning."
       ],
       "openQuestions": [
         "What site and access arrangements would ultimately be approved?",
@@ -430,6 +468,20 @@
         "What decision or registration will follow the consultation?"
       ],
       "milestones": [
+        {
+          "date": "2026-11-24",
+          "label": "Heritage boundary clarified",
+          "detail": "Resolution CM26-R-11-137 passed 5–1. The house and three specified landscaped areas remain designated; other land is excluded from this municipal heritage designation.",
+          "state": "occurred",
+          "sourceUrl": "https://grandfallswindsor.com/wp-content/uploads/2026/02/11.24.26-Council-Meeting-Minutes-Website.pdf"
+        },
+        {
+          "date": "2026-11-24",
+          "label": "Consultation authorized",
+          "detail": "Resolution CM26-R-11-138 passed 6–0, authorizing consultation on Amendments 22/2025 and 29/2025.",
+          "state": "occurred",
+          "sourceUrl": "https://grandfallswindsor.com/wp-content/uploads/2026/02/11.24.26-Council-Meeting-Minutes-Website.pdf"
+        },
         {
           "date": "2026-11-25",
           "label": "Proposal published",
@@ -454,12 +506,17 @@
         {
           "label": "Provincial Land Use Planning Registry — Grand Falls-Windsor",
           "url": "https://www.gov.nl.ca/mca/registry/community/grand-falls-windsor/",
-          "checked": "2026-12-19"
+          "checked": "2026-12-20"
         },
         {
           "label": "Town — published Council minutes",
           "url": "https://grandfallswindsor.com/town-hall/council-minutes/",
-          "checked": "2026-12-13"
+          "checked": "2026-12-20"
+        },
+        {
+          "label": "Town — November 24, 2026 adopted Council minutes, items 9.7–9.8, pages 4–5",
+          "url": "https://grandfallswindsor.com/wp-content/uploads/2026/02/11.24.26-Council-Meeting-Minutes-Website.pdf",
+          "checked": "2026-12-20"
         }
       ],
       "revisions": [
@@ -482,6 +539,11 @@
           "date": "2026-12-19",
           "kind": "update",
           "note": "The current indexed Town notice identifies Development Regulations Amendment 29/2025, while the earlier version had inconsistent numbering. The December 15 budget says funding opportunities will continue to be pursued. No final zoning registration or approval verified; Council minutes page returned a verification interstitial."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "note": "The adopted minutes reviewed December 20 resolve the amendment-number ambiguity and document a separate heritage-boundary decision. Tourism zoning remains unconfirmed after the comment window."
         }
       ]
     }

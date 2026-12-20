@@ -19,6 +19,48 @@
       "expiresOn": "2026-12-22"
     },
     {
+      "id": "STORY-TOURISM-2026-11-25",
+      "date": "2026-11-25",
+      "updated": "2026-12-20",
+      "topic": "Planning & heritage",
+      "importance": "Heritage decision made · zoning consultation closed",
+      "title": "Council clarifies Grand Falls House heritage boundary; tourism zoning pending",
+      "summary": "Council voted 5–1 on November 24 to clarify municipal heritage designation: the house, birch-covered areas beside the driveway and immediate grounds facing the river remain designated. Other land is excluded from that designation. Council separately authorized tourism zoning consultation 6–0.",
+      "why": "The December 4 comment deadline has passed. Neither the heritage boundary decision nor the consultation authorization establishes final tourism zoning or permission to build. Monitor Council's next decision and the provincial registry.",
+      "source": "Town — November 24, 2026 adopted Council minutes",
+      "sourceUrl": "https://grandfallswindsor.com/wp-content/uploads/2026/02/11.24.26-Council-Meeting-Minutes-Website.pdf",
+      "deadline": "Written comments closed December 4",
+      "readTime": "2 min"
+    },
+    {
+      "id": "STORY-05",
+      "date": "2026-10-22",
+      "updated": "2026-12-20",
+      "topic": "Housing & planning",
+      "importance": "Council approval · registration not verified",
+      "title": "Council approves Lincoln Road residential planning changes",
+      "summary": "Council voted 6–0 on November 24 to approve planning amendments 25/2025 and 32/2025, changing the intended use of about 2.5 hectares from recreation open space to residential use. The November 18 hearing had been cancelled.",
+      "why": "This is a municipal planning decision, not confirmation of provincial registration, construction or a particular development. Watch for registration, servicing and site-level plans.",
+      "source": "Town — November 24, 2026 adopted Council minutes",
+      "sourceUrl": "https://grandfallswindsor.com/wp-content/uploads/2026/02/11.24.26-Council-Meeting-Minutes-Website.pdf",
+      "deadline": "Council decision November 24",
+      "readTime": "2 min"
+    },
+    {
+      "id": "STORY-01",
+      "date": "2026-10-16",
+      "updated": "2026-12-20",
+      "topic": "Housing & planning",
+      "importance": "Use approved · final plans pending",
+      "title": "Council approves Scott Avenue use for about 10 affordable rental homes",
+      "summary": "On November 24, Council voted 5–1 to approve discretionary multi-unit residential use between Mill Road and Carmelite Road for approximately 10 affordable rental units, subject to separate detailed-plan approval and other municipal requirements.",
+      "why": "The project has advanced beyond consultation, but a developer award, rent terms, construction and occupancy are not confirmed.",
+      "source": "Town — November 24, 2026 adopted Council minutes",
+      "sourceUrl": "https://grandfallswindsor.com/wp-content/uploads/2026/02/11.24.26-Council-Meeting-Minutes-Website.pdf",
+      "deadline": "Council decision November 24",
+      "readTime": "2 min"
+    },
+    {
       "id": "STORY-HOLIDAY-2026-12-16",
       "date": "2026-12-16",
       "updated": "2026-12-19",
@@ -60,20 +102,6 @@
       "readTime": "2 min"
     },
     {
-      "id": "STORY-TOURISM-2026-11-25",
-      "date": "2026-11-25",
-      "updated": "2026-12-06",
-      "topic": "Planning & heritage",
-      "importance": "Comment window closed; decision unconfirmed",
-      "title": "Grand Falls House area: proposed tourism-commercial zoning",
-      "summary": "The Town's November 25 proposal would permit tourism-commercial uses near Grand Falls House on Lincoln Road. The December 4 written-comment deadline has passed. The earlier residential planning amendment is a separate matter; no final approval or development outcome has been verified.",
-      "why": "Residents can follow what happens next—whether Council advances the proposal, how heritage and public access are considered, and whether planning changes are registered. A consultation closing does not establish approval.",
-      "source": "Town of Grand Falls-Windsor — November 25 proposed change",
-      "sourceUrl": "https://grandfallswindsor.com/notice-of-proposed-change-17/",
-      "deadline": "Written comments closed December 4",
-      "readTime": "2 min"
-    },
-    {
       "id": "STORY-06",
       "date": "2026-10-13",
       "updated": "2026-12-19",
@@ -102,20 +130,6 @@
       "expiresOn": "2026-11-12"
     },
     {
-      "id": "STORY-05",
-      "date": "2026-10-22",
-      "updated": "2026-11-18",
-      "topic": "Housing & planning",
-      "importance": "November 18 hearing cancelled",
-      "title": "Lincoln Road hearing cancelled; final rezoning still unconfirmed",
-      "summary": "The Town announced at 3:15 p.m. on November 17 that the November 18 public hearing on proposed Lincoln Road residential land-use amendments is cancelled under sections 20 and 21(1) of the Urban and Rural Planning Act. The written-submission deadline has passed. Cancellation does not establish that the amendments have been finally registered or that development is approved.",
-      "why": "The proposed change from recreation open space to residential use raises questions about future housing and walking connections. The next verifiable step is the amendments' registration and any subsequent development proposal.",
-      "source": "Town of Grand Falls-Windsor",
-      "sourceUrl": "https://grandfallswindsor.com/notice-of-public-hearing-12/",
-      "deadline": "Hearing cancelled November 17",
-      "readTime": "2 min"
-    },
-    {
       "id": "STORY-07",
       "date": "2026-10-29",
       "updated": "2026-10-30",
@@ -141,20 +155,6 @@
       "sourceUrl": "https://grandfallswindsor.com/red-maple-festival-2026/",
       "readTime": "2 min",
       "expiresOn": "2026-11-05"
-    },
-    {
-      "id": "STORY-01",
-      "date": "2026-10-16",
-      "updated": "2026-10-30",
-      "topic": "Housing & planning",
-      "importance": "Consultation closed October 28",
-      "title": "Scott Avenue housing consultation has closed; outcome not yet confirmed",
-      "summary": "The October 28 deadline for written comments has passed on the Town’s proposal to invite multi-unit housing development on Scott Avenue, between Mill Road and Carmelite Road. The published design remains illustrative; the notice does not establish a final Council approval or a developer award.",
-      "why": "The next meaningful development is a documented Council decision and the terms of any eventual project—not the illustration or the consultation deadline.",
-      "source": "Town of Grand Falls-Windsor",
-      "sourceUrl": "https://grandfallswindsor.com/discretionary-use-application-scott-avenue/",
-      "deadline": "October 28 (closed)",
-      "readTime": "2 min"
     },
     {
       "id": "STORY-03",

@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-19",
-  "provenance": "Exploits Events Registry read December 19, 2026 (source modified 2026-12-19T11:39:08.058Z). Active dated and recurring entries checked through January 9, 2027 using exact GFW venue classifications; registry last-verified dates retained, not fresh independent event confirmation. Unknown or out-of-town venues withheld; historical entries preserved and hidden by date filtering. Regional registry unchanged.",
-  "totalActiveDated": 5,
+  "asOf": "2026-12-20",
+  "provenance": "Exploits Events Registry read December 20, 2026 (source modified 2026-12-20T11:46:15.665Z). Active dated and recurring entries checked through January 10, 2027 using exact GFW venue classifications; registry last-verified dates retained, not fresh independent event confirmation. Unknown or out-of-town venues withheld; historical entries preserved and hidden by date filtering. Regional registry unchanged.",
+  "totalActiveDated": 2,
   "events": [
     {
       "id": "EVT-001",
@@ -122,7 +122,7 @@
       "recurrenceDetail": "Every Friday",
       "sourceUrl": null,
       "sourceType": "Community comment (registry)",
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-20",
       "notes": "The registry reported a possible December 23 draw, conditional on the December 18 result. Check with the Legion before attending; the December 23 draw is not confirmed.",
       "dates": [],
       "multiday": null,
@@ -642,7 +642,7 @@
       "recurrenceDetail": null,
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1505850211644795/",
       "sourceType": "Flyer (registry curator)",
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-20",
       "notes": "Tickets at Legion bar; free shuttle within GFW.",
       "dates": [
         "2026-12-31"
@@ -1264,7 +1264,7 @@
       "recurrenceDetail": null,
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1515726757323807/",
       "sourceType": "flyer (direct visual read) (registry; event not independently confirmed)",
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-20",
       "notes": null,
       "dates": [
         "2026-12-23"

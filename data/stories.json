@@ -1,8 +1,23 @@
 {
   "editionDate": "2026-12-19",
-  "editionTitle": "Saturday, December 19, 2026",
-  "lastReviewed": "2026-12-19",
+  "editionTitle": "Sunday, December 20, 2026",
+  "lastReviewed": "2026-12-20",
   "stories": [
+    {
+      "id": "STORY-GARBAGE-2026-12-19",
+      "date": "2026-12-19",
+      "updated": "2026-12-20",
+      "topic": "Town services",
+      "importance": "Monday pickup moves to Tuesday, December 22",
+      "title": "Monday garbage collection postponed to Tuesday",
+      "summary": "The Town announced December 19 that Monday, December 21 garbage collection is postponed to Tuesday, December 22 because of forecast weather. Regular Tuesday collection remains scheduled.",
+      "why": "If you live on either the Monday or Tuesday route, put your garbage out for Tuesday collection. This is separate from the holiday schedule changes later in December.",
+      "source": "Town of Grand Falls-Windsor — December 19 public notice",
+      "sourceUrl": "https://grandfallswindsor.com/public-notice-garbage-collection-postponed/",
+      "deadline": "December 22",
+      "readTime": "1 min",
+      "expiresOn": "2026-12-22"
+    },
     {
       "id": "STORY-HOLIDAY-2026-12-16",
       "date": "2026-12-16",

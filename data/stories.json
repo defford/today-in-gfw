@@ -4,6 +4,32 @@
   "lastReviewed": "2026-12-21",
   "stories": [
     {
+      "id": "STORY-RENTAL-REGISTRY-2026-12",
+      "date": "2026-12-19",
+      "updated": "2026-12-21",
+      "topic": "Housing",
+      "importance": "Find or list a rental through the Town",
+      "title": "Town offers an online accommodation rental registry",
+      "summary": "Residents looking for housing can browse the Town's accommodation rental registry. Property owners can submit houses, apartments or rooms for listing.",
+      "why": "Use the official registry to browse current listings or submit an available rental. Check availability and terms directly with the listing provider; the registry is not a guarantee of housing or an endorsement of individual listings.",
+      "source": "Town of Grand Falls-Windsor — Accommodation Rental Registry (reviewed December 21)",
+      "sourceUrl": "https://grandfallswindsor.com/rentals/",
+      "readTime": "1 min"
+    },
+    {
+      "id": "STORY-NLHC-2026-12-14",
+      "date": "2026-12-14",
+      "updated": "2026-12-21",
+      "topic": "Housing",
+      "importance": "New social housing planned; local details expected in 2027",
+      "title": "Grand Falls-Windsor selected for new NLHC housing",
+      "summary": "The Province named Grand Falls-Windsor among four communities planned for new social housing over three years. Available investment for the initiative totals $42.5 million across the participating communities, not a confirmed allocation for GFW. Local project details are expected in 2027.",
+      "why": "More social housing is planned, but the announcement does not establish local unit numbers or move-in dates. A separate community housing readiness fund is expected to open in February 2027 for eligible community-sector projects. Follow the provincial announcement for details.",
+      "source": "Government of Newfoundland and Labrador — December 14 NLHC announcement",
+      "sourceUrl": "https://www.gov.nl.ca/releases/2026/nlhc/1214n04/",
+      "readTime": "2 min"
+    },
+    {
       "id": "STORY-SKATING-2026-12-21",
       "date": "2026-12-21",
       "updated": "2026-12-21",

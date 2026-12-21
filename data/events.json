@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-20",
-  "provenance": "Exploits Events Registry read December 20, 2026 (source modified 2026-12-20T11:46:15.665Z). Active dated and recurring entries checked through January 10, 2027 using exact GFW venue classifications; registry last-verified dates retained, not fresh independent event confirmation. Unknown or out-of-town venues withheld; historical entries preserved and hidden by date filtering. Regional registry unchanged.",
-  "totalActiveDated": 2,
+  "asOf": "2026-12-21",
+  "provenance": "Exploits Events Registry read December 21, 2026 (source modified 2026-12-21T11:39:26.769Z). Active dated and recurring entries checked through January 11, 2027 using exact GFW venue classifications; registry last-verified dates retained, not fresh independent event confirmation. Unknown or out-of-town venues withheld; historical entries preserved and hidden by date filtering. Regional registry unchanged.",
+  "totalActiveDated": 3,
   "events": [
     {
       "id": "EVT-001",
@@ -122,8 +122,8 @@
       "recurrenceDetail": "Every Friday",
       "sourceUrl": null,
       "sourceType": "Community comment (registry)",
-      "lastVerified": "2026-12-20",
-      "notes": "The registry reported a possible December 23 draw, conditional on the December 18 result. Check with the Legion before attending; the December 23 draw is not confirmed.",
+      "lastVerified": "2026-12-21",
+      "notes": "The registry lists an additional December 23 draw; see the dated entry. Check with the Legion for holiday changes to the regular Friday schedule.",
       "dates": [],
       "multiday": null,
       "weekday": 4,
@@ -1264,14 +1264,14 @@
       "recurrenceDetail": null,
       "sourceUrl": "https://facebook.com/groups/1465414595688357/permalink/1515726757323807/",
       "sourceType": "flyer (direct visual read) (registry; event not independently confirmed)",
-      "lastVerified": "2026-12-20",
-      "notes": null,
+      "lastVerified": "2026-12-21",
+      "notes": "Tibb's Eve performance. The latest flyer spells the artist's surname Callahan; an earlier Legion flyer spells it Callaghan.",
       "dates": [
         "2026-12-23"
       ],
       "multiday": null,
       "weekday": null,
-      "time": "7:00 PM"
+      "time": "7:00-9:00 PM"
     },
     {
       "id": "EVT-159",
@@ -1394,6 +1394,26 @@
       "multiday": null,
       "weekday": null,
       "time": "11:00 PM"
+    },
+    {
+      "id": "EVT-007-2026-12-23",
+      "title": "Chase the Ace — Tibb's Eve",
+      "venue": "Legion Branch 012, GFW",
+      "town": "Grand Falls-Windsor",
+      "price": null,
+      "category": "Community",
+      "recurring": false,
+      "recurrenceDetail": null,
+      "sourceUrl": "https://happeningnext.com/event/chase-the-ace-tibbs-eve-eid3a0eha6qkx",
+      "sourceType": "Community listing (registry flyer and public event listing; organizer not independently contacted)",
+      "lastVerified": "2026-12-21",
+      "notes": "The registry's December 21 flyer review and a public event listing agree on the December 23 draw. Check with the Legion for changes.",
+      "dates": [
+        "2026-12-23"
+      ],
+      "multiday": null,
+      "weekday": null,
+      "time": "Ticket sales 6–8pm; draw follows"
     }
   ]
 }

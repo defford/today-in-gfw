@@ -546,6 +546,60 @@
           "note": "The adopted minutes reviewed December 20 resolve the amendment-number ambiguity and document a separate heritage-boundary decision. Tourism zoning remains unconfirmed after the comment window."
         }
       ]
+    },
+    {
+      "slug": "nlhc-social-housing-gfw",
+      "title": "New NLHC social housing: from announcement to homes",
+      "theme": "Housing & planning",
+      "location": "Grand Falls-Windsor (site not yet announced)",
+      "status": "Community selected; project details pending",
+      "summary": "On December 14, 2026, the Province named Grand Falls-Windsor as one of four communities planned for new Newfoundland and Labrador Housing Corporation housing over the next three years. Local unit count, location and construction dates are not yet announced.",
+      "whyItMatters": "Publicly funded social housing could expand options for households with unmet housing needs. The announced funding envelope covers multiple communities; it is not a confirmed local allocation or a count of homes delivered.",
+      "stages": [
+        "Community selected",
+        "Local project details and funding allocation",
+        "Approvals and procurement",
+        "Construction",
+        "Occupied homes"
+      ],
+      "currentStage": 0,
+      "lastChecked": "2026-12-21",
+      "nextCheck": "2027-01-05",
+      "nextToWatch": "Look for the 2027 NLHC project announcement, local unit count and sites, funding allocation, procurement and servicing details. Check the planned February opening of the separate community housing readiness fund.",
+      "known": [
+        "The December 14 provincial release names Grand Falls-Windsor among four communities slated for new NLHC housing over three years.",
+        "The Province says available investment for the new social housing initiative increased from $31.1 million to $42.5 million. This is not a Grand Falls-Windsor allocation.",
+        "NLHC is finalizing local details with municipal governments and expects to announce project specifics in 2027.",
+        "A separate $1.5 million Community Housing Readiness Fund is planned to open for applications in February 2027, with up to $100,000 per eligible project for pre-development work."
+      ],
+      "openQuestions": [
+        "How many homes will be built in Grand Falls-Windsor, and where?",
+        "What portion of the funding will be allocated locally, and what housing types and accessibility features are planned?",
+        "When will procurement, construction and occupancy occur?"
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-14",
+          "label": "Province names Grand Falls-Windsor",
+          "detail": "The release identifies the town as one of four communities planned for new social housing. Local project details are to follow in 2027.",
+          "state": "occurred",
+          "sourceUrl": "https://www.gov.nl.ca/releases/2026/nlhc/1214n04/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Government of Newfoundland and Labrador — December 14 NLHC housing and readiness announcement",
+          "url": "https://www.gov.nl.ca/releases/2026/nlhc/1214n04/",
+          "checked": "2026-12-21"
+        }
+      ],
+      "revisions": [
+        {
+          "date": "2026-12-21",
+          "kind": "initial",
+          "note": "Created after independent review of the December 14 provincial announcement; no local unit count, allocation or construction outcome inferred."
+        }
+      ]
     }
   ]
 }

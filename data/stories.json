@@ -1,8 +1,23 @@
 {
-  "editionDate": "2026-12-20",
+  "editionDate": "2026-12-21",
   "editionTitle": "Sunday, December 20, 2026",
-  "lastReviewed": "2026-12-20",
+  "lastReviewed": "2026-12-21",
   "stories": [
+    {
+      "id": "STORY-SKATING-2026-12-21",
+      "date": "2026-12-21",
+      "updated": "2026-12-21",
+      "topic": "Town services",
+      "importance": "Monday public ice sessions cancelled",
+      "title": "Monday public skating and shinny hockey cancelled",
+      "summary": "A December 21 announcement from the Town, reproduced by a public mirror of its social account, says all public skating and shinny hockey sessions scheduled for Monday are cancelled because of forecast weather.",
+      "why": "Do not rely on the original Monday ice schedule. Check the Town's recreation updates before travelling to a later session; the cancellation notice applies to December 21 only.",
+      "source": "Town of Grand Falls-Windsor (@towngfw) — December 21 public announcement, viewed through a public mirror",
+      "sourceUrl": "https://xitter.cf/towngfw",
+      "deadline": "December 21",
+      "readTime": "1 min",
+      "expiresOn": "2026-12-21"
+    },
     {
       "id": "STORY-GARBAGE-2026-12-19",
       "date": "2026-12-19",

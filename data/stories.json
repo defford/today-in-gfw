@@ -1,7 +1,7 @@
 {
-  "editionDate": "2026-12-21",
-  "editionTitle": "Monday, December 21, 2026",
-  "lastReviewed": "2026-12-21",
+  "editionDate": "2026-12-22",
+  "editionTitle": "Tuesday, December 22, 2026",
+  "lastReviewed": "2026-12-22",
   "stories": [
     {
       "id": "STORY-SKATING-2026-12-21",
@@ -32,6 +32,21 @@
       "deadline": "December 22",
       "readTime": "1 min",
       "expiresOn": "2026-12-22"
+    },
+    {
+      "id": "STORY-TAX-SALES-2027-01-20",
+      "date": "2026-12-17",
+      "updated": "2026-12-22",
+      "topic": "Town notices",
+      "importance": "January 20 public auction",
+      "title": "Town schedules two property tax sales for January 20",
+      "summary": "The Town issued two public auction notices on December 17 for properties on Coronation Street and Lincoln Road. The auctions are scheduled for January 20, 2027 at Town Hall, at 2:00 p.m. and 2:30 p.m. respectively.",
+      "why": "Interested bidders should review both official notices and check with the Town before attending. The notices say the properties are offered as is, where is; additional costs and HST may apply. The scheduled sales are not completed transactions.",
+      "source": "Town of Grand Falls-Windsor — December 17 tax sale notices",
+      "sourceUrl": "https://grandfallswindsor.com/category/town-notices/",
+      "deadline": "January 20, 2027",
+      "readTime": "1 min",
+      "expiresOn": "2027-01-20"
     },
     {
       "id": "STORY-RENTAL-REGISTRY-2026-12",

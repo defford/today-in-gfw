@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-20",
+  "edition": "2026-12-22",
   "editorialNote": "Cases reflect documented public information, not assurances of approval or completion. A date marked 'scheduled' is not evidence an event happened. We update records when new evidence is verified.",
   "issues": [
     {
@@ -19,13 +19,13 @@
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-20",
-      "nextCheck": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "nextCheck": "2026-12-29",
       "nextToWatch": "Check provincial registration of Amendments 25/2025 and 32/2025, then any specific development approvals, site plans and servicing.",
       "known": [
         "The amendments concern a change from Recreation Open Space to Urban Residential and RM-1 low- and medium-density multi-unit residential zoning.",
         "The Town's October 22 notice identifies a public hearing and a procedure for written objections or representations.",
-        "The provincial registry list reviewed December 13 did not show the specific Municipal Plan Amendment 25/2025 and Development Regulations Amendment 32/2025 pair. This does not establish that registration has not occurred.",
+        "The provincial registry list reviewed December 22 did not show the specific Municipal Plan Amendment 25/2025 and Development Regulations Amendment 32/2025 pair. This does not establish that registration has not occurred.",
         "Resolution CM26-R-11-139 passed 6–0 on November 24; the attached decision note identifies provincial registration as the next step."
       ],
       "openQuestions": [
@@ -67,22 +67,22 @@
         {
           "label": "Town of Grand Falls-Windsor — Notice of Public Hearing (October 22, 2026)",
           "url": "https://grandfallswindsor.com/notice-of-public-hearing-12/",
-          "checked": "2026-12-19"
+          "checked": "2026-12-22"
         },
         {
           "label": "Town of Grand Falls-Windsor — November 17 hearing cancellation update",
           "url": "https://grandfallswindsor.com/notice-of-public-hearing-12/",
-          "checked": "2026-12-19"
+          "checked": "2026-12-22"
         },
         {
           "label": "Provincial Land Use Planning Registry — Grand Falls-Windsor",
           "url": "https://www.gov.nl.ca/mca/registry/community/grand-falls-windsor/",
-          "checked": "2026-12-20"
+          "checked": "2026-12-22"
         },
         {
           "label": "Town — published Council minutes",
           "url": "https://grandfallswindsor.com/town-hall/council-minutes/",
-          "checked": "2026-12-20"
+          "checked": "2026-12-22"
         },
         {
           "label": "Town — November 24, 2026 adopted Council minutes, item 9.9, page 5",
@@ -115,6 +115,11 @@
           "date": "2026-12-20",
           "kind": "update",
           "note": "Corrected the prior decision uncertainty after reading the adopted November 24 minutes on December 20. Council approved the amendments; the provincial registry still does not list the pair."
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "update",
+          "note": "Rechecked the provincial registry, hearing notice and Council minutes index. The registry still does not list the specific amendment pair and the index lists minutes through November 24; registration and subsequent project approval remain unverified."
         }
       ]
     },
@@ -134,8 +139,8 @@
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-20",
-      "nextCheck": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "nextCheck": "2026-12-29",
       "nextToWatch": "Watch for detailed site-plan approval, developer selection, affordability terms, servicing and construction.",
       "known": [
         "The Town published a draft development concept as one possible option, alongside plans to seek developer interest.",
@@ -182,7 +187,7 @@
         {
           "label": "Town of Grand Falls-Windsor — Scott Avenue discretionary-use application (October 16, 2026)",
           "url": "https://grandfallswindsor.com/discretionary-use-application-scott-avenue/",
-          "checked": "2026-12-19"
+          "checked": "2026-12-22"
         },
         {
           "label": "Town — Scott Avenue/Carmelite Road offer of sale",
@@ -192,12 +197,12 @@
         {
           "label": "Town — Housing and Land Development",
           "url": "https://grandfallswindsor.com/housing/",
-          "checked": "2026-12-19"
+          "checked": "2026-12-22"
         },
         {
           "label": "Town — published Council minutes",
           "url": "https://grandfallswindsor.com/town-hall/council-minutes/",
-          "checked": "2026-12-20"
+          "checked": "2026-12-22"
         },
         {
           "label": "Town — November 24, 2026 adopted Council minutes, item 9.6, pages 3–4",
@@ -225,6 +230,11 @@
           "date": "2026-12-20",
           "kind": "update",
           "note": "Corrected decision status using the adopted November 24 minutes reviewed December 20; approval of the use does not establish a developer award or completed homes."
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "update",
+          "note": "Rechecked the housing and land development page, original discretionary-use notice and Council minutes index. The land offer remains listed; no later detailed-plan approval or construction was verified."
         }
       ]
     },
@@ -244,8 +254,8 @@
         "Official result"
       ],
       "currentStage": 4,
-      "lastChecked": "2026-12-19",
-      "nextCheck": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "nextCheck": "2026-12-29",
       "nextToWatch": "Check the Town for a new swearing-in date or official confirmation that the councillor has taken office.",
       "known": [
         "The Town has published four official nominees: David (Pot) Canning, Andrew Little, Jamie Marshall and Wayde Thompson. Nominations closed after November 9.",
@@ -306,12 +316,12 @@
         {
           "label": "Town of Grand Falls-Windsor — Municipal By-Election 2026",
           "url": "https://grandfallswindsor.com/municipal-by-election-2026/",
-          "checked": "2026-12-19"
+          "checked": "2026-12-22"
         },
         {
           "label": "Town of Grand Falls-Windsor — December 1 official by-election result",
           "url": "https://grandfallswindsor.com/town-of-grand-falls-windsor-releases-result-of-2026-municipal-by-election/",
-          "checked": "2026-12-19"
+          "checked": "2026-12-22"
         },
         {
           "label": "Town Hall — public meeting schedule",
@@ -359,6 +369,11 @@
           "date": "2026-12-19",
           "kind": "update",
           "note": "Corrected past ceremony date and recorded December 15 Town social update reporting deferral (available via a public mirror); new date and completion not verified."
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "update",
+          "note": "Rechecked the official result, Council roster and minutes index. No new swearing-in date or confirmation of taking office was found; the original result announcement still contains the initial December 15 date."
         }
       ]
     },
@@ -378,8 +393,8 @@
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-19",
-      "nextCheck": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "nextCheck": "2026-12-29",
       "nextToWatch": "Monitor the provincial tender outcome, award and construction schedule, and any confirmed change to local recreation access. Do not infer closures or local contract awards from the original releases.",
       "known": [
         "The Province announced expropriation of land along the south side of the Trans-Canada Highway on October 16.",
@@ -410,12 +425,12 @@
         {
           "label": "Government of Newfoundland and Labrador — Land expropriation release (October 16, 2026)",
           "url": "https://www.gov.nl.ca/releases/2026/ti/1016n05/",
-          "checked": "2026-12-19"
+          "checked": "2026-12-22"
         },
         {
           "label": "Government of Newfoundland and Labrador — First-phase tender release (October 22, 2026)",
           "url": "https://www.gov.nl.ca/releases/2026/ti/1022n02/",
-          "checked": "2026-12-19"
+          "checked": "2026-12-22"
         }
       ],
       "revisions": [
@@ -433,6 +448,11 @@
           "date": "2026-12-19",
           "kind": "update",
           "note": "Rechecked the October 16 expropriation and October 22 tender releases and searched for later award notices; no award or start verified."
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "update",
+          "note": "Rechecked provincial land-acquisition and first-phase tender releases and searched for a later award. No award, construction date or change in local recreation access was verified."
         }
       ]
     },
@@ -451,8 +471,8 @@
         "Registration and implementation"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-20",
-      "nextCheck": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "nextCheck": "2026-12-29",
       "nextToWatch": "Monitor Council's decision following consultation, provincial registration of Amendments 22/2025 and 29/2025, and any specific plans for heritage-compatible development and public access.",
       "known": [
         "The Town published the proposed amendments on November 25.",
@@ -506,12 +526,12 @@
         {
           "label": "Provincial Land Use Planning Registry — Grand Falls-Windsor",
           "url": "https://www.gov.nl.ca/mca/registry/community/grand-falls-windsor/",
-          "checked": "2026-12-20"
+          "checked": "2026-12-22"
         },
         {
           "label": "Town — published Council minutes",
           "url": "https://grandfallswindsor.com/town-hall/council-minutes/",
-          "checked": "2026-12-20"
+          "checked": "2026-12-22"
         },
         {
           "label": "Town — November 24, 2026 adopted Council minutes, items 9.7–9.8, pages 4–5",
@@ -544,6 +564,11 @@
           "date": "2026-12-20",
           "kind": "update",
           "note": "The adopted minutes reviewed December 20 resolve the amendment-number ambiguity and document a separate heritage-boundary decision. Tourism zoning remains unconfirmed after the comment window."
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "update",
+          "note": "Rechecked provincial registration list, Town notices index and Council minutes index. The proposed amendment pair remains absent from the registry list; the original proposal page returned a verification screen. No final zoning decision verified."
         }
       ]
     },

@@ -243,30 +243,32 @@
       "title": "2026 municipal by-election",
       "theme": "Local democracy",
       "location": "Town-wide",
-      "status": "Official result declared; swearing-in deferred",
-      "summary": "The Town's December 1 release confirms Wayde Thompson won with 815 votes. A December 15 update from the Town's public social account, available via a public mirror, says the swearing-in will take place later. A new date or completion has not been independently confirmed.",
-      "whyItMatters": "The election result is now known. The remaining transition is the incoming councillor taking office; follow the official record rather than assume that step has already occurred.",
+      "status": "Elected councillor sworn in (Town announcement)",
+      "summary": "The Town's December 1 release confirms Wayde Thompson won with 815 votes. After the originally scheduled December 15 ceremony was deferred, the Town's public social account reported that Thompson had officially been sworn in. The announcement was verified via a public mirror on December 23; the adopted minutes have not yet been published.",
+      "whyItMatters": "The Town has now reported completion of the transition from councillor-elect to councillor. Residents can follow the Council's public meetings and published minutes.",
       "stages": [
         "By-election called",
         "Nominations",
         "Advance voting",
         "Election day",
-        "Official result"
+        "Official result",
+        "Sworn in"
       ],
-      "currentStage": 4,
-      "lastChecked": "2026-12-22",
-      "nextCheck": "2026-12-29",
-      "nextToWatch": "Check the Town for a new swearing-in date or official confirmation that the councillor has taken office.",
+      "currentStage": 5,
+      "lastChecked": "2026-12-23",
+      "nextCheck": "2027-01-06",
+      "nextToWatch": "Check the official Council roster and next adopted minutes for the formal record.",
       "known": [
         "The Town has published four official nominees: David (Pot) Canning, Andrew Little, Jamie Marshall and Wayde Thompson. Nominations closed after November 9.",
         "The advance poll is scheduled for November 21, 8 a.m.–8 p.m., at 97 King Street (see the Town's election page for the venue name). The Town also describes voter and proxy rules on its official election page.",
         "The Town's official election page now links to a 2026 Polling Stations document for December 1 voting.",
         "The December 1 official result lists Wayde Thompson with 815 votes, David (Pot) Canning with 582, Andrew Little with 552 and Jamie Marshall with 75.",
         "The Town announced a December 15 swearing-in at 6:30 p.m. in the council chambers.",
-        "The Town's December 15 public social update, as reproduced by a public mirror, says the ceremony was deferred."
+        "The Town's December 15 public social update, as reproduced by a public mirror, says the ceremony was deferred.",
+        "By December 23, the Town's public social account reported that Thompson had officially been sworn in; the post was accessed via a public mirror."
       ],
       "openQuestions": [
-        "When will the swearing-in take place, and when will the Town confirm completion?"
+        "When will the updated Council roster and adopted meeting record be published?"
       ],
       "milestones": [
         {
@@ -310,6 +312,13 @@
           "detail": "Originally scheduled for December 15. A December 15 public Town social update reported a later ceremony; new date unconfirmed.",
           "state": "scheduled",
           "sourceUrl": "https://grandfallswindsor.com/town-of-grand-falls-windsor-releases-result-of-2026-municipal-by-election/"
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Swearing-in confirmation reviewed",
+          "detail": "Town public social announcement reports the completed ceremony; December 23 is the verification date, not an independently established ceremony date.",
+          "state": "occurred",
+          "sourceUrl": "https://xitter.cf/towngfw"
         }
       ],
       "sources": [
@@ -332,6 +341,11 @@
           "label": "Town public social update, December 15 (public mirror of @towngfw)",
           "url": "https://xitter.cf/towngfw",
           "checked": "2026-12-19"
+        },
+        {
+          "label": "Town public social announcement of completed swearing-in (public mirror of @towngfw; reviewed December 23)",
+          "url": "https://xitter.cf/towngfw",
+          "checked": "2026-12-23"
         }
       ],
       "revisions": [
@@ -374,6 +388,11 @@
           "date": "2026-12-22",
           "kind": "update",
           "note": "Rechecked the official result, Council roster and minutes index. No new swearing-in date or confirmation of taking office was found; the original result announcement still contains the initial December 15 date."
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "update",
+          "note": "Town public social announcement confirms completion, accessed through a public mirror. Exact ceremony date and adopted minutes remain unverified."
         }
       ]
     },

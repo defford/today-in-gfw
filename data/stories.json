@@ -1,8 +1,21 @@
 {
-  "editionDate": "2026-12-22",
-  "editionTitle": "Tuesday, December 22, 2026",
-  "lastReviewed": "2026-12-22",
+  "editionDate": "2026-12-23",
+  "editionTitle": "Wednesday, December 23, 2026",
+  "lastReviewed": "2026-12-23",
   "stories": [
+    {
+      "id": "STORY-06",
+      "date": "2026-10-13",
+      "updated": "2026-12-23",
+      "topic": "Local democracy",
+      "importance": "Town reports swearing-in completed",
+      "title": "Wayde Thompson sworn in following municipal by-election",
+      "summary": "The Town's public social account reports that Wayde Thompson has officially been sworn in as councillor, following his December 1 election victory with 815 votes. The announcement was reviewed December 23 through a public mirror.",
+      "why": "The originally scheduled December 15 ceremony was deferred. The Town now reports that the transition is complete; the updated Council roster and adopted minutes remain to be checked.",
+      "source": "Town of Grand Falls-Windsor (@towngfw) — public announcement reviewed December 23 through a public mirror",
+      "sourceUrl": "https://xitter.cf/towngfw",
+      "readTime": "2 min"
+    },
     {
       "id": "STORY-SKATING-2026-12-21",
       "date": "2026-12-21",
@@ -155,19 +168,6 @@
       "why": "If you want to create a rental unit or independent living space for family, ask the Town's Development Department at 709-489-0427 what is permitted on your particular property before committing to construction. The changes do not mean every lot qualifies or that new homes have already been built.",
       "source": "Town of Grand Falls-Windsor — November 20 housing announcement",
       "sourceUrl": "https://grandfallswindsor.com/town-of-grand-falls-windsor-advances-changes-to-create-more-housing-options/",
-      "readTime": "2 min"
-    },
-    {
-      "id": "STORY-06",
-      "date": "2026-10-13",
-      "updated": "2026-12-19",
-      "topic": "Local democracy",
-      "importance": "Official result · new ceremony date unconfirmed",
-      "title": "Wayde Thompson elected in municipal by-election",
-      "summary": "The Town released its official December 1 result: Wayde Thompson received 815 votes, David (Pot) Canning 582, Andrew Little 552 and Jamie Marshall 75.",
-      "why": "The original December 15 ceremony date has passed. A December 15 public update from the Town's social account, reproduced by a public mirror, says the ceremony will occur later. Check the Town for a new date; completion has not been confirmed.",
-      "source": "Town of Grand Falls-Windsor — December 1 official result",
-      "sourceUrl": "https://grandfallswindsor.com/town-of-grand-falls-windsor-releases-result-of-2026-municipal-by-election/",
       "readTime": "2 min"
     },
     {

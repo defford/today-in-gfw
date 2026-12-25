@@ -141,6 +141,6 @@ export default function EventCalendar({ events, asOf, today }: { events: Registr
         </div>
       </section>}
     </div>
-    <p className={styles.note}>Choose a date to see its events. Upcoming recurring events follow their listed schedule; check with organizers before attending. Regular weekly listings are withheld on December 25 and January 1 unless specifically dated for those days; this does not mean they are cancelled. Updated <time dateTime={asOf}>{asOf}</time>.</p>
+    <p className={styles.note}>Choose a date to see its events. Upcoming recurring events follow their listed schedule; check with organizers before attending. {today <= "2027-01-01" && <>Regular weekly listings are withheld on December 25, 2026 and January 1, 2027 unless specifically dated for those days; this does not mean they are cancelled. </>} Updated <time dateTime={asOf}>{asOf}</time>.</p>
   </div>;
 }

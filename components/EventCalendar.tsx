@@ -11,6 +11,9 @@ export type RegistryEvent = {
 };
 type Occurrence = RegistryEvent & { date: string; ongoing?: boolean };
 const DAY = 86_400_000;
+// The registry does not confirm normal weekly sessions on these holiday dates.
+// Explicitly dated events still appear; withholding is not a cancellation claim.
+const unverifiedHolidayDates = new Set(["2026-12-25", "2027-01-01"]);
 const asNoon = (iso: string) => new Date(`${iso}T12:00:00Z`);
 const addDays = (iso: string, n: number) => new Date(asNoon(iso).getTime() + n * DAY).toISOString().slice(0, 10);
 const weekday = (iso: string) => asNoon(iso).getUTCDay();
@@ -53,7 +56,7 @@ function expand(e: RegistryEvent, base: string, max: string): Occurrence[] {
     for (let i = 0; i < 31; i++) {
       const d = addDays(base, i);
       if (d > max) break;
-      if (weekday(d) === day) result.push({ ...e, date: d });
+      if (weekday(d) === day && !unverifiedHolidayDates.has(d)) result.push({ ...e, date: d });
     }
   }
   // Prevent duplicate entries where explicit dates overlap a multi-day schedule.
@@ -138,6 +141,6 @@ export default function EventCalendar({ events, asOf, today }: { events: Registr
         </div>
       </section>}
     </div>
-    <p className={styles.note}>Choose a date to see its events. Upcoming recurring events follow their listed schedule; check with organizers before attending. Updated <time dateTime={asOf}>{asOf}</time>.</p>
+    <p className={styles.note}>Choose a date to see its events. Upcoming recurring events follow their listed schedule; check with organizers before attending. Regular weekly listings are withheld on December 25 and January 1 unless specifically dated for those days; this does not mean they are cancelled. Updated <time dateTime={asOf}>{asOf}</time>.</p>
   </div>;
 }

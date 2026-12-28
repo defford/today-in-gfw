@@ -1,8 +1,23 @@
 {
   "editionDate": "2026-12-23",
   "editionTitle": "Wednesday, December 23, 2026",
-  "lastReviewed": "2026-12-23",
+  "lastReviewed": "2026-12-28",
   "stories": [
+    {
+      "id": "STORY-DROPOFF-2027-01",
+      "date": "2026-12-28",
+      "updated": "2026-12-28",
+      "topic": "Town services",
+      "importance": "January 9 and 30",
+      "title": "2027 Saturday waste drop-off schedule available",
+      "summary": "The Town's 2027 schedule lists January 9 and 30 as the first Saturday drop-off dates at Whitmore Street (off Toulett Drive). The site operates 8 a.m.–4 p.m. on scheduled Saturdays for Grand Falls-Windsor residents.",
+      "why": "Bring cash for the minimum $10 fee, separate your waste and aim to arrive before 3:30 p.m. Check the Town's schedule and accepted materials before leaving; weather can affect opening.",
+      "source": "Town of Grand Falls-Windsor — 2027 Saturday Drop-Off Schedule and service rules, reviewed December 28",
+      "sourceUrl": "https://grandfallswindsor.com/residents/garbage-recycling/garbage-dropoff/",
+      "deadline": "January 9 and 30, 2027",
+      "readTime": "1 min",
+      "expiresOn": "2027-01-30"
+    },
     {
       "id": "STORY-06",
       "date": "2026-10-13",

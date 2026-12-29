@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-22",
+  "edition": "2026-12-29",
   "editorialNote": "Cases reflect documented public information, not assurances of approval or completion. A date marked 'scheduled' is not evidence an event happened. We update records when new evidence is verified.",
   "issues": [
     {
@@ -19,8 +19,8 @@
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-22",
-      "nextCheck": "2026-12-29",
+      "lastChecked": "2026-12-29",
+      "nextCheck": "2027-01-05",
       "nextToWatch": "Check provincial registration of Amendments 25/2025 and 32/2025, then any specific development approvals, site plans and servicing.",
       "known": [
         "The amendments concern a change from Recreation Open Space to Urban Residential and RM-1 low- and medium-density multi-unit residential zoning.",
@@ -77,12 +77,12 @@
         {
           "label": "Provincial Land Use Planning Registry — Grand Falls-Windsor",
           "url": "https://www.gov.nl.ca/mca/registry/community/grand-falls-windsor/",
-          "checked": "2026-12-22"
+          "checked": "2026-12-29"
         },
         {
           "label": "Town — published Council minutes",
           "url": "https://grandfallswindsor.com/town-hall/council-minutes/",
-          "checked": "2026-12-22"
+          "checked": "2026-12-29"
         },
         {
           "label": "Town — November 24, 2026 adopted Council minutes, item 9.9, page 5",
@@ -120,6 +120,11 @@
           "date": "2026-12-22",
           "kind": "update",
           "note": "Rechecked the provincial registry, hearing notice and Council minutes index. The registry still does not list the specific amendment pair and the index lists minutes through November 24; registration and subsequent project approval remain unverified."
+        },
+        {
+          "date": "2026-12-29",
+          "kind": "update",
+          "note": "Rechecked the provincial planning registry and Council minutes index. The specific amendment pair is still absent from the published registry list; the minutes index lists meetings through November 24. No registration or subsequent project approval was verified."
         }
       ]
     },
@@ -139,8 +144,8 @@
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-22",
-      "nextCheck": "2026-12-29",
+      "lastChecked": "2026-12-29",
+      "nextCheck": "2027-01-05",
       "nextToWatch": "Watch for detailed site-plan approval, developer selection, affordability terms, servicing and construction.",
       "known": [
         "The Town published a draft development concept as one possible option, alongside plans to seek developer interest.",
@@ -197,12 +202,12 @@
         {
           "label": "Town — Housing and Land Development",
           "url": "https://grandfallswindsor.com/housing/",
-          "checked": "2026-12-22"
+          "checked": "2026-12-29"
         },
         {
           "label": "Town — published Council minutes",
           "url": "https://grandfallswindsor.com/town-hall/council-minutes/",
-          "checked": "2026-12-22"
+          "checked": "2026-12-29"
         },
         {
           "label": "Town — November 24, 2026 adopted Council minutes, item 9.6, pages 3–4",
@@ -235,6 +240,11 @@
           "date": "2026-12-22",
           "kind": "update",
           "note": "Rechecked the housing and land development page, original discretionary-use notice and Council minutes index. The land offer remains listed; no later detailed-plan approval or construction was verified."
+        },
+        {
+          "date": "2026-12-29",
+          "kind": "update",
+          "note": "Rechecked the Town's housing listings and Council minutes index. Scott Avenue/Carmelite Road remains listed for sale; no later detailed-plan approval, developer selection or construction was verified. The original discretionary-use notice was available in indexed search text but the direct page could not be retrieved."
         }
       ]
     },
@@ -412,8 +422,8 @@
         "Observed outcome"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-22",
-      "nextCheck": "2026-12-29",
+      "lastChecked": "2026-12-29",
+      "nextCheck": "2027-01-02",
       "nextToWatch": "Monitor the provincial tender outcome, award and construction schedule, and any confirmed change to local recreation access. Do not infer closures or local contract awards from the original releases.",
       "known": [
         "The Province announced expropriation of land along the south side of the Trans-Canada Highway on October 16.",
@@ -444,12 +454,17 @@
         {
           "label": "Government of Newfoundland and Labrador — Land expropriation release (October 16, 2026)",
           "url": "https://www.gov.nl.ca/releases/2026/ti/1016n05/",
-          "checked": "2026-12-22"
+          "checked": "2026-12-29"
         },
         {
           "label": "Government of Newfoundland and Labrador — First-phase tender release (October 22, 2026)",
           "url": "https://www.gov.nl.ca/releases/2026/ti/1022n02/",
-          "checked": "2026-12-22"
+          "checked": "2026-12-29"
+        },
+        {
+          "label": "Provincial Public Procurement Agency — Contract Awards",
+          "url": "https://www.gov.nl.ca/ppa/tenders/awarded/",
+          "checked": "2026-12-29"
         }
       ],
       "revisions": [
@@ -472,6 +487,11 @@
           "date": "2026-12-22",
           "kind": "update",
           "note": "Rechecked provincial land-acquisition and first-phase tender releases and searched for a later award. No award, construction date or change in local recreation access was verified."
+        },
+        {
+          "date": "2026-12-29",
+          "kind": "update",
+          "note": "Rechecked the provincial land-acquisition and tender releases and searched for later awards. The provincial procurement agency directs open-call award inquiries to MERX, which was inaccessible during this review; no award or construction date was independently verified. This is not evidence that no award has occurred."
         }
       ]
     },
@@ -490,8 +510,8 @@
         "Registration and implementation"
       ],
       "currentStage": 2,
-      "lastChecked": "2026-12-22",
-      "nextCheck": "2026-12-29",
+      "lastChecked": "2026-12-29",
+      "nextCheck": "2027-01-05",
       "nextToWatch": "Monitor Council's decision following consultation, provincial registration of Amendments 22/2025 and 29/2025, and any specific plans for heritage-compatible development and public access.",
       "known": [
         "The Town published the proposed amendments on November 25.",
@@ -545,12 +565,12 @@
         {
           "label": "Provincial Land Use Planning Registry — Grand Falls-Windsor",
           "url": "https://www.gov.nl.ca/mca/registry/community/grand-falls-windsor/",
-          "checked": "2026-12-22"
+          "checked": "2026-12-29"
         },
         {
           "label": "Town — published Council minutes",
           "url": "https://grandfallswindsor.com/town-hall/council-minutes/",
-          "checked": "2026-12-22"
+          "checked": "2026-12-29"
         },
         {
           "label": "Town — November 24, 2026 adopted Council minutes, items 9.7–9.8, pages 4–5",
@@ -588,6 +608,11 @@
           "date": "2026-12-22",
           "kind": "update",
           "note": "Rechecked provincial registration list, Town notices index and Council minutes index. The proposed amendment pair remains absent from the registry list; the original proposal page returned a verification screen. No final zoning decision verified."
+        },
+        {
+          "date": "2026-12-29",
+          "kind": "update",
+          "note": "Rechecked the provincial registry, Town notices and Council minutes index. The specific amendment pair is still absent from the registry list. The original notice's indexed text retains the December 4 closing date; direct retrieval returned a verification screen. No final zoning decision or registration was verified."
         }
       ]
     },

@@ -1,8 +1,23 @@
 {
-  "editionDate": "2026-12-23",
+  "editionDate": "2026-12-29",
   "editionTitle": "Wednesday, December 23, 2026",
-  "lastReviewed": "2026-12-28",
+  "lastReviewed": "2026-12-29",
   "stories": [
+    {
+      "id": "STORY-SKATING-2026-12-29",
+      "date": "2026-12-29",
+      "updated": "2026-12-29",
+      "topic": "Recreation",
+      "importance": "Free holiday skating through January 3",
+      "title": "Free holiday skating continues through January 3",
+      "summary": "The Town lists family skating December 29 at Joe Byrne Memorial Stadium from 4:10–5:10 p.m. and general skating from 5:20–6:20 p.m. A community skate is scheduled December 30 at Windsor Stadium from 6–9 p.m. Family and general skating are also scheduled January 2 at Windsor Stadium (7:10–8:10 and 8:20–9:20 p.m.) and January 3 at Joe Byrne Memorial Stadium (9:40–10:40 and 10:50–11:50 a.m.).",
+      "why": "Regular Wednesday sessions on December 30 and Friday sessions on January 1 are cancelled. Check the Town's current schedule before leaving; holiday sessions are free and dates may change.",
+      "source": "Town of Grand Falls-Windsor — Public Skating & Shinny Hockey schedule, reviewed December 29",
+      "sourceUrl": "https://grandfallswindsor.com/residents/recreational-programs/public-skating-shinny-hockey/",
+      "deadline": "January 3, 2027",
+      "readTime": "1 min",
+      "expiresOn": "2027-01-03"
+    },
     {
       "id": "STORY-DROPOFF-2027-01",
       "date": "2026-12-28",

@@ -1,5 +1,5 @@
 {
-  "edition": "2026-10-29",
+  "edition": "2026-12-31",
   "editorialNote": "Argument-led, source-linked civic essays. Each piece has a discernible interpretation, documents its evidence, and is revised when new findings genuinely change the story. Not a daily opinion feed.",
   "posts": [
     {
@@ -124,10 +124,10 @@
       "featured": true,
       "graphic": "housing",
       "date": "2026-10-28",
-      "updated": "2026-12-20",
-      "readTime": 6,
+      "updated": "2026-12-31",
+      "readTime": 8,
       "status": "Active civic watch",
-      "cardText": "A Lincoln Road infrastructure request and local housing incentives reveal what a zoning map leaves out.",
+      "cardText": "Planning approvals, a named affordable rental award and two completed homes reveal the difference between promised housing and delivery.",
       "thesis": "The housing debate is not simply about how much land GFW can open up. It is about whether each new home strengthens a town whose older streets, pipes and connections also need attention.",
       "facts": [
         {
@@ -141,6 +141,10 @@
         {
           "label": "2 homes",
           "detail": "The Town announced the first two Habitat for Humanity homes had been completed and keys presented on November 17, 2026."
+        },
+        {
+          "label": "10 units",
+          "detail": "Central Erectors Ltd. was named for Grand Falls-Windsor in the July 16, 2026 second-round affordable rental funding announcement; delivery not verified."
         }
       ],
       "sections": [
@@ -173,6 +177,15 @@
           ]
         },
         {
+          "heading": "Funding is another milestone, not a move-in date",
+          "body": [
+            "The Province's July 16, 2026 second-round Affordable Rental Housing Program announcement names Central Erectors Ltd. for 10 affordable rental units in Grand Falls-Windsor. The province-wide program aims for completion within 18–30 months; that is not a project-specific move-in date. The published list identifies the proponent and planned units, but does not identify the local site, individual funding amount, rent terms, permit, construction start or occupancy. These are questions to follow, not reasons to count ten more homes as available.",
+            "There are several separate public records that should not be added together. The July funding announcement identifies a proponent; the November Scott Avenue vote identifies a site and discretionary-use decision for about 10 units; the December 14 NLHC announcement identifies the town but gives no local unit count. The March 2026 Auditor General housing report also identifies 10 NLHC units at an early planning stage as of June 30, 2025. Whether any of these records describe overlapping projects cannot be determined without a matching site, proponent or agreement. The numbers measure different stages, not a total of new homes.",
+            "The older Lincoln Road concept is a different planning record: the provincial registry lists amendments 19/2025 and 24/2025, and the February 6, 2026 Gazette notice establishes their effective date. The regulation describes a concept of roughly 50–60 apartments at 109 Lincoln Road, not a permit or delivered homes. It is distinct from the approximately 2.5-hectare Lincoln Road amendment pair 25/2025 and 32/2025 approved in November; registration of that later pair is still unverified.",
+            "The strongest argument for celebrating approvals and awards is that projects cannot reach completion without them. They are useful signs of progress and deserve credit as milestones. The stronger test, however, is whether those milestones can be linked to a particular parcel and followed through servicing, funded construction, occupancy and actual rent terms. The first practical question is which site and agreement correspond to the named July award; the next is whether public permit or project updates show construction and occupancy."
+          ]
+        },
+        {
           "heading": "A housing strategy should publish its receipts",
           "body": [
             "The Town's housing webpage lists sites, concepts and incentive schemes; its Council minutes expose the costs that concept art leaves out. Together they offer the outline of a better public ledger: for each site, show the permission sought, whether it was granted, what servicing is required and funded, which public connections are preserved, when construction starts, and how many homes actually receive occupancy permits. Where affordability is invoked, publish a measurable definition rather than assuming every additional unit meets that promise.",
@@ -187,7 +200,10 @@
         "The published Housing Incentive and Developer Incentive programs offer support for eligible additional homes or serviced lots, subject to separate rules.",
         "The November 16 written-representation deadline passed; the Town cancelled the November 18 Lincoln Road hearing on November 17. Final registration has not been verified.",
         "The Town reported that two Habitat for Humanity homes were completed and keys presented on November 17, 2026; public support included donated land and site servicing.",
-        "The November 24 Council minutes record a 5–1 discretionary-use approval for approximately 10 affordable rental units at Scott Avenue and a 6–0 approval of the separate Lincoln Road planning amendments. Neither vote establishes construction or occupancy."
+        "The November 24 Council minutes record a 5–1 discretionary-use approval for approximately 10 affordable rental units at Scott Avenue and a 6–0 approval of the separate Lincoln Road planning amendments. Neither vote establishes construction or occupancy.",
+        "The July 16, 2026 provincial funding announcement names Central Erectors Ltd. for 10 planned affordable rental units in Grand Falls-Windsor; project-specific site, allocation, affordability terms and delivery are not verified.",
+        "The March 2026 Auditor General report describes 10 NLHC units in early planning as of June 30, 2025. The December 14, 2026 NLHC release names the town for new housing but gives no local unit count. Project overlap with other announcements has not been established.",
+        "The February 6, 2026 Gazette notice establishes the effective date of amendments 19/2025 and 24/2025. The associated regulation describes approximately 50–60 conceptual units at 109 Lincoln Road, not completed housing."
       ],
       "inference": [
         "New housing creates durable community value only when land permissions, funded servicing, public access and eventual occupancy are assessed together, rather than counting proposed units as delivered homes."
@@ -196,7 +212,8 @@
         "Did the Lincoln Road servicing funding applications receive awards, and is any construction underway?",
         "Which housing projects have reached final permits and occupancy, and what public incentive cost was incurred per completed unit?",
         "What site-specific pedestrian access and public-realm protections would accompany any recreation-land conversion?",
-        "For the Scott Avenue proposal, what affordable rents, eligibility and affordability duration will appear in the detailed plans, and how many homes will reach occupancy?"
+        "For the Scott Avenue proposal, what affordable rents, eligibility and affordability duration will appear in the detailed plans, and how many homes will reach occupancy?",
+        "What parcel and project agreement correspond to the July 16 Central Erectors Ltd. award, and what public evidence establishes funding amount, affordability duration, permits, start, completion and occupancy? Can any relationship to the other records be verified without double counting?"
       ],
       "sources": [
         {
@@ -238,6 +255,26 @@
         {
           "label": "Province — Grand Falls-Windsor land-use planning registry (reviewed December 20, 2026)",
           "url": "https://www.gov.nl.ca/mca/registry/community/grand-falls-windsor/"
+        },
+        {
+          "label": "Province — July 16, 2026 second-round Affordable Rental Housing Program award list",
+          "url": "https://www.gov.nl.ca/releases/2026/nlhc/0716n06/"
+        },
+        {
+          "label": "Province — December 14, 2026 NLHC community announcement",
+          "url": "https://www.gov.nl.ca/releases/2026/nlhc/1214n04/"
+        },
+        {
+          "label": "Auditor General — March 2026 Housing audit, p. 23 (indexed excerpt reviewed)",
+          "url": "https://www.ag.gov.nl.ca/files/Housing-Audit-Report-March-2026-1.pdf#page=23"
+        },
+        {
+          "label": "Province — February 6, 2026 Gazette registration notice (indexed excerpt reviewed)",
+          "url": "https://www.gov.nl.ca/mca/files/Municipal-Plans-Amendments-GFW-GAZETTE-NOTICE-MPA19DRA24-2025.pdf#page=1"
+        },
+        {
+          "label": "Province — registered development regulation amendment 24/2025, p. 4 (indexed excerpt reviewed)",
+          "url": "https://www.gov.nl.ca/mca/files/Municipal-Plans-Amendments-GFW-REGISTERED-DRA-24-2025.pdf#page=4"
         }
       ],
       "related": [
@@ -264,6 +301,10 @@
         {
           "date": "2026-12-20",
           "note": "Incorporated two documented November 24 planning decisions and the December 20 registry check. The Scott Avenue discretionary-use decision and Lincoln Road land-use approval illustrate distinct stages before construction and occupancy; no new homes counted as delivered."
+        },
+        {
+          "date": "2026-12-31",
+          "note": "Added independently sourced July affordable rental funding award, December NLHC announcement and historical planning/audit context. Kept the evidence records separate and identified project matching and occupancy as the next tests. Direct PDF retrieval was unavailable; official indexed excerpts and the provincial registry were used, with no inferred delivery."
         }
       ]
     },
